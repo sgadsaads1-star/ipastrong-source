@@ -560,7 +560,21 @@
           }
         ],
         "sha256": "0a8e5d9f961bf1e311de90ef4739f5ebd689ee9d4962c6e62166e422dcc8b302",
-        "minOSVersion": "18.6"
+        "minOSVersion": "18.6",
+        "name": "Rave",
+        "localizedDescription": "شاهد ويا أصدقائك بنفس الوقت — يوتيوب، نتفليكس، ديزني+، برايم وغيرها، مع دردشة صوتية وكتابية.\nنسخة نظيفة بدون إعلانات ترحيب، والتطبيق محذوف من آب ستور.",
+        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/fa3eef033e50d7b9e04f209a.png",
+        "screenshotURLs": [
+          "https://play-lh.googleusercontent.com/VUnWe50cRMJkPgehbaj6fdDhLWKFgoLY0W3jkTq9Gel_yIKp-YE39gS8I0H5UhWyrtuS2QiCnLyafR1UPLD9L60=w720",
+          "https://play-lh.googleusercontent.com/wjZa7gv4YPj6EfYtvaPXp1w3XoethE6u8-lNTxNdpuhTrX7XsYW1hpLA0bROZKspJb27r7zPACA33K9isCd4=w720",
+          "https://play-lh.googleusercontent.com/ekM_Iq5V0lwa3iDffQXxhToPmnIHR15IBa_X6BKmU0kvtA_UWjPq-wzJ05ZXrndATNFSwba0pHG-AL4KBfRR-Tw=w720",
+          "https://play-lh.googleusercontent.com/tiRPtkw3zuumGPjMDUy0im5gOKQeezKzICsmuHe4KpQCzxwq7eBVeKbtKJj4ke9y8iLu-viFXKKIcKvfhM84NJA=w720",
+          "https://play-lh.googleusercontent.com/eZt08losKriHrkrWnh3xZHvwTBbMvUqWF8iW81uJSYaL_zvpn3pWwHHbKwKNwFM17U9NjjhVWcZe3S-pNa-KjSY=w720",
+          "https://play-lh.googleusercontent.com/wWhW0H9UCDIIyJXVr5c_j_IBHdqjsvkjA9XJu9PNzIJo8lDDRNGBZkpWOeZ4fRUisKd25KIqPuOaT0nAjxYsu7I=w720"
+        ],
+        "category": "entertainment",
+        "_category": "Entertainment",
+        "subtitle": "شاهد ويا أصدقائك"
       },
       "seed": {
         "name": "rave",
@@ -570,7 +584,7 @@
         "versionDate": "2026-11-10T18:07:22.292374+00:00",
         "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/rave/Rave.ipa",
         "size": 161994733,
-        "iconURL": "",
+        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/fa3eef033e50d7b9e04f209a.png",
         "localizedDescription": "محذوف من ابل ستور",
         "versions": [
           {
@@ -587,13 +601,23 @@
         "_sourceURL": "local",
         "_addedFromLink": true,
         "minOSVersion": "18.6",
-        "_category": "Other",
-        "category": "other",
-        "_isNew": true
+        "_category": "Entertainment",
+        "category": "entertainment",
+        "_isNew": true,
+        "screenshotURLs": [
+          "https://play-lh.googleusercontent.com/VUnWe50cRMJkPgehbaj6fdDhLWKFgoLY0W3jkTq9Gel_yIKp-YE39gS8I0H5UhWyrtuS2QiCnLyafR1UPLD9L60=w720",
+          "https://play-lh.googleusercontent.com/wjZa7gv4YPj6EfYtvaPXp1w3XoethE6u8-lNTxNdpuhTrX7XsYW1hpLA0bROZKspJb27r7zPACA33K9isCd4=w720",
+          "https://play-lh.googleusercontent.com/ekM_Iq5V0lwa3iDffQXxhToPmnIHR15IBa_X6BKmU0kvtA_UWjPq-wzJ05ZXrndATNFSwba0pHG-AL4KBfRR-Tw=w720",
+          "https://play-lh.googleusercontent.com/tiRPtkw3zuumGPjMDUy0im5gOKQeezKzICsmuHe4KpQCzxwq7eBVeKbtKJj4ke9y8iLu-viFXKKIcKvfhM84NJA=w720",
+          "https://play-lh.googleusercontent.com/eZt08losKriHrkrWnh3xZHvwTBbMvUqWF8iW81uJSYaL_zvpn3pWwHHbKwKNwFM17U9NjjhVWcZe3S-pNa-KjSY=w720",
+          "https://play-lh.googleusercontent.com/wWhW0H9UCDIIyJXVr5c_j_IBHdqjsvkjA9XJu9PNzIJo8lDDRNGBZkpWOeZ4fRUisKd25KIqPuOaT0nAjxYsu7I=w720"
+        ],
+        "subtitle": "شاهد ويا أصدقائك"
       },
       "keys": [
         "6c77ac67b7a7b905",
-        "312e7e61e3059354"
+        "312e7e61e3059354",
+        "d88e056b58ac79f9"
       ]
     }
   ]
