@@ -535,6 +535,66 @@
       "keys": [
         "c5097c1174cbfdfc"
       ]
+    },
+    {
+      "urls": [
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/rave/Rave.ipa",
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/rave/Rave_IPAStrong.ipa"
+      ],
+      "patch": {
+        "bundleIdentifier": "io.rave",
+        "developerName": "IPA Strong",
+        "version": "9.0",
+        "versionDate": "2026-12-05T16:23:15.568614+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/rave/Rave_IPAStrong.ipa",
+        "size": 150910655,
+        "versions": [
+          {
+            "version": "9.0",
+            "date": "2026-12-05T16:23:15.568614+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/rave/Rave_IPAStrong.ipa",
+            "size": 150910655,
+            "sha256": "0a8e5d9f961bf1e311de90ef4739f5ebd689ee9d4962c6e62166e422dcc8b302",
+            "buildVersion": "2897",
+            "minOSVersion": "18.6"
+          }
+        ],
+        "sha256": "0a8e5d9f961bf1e311de90ef4739f5ebd689ee9d4962c6e62166e422dcc8b302",
+        "minOSVersion": "18.6"
+      },
+      "seed": {
+        "name": "rave",
+        "bundleIdentifier": "io.rave",
+        "developerName": "IPA Strong",
+        "version": "9.0",
+        "versionDate": "2026-11-10T18:07:22.292374+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/rave/Rave.ipa",
+        "size": 161994733,
+        "iconURL": "",
+        "localizedDescription": "محذوف من ابل ستور",
+        "versions": [
+          {
+            "version": "9.0",
+            "date": "2026-11-10T18:07:22.292374+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/rave/Rave.ipa",
+            "size": 161994733,
+            "sha256": "23d2d5329a6c03619132c75dcea37bd39c64dfeb8fbde2601a821dffca54d252",
+            "buildVersion": "2897",
+            "minOSVersion": "18.6"
+          }
+        ],
+        "sha256": "23d2d5329a6c03619132c75dcea37bd39c64dfeb8fbde2601a821dffca54d252",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "minOSVersion": "18.6",
+        "_category": "Other",
+        "category": "other",
+        "_isNew": true
+      },
+      "keys": [
+        "6c77ac67b7a7b905",
+        "312e7e61e3059354"
+      ]
     }
   ]
 }
