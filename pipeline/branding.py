@@ -34,6 +34,9 @@ LINE_DROP = [
     re.compile(r'^\s*Tham gia nhóm hỗ trợ của TTJB.*$', re.I),
     re.compile(r'^\s*https?://t\.me/(?!ipastrong\b)\S+\s*$', re.I),
     re.compile(r'^.*https?://t\.me/(?!ipastrong\b)\S+ for other [^\n]*$', re.I),
+    # iKiraPlus credit: "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus"
+    re.compile(r'^.*(?:كيرا\s*بلس|@?ikira\s*plus).*$', re.I),
+    re.compile(r'^\s*تم\s+الرفع(?:\s+والنشر)?\s+بواسطة\b.*$'),
 ]
 INLINE = [
     (re.compile(r'\s*\bListed by (?:IPAOMTK|iOSvizor)\.?', re.I), ''),

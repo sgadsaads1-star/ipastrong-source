@@ -246,3 +246,11 @@ class GuardTest(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class IKiraCreditTest(unittest.TestCase):
+    def test_credit_line_removed_names_kept(self):
+        from pipeline import branding
+        text = 'لعبة نينتندو سويتش حصرية.\n\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus'
+        self.assertEqual(branding.clean_text(text), 'لعبة نينتندو سويتش حصرية.\n\n- قد تحتوي تحميل داخلي.')
+        self.assertEqual(branding.clean_text('تطبيق Hitv Kira.'), 'تطبيق Hitv Kira.')
