@@ -1,13 +1,13 @@
 {
   "checked": 400,
   "outcomes": {
-    "ok": 394,
-    "missing": 4,
-    "restricted": 2
+    "ok": 392,
+    "restricted": 5,
+    "missing": 3
   },
   "repaired": [],
   "unresolved": [],
-  "date": "2026-12-05T12:56:35.952632+00:00",
+  "date": "2026-12-05T13:00:57.305597+00:00",
   "inputApps": 4948,
   "outputApps": 4948,
   "preservedApps": 52,
@@ -185,8 +185,36 @@
     "rejectedRecords": 205
   },
   "deduplication": {
-    "removedApps": 38,
+    "removedApps": 42,
     "duplicates": [
+      {
+        "name": "Yacine TV",
+        "keptName": "Yacine TV",
+        "bundleIdentifier": "com.yazan.player",
+        "version": "1.0.1",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/yacine-tv/Yacine_TV_noWelcome.ipa"
+      },
+      {
+        "name": "Beegram-457.0.0",
+        "keptName": "Beegram-457.0.0",
+        "bundleIdentifier": "com.burbn.instagram",
+        "version": "457.0.0",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/beegram/Beegram_4.2.2.ipa"
+      },
+      {
+        "name": "Beegram-457.0.0",
+        "keptName": "Beegram-457.0.0",
+        "bundleIdentifier": "com.burbn.instagram",
+        "version": "457.0.0",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/beegram/Beegram_4.2.2.ipa"
+      },
+      {
+        "name": "gtok",
+        "keptName": "gtok",
+        "bundleIdentifier": "com.zhiliaoapp.musically",
+        "version": "47.6.0",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/gtok/gtok.2.6.1_IPAStrong.ipa"
+      },
       {
         "name": "YouMod + Tweaks",
         "keptName": "YouMod + Tweaks (driftywinds)",
