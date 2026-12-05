@@ -469,6 +469,72 @@
       "keys": [
         "3769236d12dc4f89"
       ]
+    },
+    {
+      "urls": [
+        "https://dl.ikiraplus.workers.dev/dl/pes_online_11.2.0"
+      ],
+      "patch": {
+        "bundleIdentifier": "com.kipas.football.ios",
+        "developerName": "IPA Strong",
+        "version": "11.2.0",
+        "versionDate": "2026-12-05T13:57:04.006272+00:00",
+        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pes_online_11.2.0",
+        "size": 3303981309,
+        "versions": [
+          {
+            "version": "11.2.0",
+            "date": "2026-12-05T13:57:04.006272+00:00",
+            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pes_online_11.2.0",
+            "size": 3303981309,
+            "sha256": "122a2400710945bc1b70b35f4e5cdbe8ad40929f20c40fa6fb1acb08f63688b3",
+            "buildVersion": "11.2.001",
+            "minOSVersion": "15.0"
+          }
+        ],
+        "sha256": "122a2400710945bc1b70b35f4e5cdbe8ad40929f20c40fa6fb1acb08f63688b3",
+        "minOSVersion": "15.0",
+        "name": "PES Online",
+        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/122a2400710945bc1b70b35f.png",
+        "localizedDescription": "بيس أونلاين — نسخة خاصة منفصلة عن eFootball العالمية، فيها أموال بلا حدود.\nتنثبت جنب النسخة العالمية لأن معرّفها مختلف (com.kipas.football.ios).",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "category": "games",
+        "_category": "Games",
+        "_subcategory": "Sports"
+      },
+      "seed": {
+        "bundleIdentifier": "com.kipas.football.ios",
+        "developerName": "IPA Strong",
+        "version": "11.2.0",
+        "versionDate": "2026-12-05T13:57:04.006272+00:00",
+        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pes_online_11.2.0",
+        "size": 3303981309,
+        "versions": [
+          {
+            "version": "11.2.0",
+            "date": "2026-12-05T13:57:04.006272+00:00",
+            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pes_online_11.2.0",
+            "size": 3303981309,
+            "sha256": "122a2400710945bc1b70b35f4e5cdbe8ad40929f20c40fa6fb1acb08f63688b3",
+            "buildVersion": "11.2.001",
+            "minOSVersion": "15.0"
+          }
+        ],
+        "sha256": "122a2400710945bc1b70b35f4e5cdbe8ad40929f20c40fa6fb1acb08f63688b3",
+        "minOSVersion": "15.0",
+        "name": "PES Online",
+        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/122a2400710945bc1b70b35f.png",
+        "localizedDescription": "بيس أونلاين — نسخة خاصة منفصلة عن eFootball العالمية، فيها أموال بلا حدود.\nتنثبت جنب النسخة العالمية لأن معرّفها مختلف (com.kipas.football.ios).",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "category": "games",
+        "_category": "Games",
+        "_subcategory": "Sports"
+      },
+      "keys": [
+        "c5097c1174cbfdfc"
+      ]
     }
   ]
 }
