@@ -169,7 +169,7 @@ class ManagementTests(unittest.TestCase):
         icon = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+j4e8AAAAASUVORK5CYII='
         manager.execute(self.root, 'edit', 'Test', {'iconURL': icon})
         saved = self.read()['apps'][0]['iconURL']
-        self.assertTrue(saved.startswith('https://raw.githubusercontent.com/sgad73055-code/ipastrong/main/assets/app-icons/owner-'))
+        self.assertTrue(saved.startswith('https://ipastrong.pages.dev/assets/app-icons/owner-'))
         assets = list((self.root / 'assets' / 'app-icons').iterdir())
         self.assertEqual(len(assets), 1)
         self.assertEqual(assets[0].read_bytes(), base64.b64decode(icon.split(',')[1]))

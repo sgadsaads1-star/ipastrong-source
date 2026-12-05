@@ -65,7 +65,7 @@
     const box = el('article', 'ci-card');
     const head = el('div', 'ci-head');
     const img = el('img'); img.alt = ''; img.width = img.height = 56; img.loading = 'lazy';
-    const fallback = 'https://raw.githubusercontent.com/sgad73055-code/ipastrong/main/source-icon.jpeg';
+    const fallback = 'https://ipastrong.pages.dev/source-icon.jpeg';
     img.src = https(item.x.iconURL) || fallback;
     img.addEventListener('error', () => { img.src = fallback; }, { once: true });
     const title = el('div');

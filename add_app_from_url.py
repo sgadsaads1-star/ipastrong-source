@@ -113,7 +113,7 @@ def extract_icon(path, root, metadata, sha256):
             destination = root / 'assets' / 'app-icons' / (sha256[:24] + '.png')
             destination.parent.mkdir(parents=True, exist_ok=True)
             destination.write_bytes(data)
-            return 'https://raw.githubusercontent.com/sgad73055-code/ipastrong/main/assets/app-icons/' + destination.name
+            return 'https://ipastrong.pages.dev/assets/app-icons/' + destination.name
     return ''
 
 
@@ -165,7 +165,7 @@ def extract_release_icon(url, root, sha256):
         destination = root / 'assets' / 'app-icons' / name
         destination.parent.mkdir(parents=True, exist_ok=True)
         destination.write_bytes(data)
-        return 'https://raw.githubusercontent.com/sgad73055-code/ipastrong/main/assets/app-icons/' + name
+        return 'https://ipastrong.pages.dev/assets/app-icons/' + name
     except (OSError, ValueError, KeyError, TypeError, json.JSONDecodeError):
         # A missing or inaccessible release cover must not block a valid IPA import.
         return ''

@@ -1,4 +1,4 @@
-export const REPO='sgad73055-code/ipastrong';
+export const REPO='sgadsaads1-star/ipastrong-source';
 export const WORKFLOW='manage-apps.yml';
 export const RAW='https://raw.githubusercontent.com/'+REPO+'/refs/heads/main/ipastrong.json';
 export const REPO_API='https://api.github.com/repos/'+REPO;

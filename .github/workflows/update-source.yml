@@ -1,0 +1,86 @@
+name: Update IPA Strong source and publish to Cloudflare
+
+# كل 6 ساعات: يحدّث ipastrong.json من السورسات، يصلّح ويحذف المكرر والمحظور،
+# يحفظ آخر نسخة سليمة، وبعدين ينشر الموقع كله على Cloudflare Pages (مشروع ipastrong).
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: update = تحديث ونشر، rollback = رجوع لآخر نسخة سليمة، deploy = نشر بس بدون تحديث
+        type: choice
+        default: update
+        options: [update, rollback, deploy]
+  schedule:
+    - cron: '17 */6 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ipastrong-source-writer
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Test maintenance protections
+        run: |
+          python3 -m unittest test_source_guard test_pipeline test_blocked_apps test_manage_catalog test_catalog_limit test_download_fix -v
+
+      - name: Refresh and repair
+        if: github.event.inputs.action == 'update' || github.event_name == 'schedule'
+        run: python3 source_guard.py --audit-limit 400
+
+      - name: Restore last-good source
+        if: github.event.inputs.action == 'rollback'
+        run: python3 source_guard.py --rollback
+
+      - name: Refresh site-only apps
+        if: github.event.inputs.action == 'update' || github.event_name == 'schedule'
+        continue-on-error: true
+        run: python3 tools/site_extra.py
+
+      - name: Check the source before publishing
+        run: |
+          python3 - <<'PY'
+          import json
+          d = json.load(open('ipastrong.json', encoding='utf-8'))
+          n = len(d.get('apps', []))
+          print('apps:', n)
+          assert n >= 1000, f'only {n} apps — refusing to publish a broken source'
+          PY
+
+      - name: Save to the repository
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add ipastrong.json
+          for f in source-health.json source-health-report.json backups/ipastrong.last-good.json.gz status.json site-extra-apps.json; do
+            [ -f "$f" ] && git add "$f"
+          done
+          git diff --cached --quiet || { git commit -m 'Maintain and verify IPA Strong source'; git push; }
+
+      - name: Publish to Cloudflare Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "::warning::CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID not set — skipping publish"; exit 0
+          fi
+          mkdir -p ../site
+          rsync -a --exclude '.git' --exclude '.github' --exclude '__pycache__' ./ ../site/
+          npx --yes wrangler@3 pages deploy ../site --project-name=ipastrong --branch=main --commit-dirty=true
+
+      - name: Check the live source
+        if: success()
+        run: |
+          sleep 20
+          curl -fsS https://ipastrong.pages.dev/ipastrong.json | python3 -c "import json,sys;d=json.load(sys.stdin);print('live apps:',len(d['apps']));assert len(d['apps'])>=1000"

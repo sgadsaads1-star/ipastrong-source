@@ -53,7 +53,7 @@ def prepare_icon(value):
     except (KeyError, ValueError, binascii.Error) as error:
         raise ValueError('Icon upload must be a small JPEG or PNG image') from error
     name = 'owner-' + hashlib.sha256(data).hexdigest()[:24] + '.' + extension
-    url = 'https://raw.githubusercontent.com/sgad73055-code/ipastrong/main/assets/app-icons/' + name
+    url = 'https://ipastrong.pages.dev/assets/app-icons/' + name
     return url, ('assets/app-icons/' + name, data)
 
 

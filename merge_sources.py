@@ -212,7 +212,7 @@ def build(base, responses):
     apps = list(unique.values())
     apps = expand_social(apps)
     output["apps"] = apps
-    output["iconURL"] = 'https://raw.githubusercontent.com/sgad73055-code/ipastrong/main/source-icon.jpeg'
+    output["iconURL"] = 'https://ipastrong.pages.dev/source-icon.jpeg'
     metadata = output.get("META")
     if not isinstance(metadata, dict):
         metadata = {}

@@ -3,7 +3,7 @@
    القراءة والتصنيف والبحث مثل النسخة السابقة. الجديد: الضغط على أي تطبيق
    يفتح بطاقة مميزاته بنفس مكانه (تحت صفّه مباشرةً) بدل النافذة المنبثقة. */
 
-const LOGO = 'https://raw.githubusercontent.com/sgad73055-code/ipastrong/main/source-icon.jpeg';
+const LOGO = 'https://ipastrong.pages.dev/source-icon.jpeg';
 const TG = 'https://t.me/ipastrong';
 const PLACEHOLDER = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80"><rect width="80" height="80" rx="18" fill="#e9e2d7"/><g fill="none" stroke="#7a838e" stroke-width="2"><rect x="22" y="22" width="14" height="14" rx="4"/><rect x="44" y="22" width="14" height="14" rx="4"/><rect x="22" y="44" width="14" height="14" rx="4"/><rect x="44" y="44" width="14" height="14" rx="4"/></g></svg>');
 const $ = id => document.getElementById(id);

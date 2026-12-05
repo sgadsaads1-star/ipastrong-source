@@ -1,7 +1,7 @@
 {
   "name": "IPA STORE",
   "identifier": "com.ipastrong.store",
-  "sourceURL": "https://raw.githubusercontent.com/sgad73055-code/ipastrong/main/IPA-STORE.json",
+  "sourceURL": "https://ipastrong.pages.dev/IPA-STORE.json",
   "website": "https://t.me/ipastrong",
   "news": [
     {
@@ -9,7 +9,7 @@
       "identifier": "com.ikiraplus.certpaid",
       "caption": "IPA STORE — تطبيقات IPA وخدمات iOS",
       "date": "2026-08-22",
-      "imageURL": "https://raw.githubusercontent.com/sgad73055-code/ipastrong/main/ipa-store-banner.png",
+      "imageURL": "https://ipastrong.pages.dev/ipa-store-banner.png",
       "url": "https://t.me/ipastrong"
     },
     {
@@ -17,7 +17,7 @@
       "identifier": "com.ikiraplus.card",
       "caption": "IPA STORE — تطبيقات IPA وخدمات iOS",
       "date": "2026-05-11",
-      "imageURL": "https://raw.githubusercontent.com/sgad73055-code/ipastrong/main/ipa-store-banner.png",
+      "imageURL": "https://ipastrong.pages.dev/ipa-store-banner.png",
       "url": "https://t.me/ipastrong"
     }
   ],

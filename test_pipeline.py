@@ -23,7 +23,7 @@ def app(name='Game', dev='Unknown', desc='', url='https://example.org/a.ipa', bu
 
 def source(*apps):
     return {'name': 'ipastrong', 'identifier': 'com.ipastrong.store',
-            'sourceURL': 'https://raw.githubusercontent.com/sgad73055-code/ipastrong/main/ipastrong.json',
+            'sourceURL': 'https://ipastrong.pages.dev/ipastrong.json',
             'apps': list(apps)}
 
 
