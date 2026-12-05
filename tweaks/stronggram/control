@@ -1,0 +1,10 @@
+Package: com.ipastrong.stronggram
+Name: StrongGram
+Version: 0.1.1
+Architecture: iphoneos-arm
+Description: StrongGram by Sajjad (IPA Strong). Based on SCInsta by SoCuul (GPL-3.0).
+Homepage: https://github.com/sgad73055-code/ipastrong
+Maintainer: Sajjad
+Author: Sajjad, SoCuul
+Section: Tweaks
+Depends: mobilesubstrate

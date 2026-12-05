@@ -1,0 +1,466 @@
+{
+  "checked": 400,
+  "outcomes": {
+    "ok": 400
+  },
+  "repaired": [],
+  "unresolved": [],
+  "date": "2026-12-03T08:11:30.148482+00:00",
+  "inputApps": 4898,
+  "outputApps": 4898,
+  "preservedApps": 52,
+  "recoveredPublishedSource": false,
+  "removedApps": 111,
+  "catalogPolicy": {
+    "removedApps": 111,
+    "removedVersions": 9
+  },
+  "upstream": {
+    "sources": [
+      {
+        "source": "https://repository.apptesters.org",
+        "apps": 10566,
+        "error": null
+      },
+      {
+        "source": "https://ipa.cypwn.xyz/cypwn.json",
+        "apps": 210,
+        "error": null
+      },
+      {
+        "source": "https://wuxu1.github.io/wuxu-complete.json",
+        "apps": 36,
+        "error": null
+      },
+      {
+        "source": "https://wuxu1.github.io/wuxu-complete-plus.json",
+        "apps": 36,
+        "error": null
+      },
+      {
+        "source": "https://repo.ikghd.me/repo.json",
+        "apps": 3,
+        "error": null
+      },
+      {
+        "source": "https://check0ver.site/repo.json",
+        "apps": 0,
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "https://quarksources.github.io/dist/quantumsource%2B%2B.min.json",
+        "apps": 35,
+        "error": null
+      },
+      {
+        "source": "https://cdn.altstore.io/file/altstore/apps.json",
+        "apps": 6,
+        "error": null
+      },
+      {
+        "source": "https://alts.lao.sb/source.json",
+        "apps": 1,
+        "error": null
+      },
+      {
+        "source": "https://ipa.thuthuatjb.com/repo",
+        "apps": 10495,
+        "error": null
+      },
+      {
+        "source": "https://repo.ethsign.fyi",
+        "apps": 0,
+        "error": "Expecting value: line 1 column 1 (char 0)"
+      },
+      {
+        "source": "https://source.ryuksign.com/",
+        "apps": 9,
+        "error": null
+      },
+      {
+        "source": "https://pokemmo.eu/altstore/",
+        "apps": 1,
+        "error": null
+      },
+      {
+        "source": "https://tiny.one/SpotC",
+        "apps": 2,
+        "error": null
+      },
+      {
+        "source": "https://xitrix.github.io/iTorrent/AltStore.json",
+        "apps": 1,
+        "error": null
+      },
+      {
+        "source": "https://ish.app/altstore.json",
+        "apps": 1,
+        "error": null
+      },
+      {
+        "source": "https://repo.madari.media/nightly/repo.json",
+        "apps": 0,
+        "error": "Source returned no usable apps"
+      },
+      {
+        "source": "https://github.com/dvntm0/AltStore/raw/refs/heads/main/feather.json",
+        "apps": 2,
+        "error": null
+      },
+      {
+        "source": "https://raw.githubusercontent.com/notrifty1/riftysrepo/refs/heads/main/reposource.json",
+        "apps": 5,
+        "error": null
+      },
+      {
+        "source": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/master/AltStore/apps.json",
+        "apps": 3,
+        "error": null
+      },
+      {
+        "source": "https://enmity-mod.github.io/repo/altstore.json",
+        "apps": 1,
+        "error": null
+      },
+      {
+        "source": "https://github.com/khcrysalis/Feather/raw/main/app-repo.json",
+        "apps": 1,
+        "error": null
+      },
+      {
+        "source": "https://raw.githubusercontent.com/Nyasami/Ksign/refs/heads/main/repo.json",
+        "apps": 1,
+        "error": null
+      },
+      {
+        "source": "https://buildbot.libretro.com/stable/altstore.json",
+        "apps": 1,
+        "error": null
+      },
+      {
+        "source": "https://provenance-emu.com/apps.json",
+        "apps": 0,
+        "error": "Selected apps unavailable; retaining previous entries"
+      },
+      {
+        "source": "https://alt.getutm.app",
+        "apps": 1,
+        "error": null
+      },
+      {
+        "source": "https://azu0609.github.io/repo/altstore_repo.json",
+        "apps": 1,
+        "error": null
+      },
+      {
+        "source": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/master/AltStore/nyx.json",
+        "apps": 1,
+        "error": null
+      },
+      {
+        "source": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/master/AltStore/theta.json",
+        "apps": 1,
+        "error": null
+      },
+      {
+        "source": "https://raw.githubusercontent.com/lo-cafe/winston-altstore/main/apps.json",
+        "apps": 1,
+        "error": null
+      },
+      {
+        "source": "https://connect.sidestore.io/apps.json",
+        "apps": 2,
+        "error": null
+      },
+      {
+        "source": "https://raw.githubusercontent.com/927tx/IPA-Vault/refs/heads/main/ipavaultsource.json",
+        "apps": 81,
+        "error": null
+      }
+    ],
+    "inputRecords": 25231,
+    "outputApps": 5807,
+    "rejectedRecords": 203
+  },
+  "deduplication": {
+    "removedApps": 38,
+    "duplicates": [
+      {
+        "name": "YouMod + Tweaks",
+        "keptName": "YouMod + Tweaks (driftywinds)",
+        "bundleIdentifier": "com.google.ios.youtube",
+        "version": "21.47.6",
+        "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.40/70141015-6cd5-4c7e-90ad-7911d1cfd0YM.ipa"
+      },
+      {
+        "name": "Caliber",
+        "keptName": "Caliber",
+        "bundleIdentifier": "com.caliberfitness.app",
+        "version": "5.14.0",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-07-2026/Caliber_5.14.0_Premium_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "Messenger",
+        "keptName": "Messenger",
+        "bundleIdentifier": "com.facebook.Messenger",
+        "version": "565.0.0",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-06-2026/Messenger_565.0.0_Premium_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "FaceLab",
+        "keptName": "FaceLab",
+        "bundleIdentifier": "com.lyrebirdstudio.facelab",
+        "version": "5.2.0",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-06-2026/FaceLab_5.2.0_Premium_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "AdobeFresco",
+        "keptName": "AdobeFresco",
+        "bundleIdentifier": "com.adobe.fresco.ios",
+        "version": "7.3.0",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-05-2026/AdobeFresco_7.3.0_IAP_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "InShot",
+        "keptName": "InShot",
+        "bundleIdentifier": "com.camerasideas.InstaShot",
+        "version": "1.96.0",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-05-2026/InShot_1.96.0_Pro_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "Analogue",
+        "keptName": "Analogue",
+        "bundleIdentifier": "Cristian-Teichner.Analogue",
+        "version": "1.4",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-05-2026/Analogue_1.4_Pro_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "Lightroom",
+        "keptName": "Lightroom",
+        "bundleIdentifier": "com.adobe.lrmobilephone",
+        "version": "11.2.2",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-03-2026/Lightroom_11.2.2_Premium_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "MyFitnessPal",
+        "keptName": "MyFitnessPal",
+        "bundleIdentifier": "com.myfitnesspal.mfp",
+        "version": "26.9.1",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-03-2026/MyFitnessPal_26.9.1_Premium_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "Pillow",
+        "keptName": "Pillow",
+        "bundleIdentifier": "com.neybox.Pillow",
+        "version": "6.2.8",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-03-2026/Pillow_6.2.8_Premium_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "superagent",
+        "keptName": "superagent",
+        "bundleIdentifier": "com.agent.super.extension.safari",
+        "version": "3.48.0",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-03-2026/superagent_3.48.0_Premium_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "Videoleap",
+        "keptName": "Videoleap",
+        "bundleIdentifier": "com.lightricks.Enlight-Video",
+        "version": "2.82",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-03-2026/Videoleap_2.82_Pro_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "SimplySing",
+        "keptName": "SimplySing",
+        "bundleIdentifier": "com.joytunes.Sing",
+        "version": "3.0.1",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-03-2026/SimplySing_3.0.1_Premium_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "Notability",
+        "keptName": "Notability",
+        "bundleIdentifier": "com.gingerlabs.Notability",
+        "version": "15.4.2",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-03-2026/Notability_15.4.2_Plus_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "Unfold",
+        "keptName": "Unfold",
+        "bundleIdentifier": "com.moonlab.unfoldstories",
+        "version": "8.155.1",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-03-2026/Unfold_8.155.1_Plus_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "GOWOD",
+        "keptName": "GOWOD",
+        "bundleIdentifier": "eu.gowod",
+        "version": "5.5.8",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-03-2026/GOWOD_5.5.8_Premium_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "Uplens",
+        "keptName": "Uplens",
+        "bundleIdentifier": "app.uplens",
+        "version": "3.4.10",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-03-2026/Uplens_3.4.10_Pro_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "Peachy",
+        "keptName": "Peachy",
+        "bundleIdentifier": "com.camerasideas.Peachy",
+        "version": "2.10.0",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-02-2026/Peachy_2.10.0_Pro_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "SoundLab",
+        "keptName": "SoundLab",
+        "bundleIdentifier": "com.castpeer.audioroom.ios",
+        "version": "2.10.6",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-02-2026/SoundLab_2.10.6_Pro_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "Elevate",
+        "keptName": "Elevate",
+        "bundleIdentifier": "com.elevateapp.elevate",
+        "version": "5.229.0",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-02-2026/Elevate_5.229.0_Pro_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "Osmosis",
+        "keptName": "Osmosis",
+        "bundleIdentifier": "com.osmose-it.osmosis",
+        "version": "6.0.3",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-02-2026/Osmosis_6.0.3_Premium_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "Stemz",
+        "keptName": "Stemz",
+        "bundleIdentifier": "com.mwm.stems",
+        "version": "4.03.06",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-02-2026/Stemz_4.03.06_Premium_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "1Blocker",
+        "keptName": "1Blocker",
+        "bundleIdentifier": "com.khanov.BlockerX",
+        "version": "6.4.3",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-02-2026/1Blocker_6.4.3_Pro_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "FLTR",
+        "keptName": "FLTR",
+        "bundleIdentifier": "com.feelty",
+        "version": "4.21.0",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-02-2026/FLTR_4.21.0_Pro_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "SimplyGuitar",
+        "keptName": "SimplyGuitar",
+        "bundleIdentifier": "com.joytunes.SimplyGuitar",
+        "version": "10.14",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-01-2026/SimplyGuitar_10.14_Premium_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "SimplyPiano",
+        "keptName": "SimplyPiano",
+        "bundleIdentifier": "com.joytunes.asla",
+        "version": "9.10.52",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-01-2026/SimplyPiano_9.10.52_Premium_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "Busuu",
+        "keptName": "Busuu",
+        "bundleIdentifier": "com.busuu.english.app",
+        "version": "29.28.0",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-01-2026/Busuu_29.28.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "Scanner",
+        "keptName": "Scanner",
+        "bundleIdentifier": "com.apalonapps.pdffree",
+        "version": "3.7.2",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-01-2026/Scanner_3.7.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "UpNote",
+        "keptName": "UpNote",
+        "bundleIdentifier": "com.getupnote.ios",
+        "version": "9.16.0",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-12-2025/UpNote_9.16.0_Premium_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "Lyfta",
+        "keptName": "Lyfta",
+        "bundleIdentifier": "com.lyftaios",
+        "version": "1.129",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2025/Lyfta_1.129_Premium_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "DtdSounds",
+        "keptName": "DtdSounds",
+        "bundleIdentifier": "com.dtd.aroundu",
+        "version": "2.4.5",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2025/DtdSounds_2.4.5_Premium_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "Action",
+        "keptName": "Action",
+        "bundleIdentifier": "com.future.kapi",
+        "version": "3.25.0",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2025/Action_3.25.0_Premium_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "Labbet",
+        "keptName": "Labbet",
+        "bundleIdentifier": "app.labbet.labbet",
+        "version": "2.50",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-11-2025/Labbet_2.50_Premium_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "BEAT",
+        "keptName": "BEAT",
+        "bundleIdentifier": "reels-maker-one",
+        "version": "1.22.0",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-10-2025/BEAT_1.22.0_Pro_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "Wallpapers",
+        "keptName": "Wallpapers",
+        "bundleIdentifier": "com.apalonapps.wallpaperspys",
+        "version": "2.1",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-10-2025/Wallpapers_2.1_Premium_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "Mercury",
+        "keptName": "Mercury",
+        "bundleIdentifier": "com.tripleglazedstudios.Weather",
+        "version": "3.0.1",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-10-2025/Mercury_3.0.1_Pro_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "Dropshare",
+        "keptName": "Dropshare",
+        "bundleIdentifier": "net.mkswap.Dropshare-iOS",
+        "version": "3.56",
+        "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-09-2025/Dropshare_3.56_Pro_%40thisismanpreets_apptesters.org.ipa"
+      },
+      {
+        "name": "Spotify++8.6.94",
+        "keptName": "Spotify++8.6.94_CyPwn",
+        "bundleIdentifier": "com.spotify.client",
+        "version": "8.6.94",
+        "downloadURL": "https://ipa.cypwn.xyz/ipas/Spotify++8.6.94_CyPwn.ipa"
+      }
+    ],
+    "mirrors": {
+      "removedMirrors": 777
+    }
+  },
+  "blockedFamilies": {
+    "removedApps": 36,
+    "strippedCredits": 0
+  },
+  "catalogLimit": {
+    "removedApps": 0
+  }
+}

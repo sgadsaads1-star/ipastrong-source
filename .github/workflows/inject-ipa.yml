@@ -1,0 +1,86 @@
+name: Inject dylib into IPA
+
+# من GitHub (حتى من الموبايل): Actions → Inject dylib into IPA → Run workflow
+# حط رابط الـ IPA، وبعد دقيقة أو دقيقتين يطلعلك رابط الملف المحقون بملخص التشغيل.
+on:
+  workflow_dispatch:
+    inputs:
+      ipa_url:
+        description: 'رابط IPA مباشر (https)'
+        required: true
+      welcome:
+        description: 'حقن رسالة IPA Strong الترحيبية'
+        type: boolean
+        default: true
+      extra_dylib_url:
+        description: 'رابط dylib إضافي (اختياري)'
+        required: false
+        default: ''
+      release_tag:
+        description: 'اسم الريليس اللي ينرفع بيه الملف'
+        required: false
+        default: 'injected'
+
+permissions:
+  contents: write
+
+jobs:
+  inject:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      IPA_URL: ${{ inputs.ipa_url }}
+      EXTRA_URL: ${{ inputs.extra_dylib_url }}
+      WELCOME: ${{ inputs.welcome }}
+      TAG: ${{ inputs.release_tag }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tools/inject
+            inject
+      - name: Download
+        run: |
+          set -eu
+          case "$IPA_URL" in https://*) ;; *) echo "الرابط لازم يبدي بـ https://"; exit 1;; esac
+          case "$TAG" in *[!A-Za-z0-9._-]*|'') echo "اسم الريليس غير صالح"; exit 1;; esac
+          mkdir -p work
+          curl -fL --retry 3 --max-filesize 4000000000 -o work/in.ipa -- "$IPA_URL"
+          NAME=$(python3 -c 'import os,re,sys,urllib.parse as u;n=os.path.basename(u.unquote(u.urlsplit(sys.argv[1]).path));n=re.sub(r"\.t?ipa$","",n,flags=re.I) or "app";print(re.sub(r"[^A-Za-z0-9._-]+","_",n).strip("._")[:80] or "app")' "$IPA_URL")
+          echo "OUT_NAME=${NAME}_IPAStrong.ipa" >> "$GITHUB_ENV"
+          : > work/dylibs.txt
+          if [ "$WELCOME" = "true" ]; then echo "$PWD/inject/IPAStrongWelcome.dylib" >> work/dylibs.txt; fi
+          if [ -n "$EXTRA_URL" ]; then
+            case "$EXTRA_URL" in https://*) ;; *) echo "رابط الـ dylib لازم يبدي بـ https://"; exit 1;; esac
+            EN=$(python3 -c 'import os,re,sys,urllib.parse as u;n=os.path.basename(u.unquote(u.urlsplit(sys.argv[1]).path));n=re.sub(r"[^A-Za-z0-9._+-]+","_",n);print(n if n.endswith(".dylib") else "Extra.dylib")' "$EXTRA_URL")
+            mkdir -p work/extra; curl -fL --retry 3 --max-filesize 200000000 -o "work/extra/$EN" -- "$EXTRA_URL"
+            echo "$PWD/work/extra/$EN" >> work/dylibs.txt
+          fi
+          [ -s work/dylibs.txt ] || { echo "ما اكو dylib للحقن"; exit 1; }
+      - name: Inject
+        run: |
+          set -eu
+          cp work/in.ipa work/cur.ipa
+          while read -r D; do
+            python3 -I tools/inject/ipa_inject.py work/cur.ipa "$D" work/next.ipa | tee -a work/report.jsonl
+            mv work/next.ipa work/cur.ipa
+          done < work/dylibs.txt
+          mv work/cur.ipa "work/$OUT_NAME"
+      - name: Upload to release
+        run: |
+          set -eu
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "IPA Strong — injected IPAs" --notes "ملفات IPA محقونة (غير موقّعة)."
+          gh release upload "$TAG" "work/$OUT_NAME" --clobber
+          URL="https://github.com/${GITHUB_REPOSITORY}/releases/download/${TAG}/${OUT_NAME}"
+          SIZE=$(stat -c %s "work/$OUT_NAME"); SHA=$(sha256sum "work/$OUT_NAME" | cut -d' ' -f1)
+          {
+            echo "## ✅ تم الحقن"
+            echo ""
+            echo "**الرابط:** $URL"
+            echo ""
+            echo "- الحجم: $SIZE"
+            echo "- sha256: \`$SHA\`"
+            echo '```json'; cat work/report.jsonl; echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          echo "$URL"

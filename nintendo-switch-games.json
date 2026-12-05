@@ -1,0 +1,195 @@
+{
+  "name": "IPA Strong — Nintendo Switch Games",
+  "category": "ألعاب Nintendo Switch",
+  "updatedAt": "2026-11-30",
+  "note": "ألعاب مضافة إلى تصنيف الألعاب في مكتبة IPA Strong.",
+  "games": [
+    {
+      "id": "switch-game-001",
+      "name": "Solateria",
+      "version": "1.0.5",
+      "category": "games",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/solateria-1.0.5-ikiraplus-2",
+      "localizedDescription": "مغامرة أكشن بأسلوب Metroidvania بعالم مرسوم يدوياً، تعتمد على صدّ هجمات الأعداء والتوقيت الدقيق في المعارك.",
+      "developerName": "Nintendo Switch",
+      "iconURL": "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000122978/cc0a05c6807b53ee2f6334e8def5886ac3852dae53aa2cc042e2e0b5317ca878",
+      "collectionCategory": "nintendo"
+    },
+    {
+      "id": "switch-game-002",
+      "name": "Air Strike Command: Tactical Assault Operation",
+      "version": "1.0.0",
+      "category": "games",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/air_strike_command_tactical_assault_operation_1.0.0_ikiraplus-2",
+      "localizedDescription": "لعبة تصويب وتكتيك عسكري تضعك في مواجهات قتالية تتطلب التخطيط واختيار أسلوب الهجوم المناسب.",
+      "developerName": "Nintendo Switch",
+      "iconURL": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co8jhv.jpg",
+      "collectionCategory": "nintendo"
+    },
+    {
+      "id": "switch-game-003",
+      "name": "Mario vs. Donkey Kong",
+      "version": "1.0.1",
+      "category": "games",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/mario-vs-donkey-kong-1.0.1-ikiraplus-1",
+      "localizedDescription": "مغامرة منصات تجمع ماريو ودونكي كونغ في مراحل مليئة بالألغاز والتحديات لإنقاذ الألعاب المسروقة.",
+      "developerName": "Nintendo Switch",
+      "iconURL": "https://raw.githubusercontent.com/dukantic/nxnative_patch/7c715db29331742f9a9bd67f58fc81ce463bd4d/docs/images/mario-vs-donkey-kong.jpg",
+      "collectionCategory": "nintendo"
+    },
+    {
+      "id": "switch-game-004",
+      "name": "Cult of the Lamb",
+      "version": "1.5.27",
+      "category": "games",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/cult-of-the-lamb-1.5.27-ikiraplus-2",
+      "localizedDescription": "مزيج من الأكشن وإدارة الطقوس وبناء الطائفة؛ استكشف عالماً غريباً وواجه زعماء خطرين.",
+      "developerName": "Nintendo Switch",
+      "iconURL": "https://raw.githubusercontent.com/dukantic/nxnative_patch/7c715db29331742f9a9bd67f58fc81ce463bd4d/docs/images/cult-of-the-lamb.jpg",
+      "collectionCategory": "nintendo"
+    },
+    {
+      "id": "switch-game-005",
+      "name": "Super Mario 3D World + Bowser’s Fury",
+      "version": "1.2.2",
+      "category": "games",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/super_mario_3d_world_bowsers_fury_1.2.2_ikiraplus-2",
+      "localizedDescription": "انطلق في مغامرة ماريو ثلاثية الأبعاد، وأنقذ مملكة المخلوقات مع إضافة Bowser’s Fury المليئة بالتحديات.",
+      "developerName": "Nintendo Switch",
+      "iconURL": "https://raw.githubusercontent.com/dukantic/nxnative_patch/7c715db29331742f9a9bd67f58fc81ce463bd4d/docs/images/super-mario-3d-world.jpg",
+      "collectionCategory": "nintendo"
+    },
+    {
+      "id": "switch-game-006",
+      "name": "Ready or Nowhere",
+      "version": "1.0.0",
+      "category": "games",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ready-or-nowhere-1.0.0-ikiraplus-2",
+      "localizedDescription": "تجربة مغامرة وأكشن تعتمد على الاستكشاف وتجاوز العقبات في عالم مليء بالمواقف غير المتوقعة.",
+      "developerName": "Nintendo Switch",
+      "iconURL": "https://images.igdb.com/igdb/image/upload/t_1080p/ar6fcd.jpg",
+      "collectionCategory": "nintendo"
+    },
+    {
+      "id": "switch-game-007",
+      "name": "Last Night of Winter",
+      "version": "1.0.1",
+      "category": "games",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/last-nightof-winter_1.0.1",
+      "localizedDescription": "مغامرة خيالية بطابع شتوي تجمع الاستكشاف والألغاز والأجواء القصصية الهادئة.",
+      "developerName": "Nintendo Switch",
+      "iconURL": "https://image.api.playstation.com/vulcan/ap/rnd/202405/3110/52c4d7b592b727b2774c720a47ad0d07bbf322c9274e1861.png",
+      "collectionCategory": "nintendo"
+    },
+    {
+      "id": "switch-game-008",
+      "name": "NieR: Automata – The End of YoRHa Edition",
+      "version": "1.0",
+      "category": "games",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/nie-r-automata-the-endof-yo-r-ha-edition_1.0",
+      "localizedDescription": "أكشن RPG في عالم خيال علمي، تقاتل فيه بشخصيات آلية وتكشف أسرار حرب بين البشر والآلات.",
+      "developerName": "Nintendo Switch",
+      "iconURL": "https://raw.githubusercontent.com/dukantic/nxnative_patch/7c715db29331742f9a9bd67f58fc81ce463bd4d/docs/images/nier-automata.png",
+      "collectionCategory": "nintendo"
+    },
+    {
+      "id": "switch-game-009",
+      "name": "Moomin: Midsummer Madness",
+      "version": "1.0.1",
+      "category": "games",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/moomin-midsummer-madness_1.0.1",
+      "localizedDescription": "مغامرة لطيفة في عالم مومين، مع استكشاف ومهام وأجواء صيفية مناسبة لمحبي الألعاب القصصية.",
+      "developerName": "Nintendo Switch",
+      "iconURL": "https://images.nintendolife.com/c6cbb1917cd34/moomin-midsummer-madness-cover.cover_large.jpg",
+      "collectionCategory": "nintendo"
+    },
+    {
+      "id": "switch-game-010",
+      "name": "Dragon Ball: Sparking! ZERO",
+      "version": "1.0",
+      "category": "games",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/dragonball-sparking-zero_1.0",
+      "localizedDescription": "قتال أنمي سريع يجمع شخصيات Dragon Ball في مواجهات قوية وساحات قابلة للتدمير.",
+      "developerName": "Nintendo Switch",
+      "iconURL": "https://cdn.cloudflare.steamstatic.com/steam/apps/1790600/library_600x900.jpg",
+      "collectionCategory": "nintendo"
+    },
+    {
+      "id": "switch-game-011",
+      "name": "Dragon Sinker: Descendants of Legend",
+      "version": "1.0.3",
+      "category": "games",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/dragon-sinker-descendantsof-legend_1.0.3",
+      "localizedDescription": "لعبة RPG كلاسيكية بنظام قتال وأدوار، تقود فيها مجموعة أبطال في رحلة لإنقاذ عالم خيالي.",
+      "developerName": "Nintendo Switch",
+      "iconURL": "https://nintendoeverything.com/wp-content/uploads/dragon-sinker-2.jpg",
+      "collectionCategory": "nintendo"
+    },
+    {
+      "id": "switch-game-012",
+      "name": "Monument Valley 3",
+      "version": "1.5.20160",
+      "category": "games",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/monument-valley3-v1.5.20160",
+      "localizedDescription": "واصل رحلة Monument Valley عبر ألغاز هندسية وممرات مستحيلة ومناظر فنية هادئة.",
+      "developerName": "Nintendo Switch",
+      "iconURL": "https://cdn.cloudflare.steamstatic.com/steam/apps/3132930/library_600x900.jpg",
+      "collectionCategory": "nintendo"
+    },
+    {
+      "id": "switch-game-013",
+      "name": "Monument Valley 2",
+      "version": "1.0.385",
+      "category": "games",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/monument-valley2-v1.0.385-1",
+      "localizedDescription": "حل ألغاز معمارية تعتمد على المنظور والخدع البصرية، ورافق الأم وابنتها في رحلة عبر عالم ساحر.",
+      "developerName": "Nintendo Switch",
+      "iconURL": "https://cdn.cloudflare.steamstatic.com/steam/apps/1927740/library_600x900.jpg",
+      "collectionCategory": "nintendo"
+    },
+    {
+      "id": "switch-game-014",
+      "name": "Blasphemous 2",
+      "version": "1.0.8",
+      "category": "games",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/blasphemous2-v1.0.8",
+      "localizedDescription": "أكشن وتحديات صعبة في عالم مظلم مستوحى من الفن القوطي، مع معارك زعماء واستكشاف متواصل.",
+      "developerName": "Nintendo Switch",
+      "iconURL": "https://raw.githubusercontent.com/dukantic/nxnative_patch/7c715db29331742f9a9bd67f58fc81ce463bd4d/docs/images/blasphemous-2.png",
+      "collectionCategory": "nintendo"
+    },
+    {
+      "id": "switch-game-015",
+      "name": "Hollow Knight: Silksong",
+      "version": "1.0.40",
+      "category": "games",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/hollow-knight-silksong_1.0.40",
+      "localizedDescription": "مغامرة Metroidvania في عالم مرسوم يدوياً، تلعب فيها بشخصية Hornet وتواجه أعداء وزعماء متنوعين.",
+      "developerName": "Nintendo Switch",
+      "iconURL": "https://raw.githubusercontent.com/dukantic/nxnative_patch/7c715db29331742f9a9bd67f58fc81ce463bd4d/docs/images/hollow-knight-silksong.jpg",
+      "collectionCategory": "nintendo"
+    },
+    {
+      "id": "switch-game-016",
+      "name": "Farlands",
+      "version": "1.0.4",
+      "category": "games",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/farlands_1.0.4-1",
+      "localizedDescription": "محاكاة زراعة واستكشاف في عالم مفتوح؛ ازرع واعتنِ بالمزرعة ووسّع حياتك في الريف.",
+      "developerName": "Nintendo Switch",
+      "iconURL": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2907/015a52736ffce25485d74c09aa95432a3874600175361b57.png",
+      "collectionCategory": "nintendo"
+    },
+    {
+      "id": "switch-game-017",
+      "name": "Football 26: League Superstar",
+      "version": "1.0.0",
+      "category": "games",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/football-26-league-superstar_1.0.0",
+      "localizedDescription": "لعبة كرة قدم وإدارة فريق، نافس في الدوري وطوّر تشكيلتك للوصول إلى لقب البطولة.",
+      "developerName": "Nintendo Switch",
+      "iconURL": "https://image.api.playstation.com/vulcan/ap/rnd/202508/0712/64afe08ab78ace0e2219c7f102cae444f658400f89d57b20.png",
+      "collectionCategory": "nintendo"
+    }
+  ]
+}

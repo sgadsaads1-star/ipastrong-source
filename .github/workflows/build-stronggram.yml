@@ -1,0 +1,133 @@
+name: Build StrongGram
+
+# StrongGram = Instagram + tweaks/stronggram (based on SCInsta, GPL-3.0).
+# يبني الـ dylib بـ Theos، يحقنه بملف إنستغرام النظيف، ويرفع الناتج على Release اسمه stronggram.
+
+on:
+  workflow_dispatch:
+    inputs:
+      ipa_url:
+        description: 'رابط IPA إنستغرام مفكوك التشفير (نظيف)'
+        required: true
+        default: 'https://github.com/sgad73055-code/ipastrong/releases/download/instgram-claean/Instagram_v457.0.0-AppAssassin.ipa'
+        type: string
+      publish:
+        description: 'رفع الناتج على Release stronggram'
+        type: boolean
+        default: true
+  push:
+    branches: [main, 'stronggram/**']
+    paths:
+      - 'tweaks/stronggram/**'
+      - '.github/workflows/build-stronggram.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stronggram-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  DEFAULT_IPA: https://github.com/sgad73055-code/ipastrong/releases/download/instgram-claean/Instagram_v457.0.0-AppAssassin.ipa
+  # Logos commit before the %orig regression (same pin SCInsta upstream uses).
+  LOGOS_PIN: a62370066a97e36d59b200a9fa10c5091f5e8972
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: main
+
+      - name: Install dependencies
+        run: |
+          brew install ldid make
+          echo "$(brew --prefix make)/libexec/gnubin" >> $GITHUB_PATH
+
+      - name: Setup Theos
+        uses: actions/checkout@v4
+        with:
+          repository: theos/theos
+          ref: master
+          path: theos
+          submodules: recursive
+
+      - name: Pin Logos
+        run: |
+          cd "$GITHUB_WORKSPACE/theos/vendor/logos"
+          git fetch --depth=1 origin "$LOGOS_PIN"
+          git checkout "$LOGOS_PIN"
+
+      - name: Cache iOS 16.2 SDK
+        id: sdk
+        uses: actions/cache@v4
+        with:
+          path: theos/sdks/iPhoneOS16.2.sdk
+          key: iPhoneOS16.2.sdk
+
+      - name: Download iOS 16.2 SDK
+        if: steps.sdk.outputs.cache-hit != 'true'
+        run: |
+          git clone --quiet -n --depth=1 --filter=tree:0 https://github.com/xybp888/iOS-SDKs/
+          cd iOS-SDKs
+          git sparse-checkout set --no-cone iPhoneOS16.2.sdk
+          git checkout
+          mv iPhoneOS16.2.sdk "$GITHUB_WORKSPACE/theos/sdks/"
+
+      - name: Build StrongGram.dylib
+        env:
+          THEOS: ${{ github.workspace }}/theos
+        run: |
+          cd main/tweaks/stronggram
+          make clean
+          make
+          ls -la .theos/obj/debug/
+          test -f .theos/obj/debug/StrongGram.dylib
+
+      - name: Download Instagram IPA
+        run: |
+          URL="${{ inputs.ipa_url }}"
+          [ -n "$URL" ] || URL="$DEFAULT_IPA"
+          mkdir -p out
+          curl -fL --retry 3 -o out/instagram.ipa "$URL"
+          ls -la out
+          unzip -tq out/instagram.ipa >/dev/null
+
+      - name: Inject into IPA
+        run: |
+          pip3 install --break-system-packages --force-reinstall https://github.com/asdfzxcvbn/pyzule-rw/archive/main.zip
+          curl -fLo ipapatch https://github.com/asdfzxcvbn/ipapatch/releases/download/v2.1.3/ipapatch.macos-arm64
+          chmod +x ipapatch
+          cyan -h || true
+          IGV=$(unzip -p out/instagram.ipa 'Payload/Instagram.app/Info.plist' > /tmp/ig.plist && plutil -extract CFBundleShortVersionString raw /tmp/ig.plist)
+          TV=$(awk '/^Version:/ {print $2}' main/tweaks/stronggram/control)
+          OUT="out/StrongGram_${TV}_IG${IGV}.ipa"
+          cyan -i out/instagram.ipa -o "$OUT" -f main/tweaks/stronggram/.theos/obj/debug/StrongGram.dylib -n StrongGram -c 9 -m 15.0 -du
+          ./ipapatch --input "$OUT" --inplace --noconfirm
+          unzip -l "$OUT" | grep -i -E "StrongGram|substrate|ellekit" || true
+          echo "IPA_OUT=$OUT" >> $GITHUB_ENV
+          ls -la out
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: StrongGram
+          path: |
+            ${{ env.IPA_OUT }}
+            main/tweaks/stronggram/.theos/obj/debug/StrongGram.dylib
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Publish release asset
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.publish }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd main
+          if ! gh release view stronggram >/dev/null 2>&1; then
+            gh release create stronggram --title "StrongGram" --notes "StrongGram by Sajjad — based on SCInsta (GPL-3.0). Source: tweaks/stronggram" --prerelease
+          fi
+          gh release upload stronggram "../$IPA_OUT" --clobber
+          echo "::notice::https://github.com/${{ github.repository }}/releases/download/stronggram/$(basename "$IPA_OUT")"

@@ -1,0 +1,26 @@
+{
+  "note": "Returned HTTP 404 during sample check on 2026-10-11 UTC. Remove a URL from this list after verifying it has been restored.",
+  "urls": [
+    "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
+    "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Spotify.v8.9.38.+.Eevee.v3.0.ipa",
+    "https://github.com/TherionRO/YouTubeiVanced/releases/download/release19.08.2/iVanced_19.08.2.ipa",
+    "https://dl.ikiraplus.workers.dev/dl/pubg-gl-4.5.0",
+    "https://dl.ikiraplus.workers.dev/dl/pubgm-tw-fix_4.5.0_v2",
+    "https://cold2.gofile.io/download/web/854e9513-7fb2-447a-8ead-0b9e87c16326/Oceanhorn_3_(v1.1.1_Univ_64bit_os150_ok26)-user_hidden.bfi2.ipa",
+    "https://github.com/kurd4u1/ipa/releases/download/2026/Video.Star_13.0.4_1778782545.ipa"
+  ],
+  "ownerExclusions": [
+    {
+      "reason": "Owner requested removal of PUBG 4.5 releases",
+      "name": "Pubg TW hack",
+      "version": "4.5.0",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pubgm-tw-fix_4.5.0_v2"
+    },
+    {
+      "reason": "Owner requested removal of PUBG 4.5 releases",
+      "name": "Pubg GL Hack",
+      "version": "4.5.0",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pubg-gl-4.5.0"
+    }
+  ]
+}

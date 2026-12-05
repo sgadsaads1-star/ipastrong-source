@@ -1,0 +1,503 @@
+{
+  "schema": 1,
+  "rules": [
+    {
+      "keys": [
+        "f4f0317f0df505ab"
+      ],
+      "urls": [
+        "https://dl.ikiraplus.workers.dev/dl/beegram_444.0.0-v3.1"
+      ],
+      "deleted": true,
+      "seed": {
+        "id": "APP-4229526127",
+        "name": "بيكرام",
+        "bundleIdentifier": "com.burbn.instagram",
+        "bundleId": "com.burbn.instagram",
+        "iconURL": "https://raw.githubusercontent.com/ikiraplus/ipastore/main/images/app-1773402346513.png",
+        "category": "تواصل",
+        "versions": [
+          {
+            "version": "444.0.0",
+            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/beegram_444.0.0-v3.1",
+            "date": "2026-08-29",
+            "size": 287414681
+          }
+        ],
+        "version": "444.0.0",
+        "versionDate": "2026-08-29",
+        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/beegram_444.0.0-v3.1",
+        "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/beegram_444.0.0-v3.1",
+        "size": 287414681,
+        "addedAt": "2026-08-29",
+        "updatedAt": "2026-09-02",
+        "_sourceURL": "local",
+        "localizedDescription": ""
+      }
+    },
+    {
+      "keys": [
+        "2539a2053f1911c0"
+      ],
+      "urls": [
+        "https://github.com/sgad73055-code/ipastrong/releases/download/rave/Rave.ipa"
+      ],
+      "deleted": true,
+      "seed": {
+        "name": "rave ipastrong",
+        "bundleIdentifier": "io.rave",
+        "developerName": "IPA Strong",
+        "version": "9.0",
+        "versionDate": "2026-11-10T17:03:01.169537+00:00",
+        "downloadURL": "https://github.com/sgad73055-code/ipastrong/releases/download/rave/Rave.ipa",
+        "size": 161994733,
+        "iconURL": "https://pin.it/1jmmcBIn5",
+        "localizedDescription": "Rave 🍿 تطبيق محذوف من الاب ستور ✅ المميزات؟ تم تحديثة الى اخر اصدار تم اصلاح اللائحه المعكوسة للغه العربية تمت ازالة الاعلانات من التطبيق",
+        "versions": [
+          {
+            "version": "9.0",
+            "date": "2026-11-10T17:03:01.169537+00:00",
+            "downloadURL": "https://github.com/sgad73055-code/ipastrong/releases/download/rave/Rave.ipa",
+            "size": 161994733,
+            "sha256": "23d2d5329a6c03619132c75dcea37bd39c64dfeb8fbde2601a821dffca54d252",
+            "buildVersion": "2897",
+            "minOSVersion": "18.6"
+          }
+        ],
+        "sha256": "23d2d5329a6c03619132c75dcea37bd39c64dfeb8fbde2601a821dffca54d252",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "minOSVersion": "18.6"
+      }
+    },
+    {
+      "keys": [
+        "5988acc0e0915a6d"
+      ],
+      "urls": [
+        "https://github.com/SuperMarcus/NineAnimator/releases/download/1.2.7-6/NineAnimator_1.2.7_Build_6.ipa"
+      ],
+      "patch": {},
+      "seed": {
+        "name": "NineAnimator",
+        "bundleIdentifier": "com.marcuszhou.NineAnimator",
+        "developerName": "Marcus Zhou",
+        "version": "1.2.7",
+        "versionDate": "2021-04-26T02:21:41Z",
+        "downloadURL": "https://github.com/SuperMarcus/NineAnimator/releases/download/1.2.7-6/NineAnimator_1.2.7_Build_6.ipa",
+        "size": 9132049,
+        "iconURL": "https://raw.githubusercontent.com/SuperMarcus/NineAnimator/master/Misc/icon_rendered.png",
+        "localizedDescription": "NineAnimator: تطبيق لمشاهدة الأنمي، مفتوح المصدر.",
+        "minOSVersion": "12.3",
+        "versions": [
+          {
+            "version": "1.2.7",
+            "date": "2021-04-26T02:21:41Z",
+            "downloadURL": "https://github.com/SuperMarcus/NineAnimator/releases/download/1.2.7-6/NineAnimator_1.2.7_Build_6.ipa",
+            "size": 9132049
+          }
+        ],
+        "_sourceURL": "local"
+      },
+      "note": "بديل لـ NineAnimator 1.3.0 بعد ما انحذف رابطه (404). نفس التطبيق من نفس السورس، إصدار 1.2.7."
+    },
+    {
+      "urls": [
+        "https://github.com/sgad73055-code/ipastrong/releases/download/whatsapp_gold/WGold_4.3.ipa"
+      ],
+      "patch": {
+        "bundleIdentifier": "net.whatsapp.WhatsApp",
+        "developerName": "IPA Strong",
+        "version": "26.46.74",
+        "versionDate": "2026-11-30T16:33:39.896759+00:00",
+        "downloadURL": "https://github.com/sgad73055-code/ipastrong/releases/download/whatsapp_gold/WGold_4.3.ipa",
+        "size": 186902429,
+        "versions": [
+          {
+            "version": "26.46.74",
+            "date": "2026-11-30T16:33:39.896759+00:00",
+            "downloadURL": "https://github.com/sgad73055-code/ipastrong/releases/download/whatsapp_gold/WGold_4.3.ipa",
+            "size": 186902429,
+            "sha256": "60f260f57392ce4fc0fa6a9a1bc8cbc2f96b596b43b0f2051d7faf8eef139743",
+            "buildVersion": "1123376913",
+            "minOSVersion": "15.1"
+          }
+        ],
+        "sha256": "60f260f57392ce4fc0fa6a9a1bc8cbc2f96b596b43b0f2051d7faf8eef139743",
+        "minOSVersion": "15.1",
+        "name": "WhatsApp gold",
+        "iconURL": "https://raw.githubusercontent.com/sgad73055-code/ipastrong/main/assets/app-icons/37e449a3424d1d566a4ff979.png",
+        "localizedDescription": "وضع الشبح: إخفاء الصحين الأزرق، متصل الآن، والاستماع  إعدادات المحادثات: منع حذف الرسائل، وتجميد جاري الكتابة إعدادات الحالات: تنزيل الحالات، وضع الشبح، والمشاهدة المخفية  مغير الصوت: تغيير بصمة الأصوات وإضافة مؤثرات احترافية تسجيل المكالمات: إدارة تسجيلات المكالمات الصوتية  التخصيص: تخصيص كامل للألوان، الواجهات، والخطوط  جهة اتصال مزيفة: تحكم إضافي بالخصوصية  تحويل الرسائل بدون ظهور (محولة) تغيير أيقونة التطبيق",
+        "_sourceURL": "local",
+        "_addedFromLink": true
+      },
+      "seed": {
+        "bundleIdentifier": "net.whatsapp.WhatsApp",
+        "developerName": "IPA Strong",
+        "version": "26.46.74",
+        "versionDate": "2026-11-30T16:33:39.896759+00:00",
+        "downloadURL": "https://github.com/sgad73055-code/ipastrong/releases/download/whatsapp_gold/WGold_4.3.ipa",
+        "size": 186902429,
+        "versions": [
+          {
+            "version": "26.46.74",
+            "date": "2026-11-30T16:33:39.896759+00:00",
+            "downloadURL": "https://github.com/sgad73055-code/ipastrong/releases/download/whatsapp_gold/WGold_4.3.ipa",
+            "size": 186902429,
+            "sha256": "60f260f57392ce4fc0fa6a9a1bc8cbc2f96b596b43b0f2051d7faf8eef139743",
+            "buildVersion": "1123376913",
+            "minOSVersion": "15.1"
+          }
+        ],
+        "sha256": "60f260f57392ce4fc0fa6a9a1bc8cbc2f96b596b43b0f2051d7faf8eef139743",
+        "minOSVersion": "15.1",
+        "name": "WhatsApp gold",
+        "iconURL": "https://raw.githubusercontent.com/sgad73055-code/ipastrong/main/assets/app-icons/37e449a3424d1d566a4ff979.png",
+        "localizedDescription": "وضع الشبح: إخفاء الصحين الأزرق، متصل الآن، والاستماع  إعدادات المحادثات: منع حذف الرسائل، وتجميد جاري الكتابة إعدادات الحالات: تنزيل الحالات، وضع الشبح، والمشاهدة المخفية  مغير الصوت: تغيير بصمة الأصوات وإضافة مؤثرات احترافية تسجيل المكالمات: إدارة تسجيلات المكالمات الصوتية  التخصيص: تخصيص كامل للألوان، الواجهات، والخطوط  جهة اتصال مزيفة: تحكم إضافي بالخصوصية  تحويل الرسائل بدون ظهور (محولة) تغيير أيقونة التطبيق",
+        "_sourceURL": "local",
+        "_addedFromLink": true
+      },
+      "keys": [
+        "89d8c5e2e41f22b7"
+      ]
+    },
+    {
+      "urls": [
+        "https://github.com/sgad73055-code/ipastrong/releases/download/Gtok/gtok.2.6.1_IPAStrong.ipa"
+      ],
+      "patch": {
+        "bundleIdentifier": "com.zhiliaoapp.musically",
+        "developerName": "IPA Strong",
+        "version": "47.6.0",
+        "versionDate": "2026-12-01T12:25:47.957905+00:00",
+        "downloadURL": "https://github.com/sgad73055-code/ipastrong/releases/download/Gtok/gtok.2.6.1_IPAStrong.ipa",
+        "size": 505797420,
+        "versions": [
+          {
+            "version": "47.6.0",
+            "date": "2026-12-01T12:25:47.957905+00:00",
+            "downloadURL": "https://github.com/sgad73055-code/ipastrong/releases/download/Gtok/gtok.2.6.1_IPAStrong.ipa",
+            "size": 505797420,
+            "sha256": "b78b13f4fe3844a4d09e361cc4f851f9d6b492ea7e9046fe1e97b82f91582e6b",
+            "buildVersion": "476038",
+            "minOSVersion": "15.0"
+          }
+        ],
+        "sha256": "b78b13f4fe3844a4d09e361cc4f851f9d6b492ea7e9046fe1e97b82f91582e6b",
+        "minOSVersion": "15.0",
+        "name": "gtok",
+        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/70/42/50704260-89c4-2aa4-7740-4a6a621af5db/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+        "localizedDescription": "gtok 2.6 — المميزات الجديدة:\n- زر «تنزيل» في الصور الشخصية بدلاً من الضغط المطوّل.\n- زر «تنزيل» فوق «حفظ» في الأصوات بدلاً من الضغط المطوّل.\n- زر «تنزيل» في الملصقات أصبح مكان «حفظ».\n- الصور تُحفظ دائماً في الألبوم عند الضغط المطوّل، ومن القائمة أيضاً.\n- إعادة تطوير ميزة «إظهار المحذوف».\n- لوحة مفاتيح OLED سوداء على جميع إصدارات iOS.\n- عرض الحسابات المحظورة.\n- تتبّع حالة الاتصال.\n- ميزة مضادة لدوار الحركة مع إعداداتها.\n- تجربة Liquid Glass بنسختين (A/B).\n- تنظيم الشريط السفلي ليتوافق مع Liquid Glass.\n- إعدادات تفصيلية لـ Liquid Glass.\n- تخطي إعلانات: RubAp و NatriaVPN و skinhouse و float up و musor drop و buba vpn.\n- إزالة إعادة النشر.\n- الحذف التلقائي لإعادة النشر يعمل في الخلفية.\n- تنزيل الصور الحية (Live Photo).\n- دمج الصور في فيديو.\n- صور شخصية مربعة.\n- إخفاء شارة «برعاية علامة تجارية» ورسالة «تم تنفيذ هذا الإجراء…».\n- إخفاء الأفلام.",
+        "_sourceURL": "local",
+        "_addedFromLink": true
+      },
+      "seed": {
+        "bundleIdentifier": "com.zhiliaoapp.musically",
+        "developerName": "IPA Strong",
+        "version": "47.6.0",
+        "versionDate": "2026-12-01T12:25:47.957905+00:00",
+        "downloadURL": "https://github.com/sgad73055-code/ipastrong/releases/download/Gtok/gtok.2.6.1_IPAStrong.ipa",
+        "size": 505797420,
+        "versions": [
+          {
+            "version": "47.6.0",
+            "date": "2026-12-01T12:25:47.957905+00:00",
+            "downloadURL": "https://github.com/sgad73055-code/ipastrong/releases/download/Gtok/gtok.2.6.1_IPAStrong.ipa",
+            "size": 505797420,
+            "sha256": "b78b13f4fe3844a4d09e361cc4f851f9d6b492ea7e9046fe1e97b82f91582e6b",
+            "buildVersion": "476038",
+            "minOSVersion": "15.0"
+          }
+        ],
+        "sha256": "b78b13f4fe3844a4d09e361cc4f851f9d6b492ea7e9046fe1e97b82f91582e6b",
+        "minOSVersion": "15.0",
+        "name": "gtok",
+        "iconURL": "",
+        "localizedDescription": "gtok 2.6 — المميزات الجديدة:\n- زر «تنزيل» في الصور الشخصية بدلاً من الضغط المطوّل.\n- زر «تنزيل» فوق «حفظ» في الأصوات بدلاً من الضغط المطوّل.\n- زر «تنزيل» في الملصقات أصبح مكان «حفظ».\n- الصور تُحفظ دائماً في الألبوم عند الضغط المطوّل، ومن القائمة أيضاً.\n- إعادة تطوير ميزة «إظهار المحذوف».\n- لوحة مفاتيح OLED سوداء على جميع إصدارات iOS.\n- عرض الحسابات المحظورة.\n- تتبّع حالة الاتصال.\n- ميزة مضادة لدوار الحركة مع إعداداتها.\n- تجربة Liquid Glass بنسختين (A/B).\n- تنظيم الشريط السفلي ليتوافق مع Liquid Glass.\n- إعدادات تفصيلية لـ Liquid Glass.\n- تخطي إعلانات: RubAp و NatriaVPN و skinhouse و float up و musor drop و buba vpn.\n- إزالة إعادة النشر.\n- الحذف التلقائي لإعادة النشر يعمل في الخلفية.\n- تنزيل الصور الحية (Live Photo).\n- دمج الصور في فيديو.\n- صور شخصية مربعة.\n- إخفاء شارة «برعاية علامة تجارية» ورسالة «تم تنفيذ هذا الإجراء…».\n- إخفاء الأفلام.",
+        "_sourceURL": "local",
+        "_addedFromLink": true
+      },
+      "keys": [
+        "49b81d81248831be"
+      ]
+    },
+    {
+      "urls": [
+        "https://github.com/sgad73055-code/ipastrong/releases/download/beegram-453.0.0/Beegram_453.0.0.ipa",
+        "https://github.com/sgad73055-code/ipastrong/releases/download/beegram-453.0.0/Beegram_3.9.1.ipa",
+        "https://github.com/sgad73055-code/ipastrong/releases/download/beegram4.4.2/Beegram_4.2.2.ipa"
+      ],
+      "patch": {
+        "localizedDescription": "بيگرام Beegram 3.9.0\n😀دمج Beeai مع نظام تحديثات الحساب.\n👻اصلاحات في وضع الشبح للقصص.\n⚡️تحسينات كثيرة هنا وهناك.\n#️⃣توافق مع احدث اصدار من انستكرام.\n\nما الجديد في Beegram 3.8.8.\n📖 التصميم الجديد للستوريات.\n👤 كاشف تحديثات الحساب.\n🎉 تفعيل مميزات لم تصل الى حسـابك.\n🔔 اصلاح الاشعارات على احدث اصدار.\n🪟 دعم تشغيل الريلزات بالخلفية و Pip.\n📸 اصلاح مشاكل الكراش لدى البعض.\n✨ تحسينات هنا وهناك..\n\nمميزات بيگرام 3.8.1:\n👤 البروفايل الذهبي (محلي فقط).\n👤 وضع مطور ميتا اللذي يسمح لك بفتح 38000 ميزة وتخصيص في انستكرام.\n🪄اصلاحات كثيرة هنا وهناك.\n#️⃣التوافق مع احدث اصدار من انستكرام.\n⚙️ يمكنك الوصول لاعدادات الاخفاء في قسم الحساب في بيگرام والمميزات الاضافية في قسم التخصيص.",
+        "bundleIdentifier": "com.burbn.instagram",
+        "developerName": "IPA Strong",
+        "version": "457.0.0",
+        "versionDate": "2026-12-01T16:11:13.255691+00:00",
+        "downloadURL": "https://github.com/sgad73055-code/ipastrong/releases/download/beegram4.4.2/Beegram_4.2.2.ipa",
+        "size": 431141931,
+        "versions": [
+          {
+            "version": "457.0.0",
+            "date": "2026-12-01T16:11:13.255691+00:00",
+            "downloadURL": "https://github.com/sgad73055-code/ipastrong/releases/download/beegram4.4.2/Beegram_4.2.2.ipa",
+            "size": 431141931,
+            "sha256": "3f32a0ac73b9b7df48aefc4684ff0f0cd823d6ec7315a8e3a6d0dd725d390944",
+            "buildVersion": "1120547232",
+            "minOSVersion": "16.0"
+          },
+          {
+            "version": "454.0.0",
+            "date": "2026-11-30T10:54:57.773557+00:00",
+            "downloadURL": "https://github.com/sgad73055-code/ipastrong/releases/download/beegram-453.0.0/Beegram_3.9.1.ipa",
+            "size": 415470119,
+            "sha256": "42cc82035781b7f1a341da811ece5d9ad40debd5c6be0a1514271d731c3c7620",
+            "buildVersion": "1104268342",
+            "minOSVersion": "16.0"
+          }
+        ],
+        "sha256": "3f32a0ac73b9b7df48aefc4684ff0f0cd823d6ec7315a8e3a6d0dd725d390944",
+        "minOSVersion": "16.0",
+        "name": "Beegram-457.0.0",
+        "_keepVersions": true
+      },
+      "seed": {
+        "name": "Beegram-453.0.0",
+        "bundleIdentifier": "com.burbn.instagram",
+        "developerName": "IPA Strong",
+        "version": "453.0.0",
+        "versionDate": "2026-10-30T08:47:54.879895+00:00",
+        "downloadURL": "https://github.com/sgad73055-code/ipastrong/releases/download/beegram-453.0.0/Beegram_453.0.0.ipa",
+        "size": 377327726,
+        "iconURL": "https://raw.githubusercontent.com/sgad73055-code/ipastrong/main/assets/app-icons/8fa7843436df6aba14d85580.png",
+        "localizedDescription": "👤 البروفايل الذهبي (محلي فقط). 👁 اخافاء متابعينك عن الاخرين. 👁 اخفاء الذين تتابعهم عن الاخرين. 👁 اخفاء نفسك من الاشخاص المتابعهم. 👤 وضع مطور ميتا اللذي يسمح لك بفتح 38000 ميزة وتخصيص في انستكرام. 🪄اصلاحات كثيرة هنا وهناك. #️⃣التوافق مع احدث اصدار من انستكرام. . ⚙️ يمكنك الوصول لاعدادات الاخفاء في قسم الحساب في بيگرام والمميزات الاضافية في قسم التخصيص  هذه اهم المميزات المضافة في بيگرام 3.8.1   @Alibusut",
+        "versions": [
+          {
+            "version": "453.0.0",
+            "date": "2026-10-30T08:47:54.879895+00:00",
+            "downloadURL": "https://github.com/sgad73055-code/ipastrong/releases/download/beegram-453.0.0/Beegram_453.0.0.ipa",
+            "size": 377327726,
+            "sha256": "8fa7843436df6aba14d85580ed602c08dbae9b18f734e4cb4c3a90f6833e2bdc",
+            "buildVersion": "1099096960",
+            "minOSVersion": "16.0"
+          }
+        ],
+        "sha256": "8fa7843436df6aba14d85580ed602c08dbae9b18f734e4cb4c3a90f6833e2bdc",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "minOSVersion": "16.0"
+      },
+      "keys": [
+        "3bf500a3809ef1f6",
+        "1018914160019efc",
+        "49ab73f005676fd9"
+      ]
+    },
+    {
+      "urls": [
+        "https://github.com/sgad73055-code/ipastrong/releases/download/beegram4.4.2/Beegram_4.2.2.ipa"
+      ],
+      "patch": {
+        "localizedDescription": "ما الجديد في Beegram 4.2.2:\n🤖 اوتوكرام (عالي المخاطر)\n• نظام التفاعل الآلي الذي يوفر لك مشاهدة ستوريات من تتابعهم دفعة واحدة.\n• مشاهدة عشرات آلاف الستوريات يومياً لزيادة التفاعل.\n• مشاهدة ستوريات من هم قريبون منك.\n• تحديد جنس المستهدفين (ذكور - إناث).\n\n📍 مشاهدة حساب من قام بحظرك.\n✨ تحسينات وإصلاحات هنا وهناك.\n#️⃣ توافق مع أحدث إصدار من انستكرام.\n\nبيگرام Beegram 3.9.0\n😀دمج Beeai مع نظام تحديثات الحساب.\n👻اصلاحات في وضع الشبح للقصص.\n⚡️تحسينات كثيرة هنا وهناك.\n#️⃣توافق مع احدث اصدار من انستكرام.\n\nما الجديد في Beegram 3.8.8.\n📖 التصميم الجديد للستوريات.\n👤 كاشف تحديثات الحساب.\n🎉 تفعيل مميزات لم تصل الى حسـابك.\n🔔 اصلاح الاشعارات على احدث اصدار.\n🪟 دعم تشغيل الريلزات بالخلفية و Pip.\n📸 اصلاح مشاكل الكراش لدى البعض.\n✨ تحسينات هنا وهناك..\n\nمميزات بيگرام 3.8.1:\n👤 البروفايل الذهبي (محلي فقط).\n👤 وضع مطور ميتا اللذي يسمح لك بفتح 38000 ميزة وتخصيص في انستكرام.\n🪄اصلاحات كثيرة هنا وهناك.\n#️⃣التوافق مع احدث اصدار من انستكرام.\n⚙️ يمكنك الوصول لاعدادات الاخفاء في قسم الحساب في بيگرام والمميزات الاضافية في قسم التخصيص."
+      },
+      "seed": {
+        "name": "Beegram-457.0.0",
+        "bundleIdentifier": "com.burbn.instagram",
+        "developerName": "IPA Strong",
+        "version": "457.0.0",
+        "versionDate": "2026-12-01T16:11:13.255691+00:00",
+        "downloadURL": "https://github.com/sgad73055-code/ipastrong/releases/download/beegram4.4.2/Beegram_4.2.2.ipa",
+        "size": 431141931,
+        "iconURL": "https://raw.githubusercontent.com/sgad73055-code/ipastrong/main/assets/app-icons/8fa7843436df6aba14d85580.png",
+        "localizedDescription": "بيگرام Beegram 3.9.0\n😀دمج Beeai مع نظام تحديثات الحساب.\n👻اصلاحات في وضع الشبح للقصص.\n⚡️تحسينات كثيرة هنا وهناك.\n#️⃣توافق مع احدث اصدار من انستكرام.\n\nما الجديد في Beegram 3.8.8.\n📖 التصميم الجديد للستوريات.\n👤 كاشف تحديثات الحساب.\n🎉 تفعيل مميزات لم تصل الى حسـابك.\n🔔 اصلاح الاشعارات على احدث اصدار.\n🪟 دعم تشغيل الريلزات بالخلفية و Pip.\n📸 اصلاح مشاكل الكراش لدى البعض.\n✨ تحسينات هنا وهناك..\n\nمميزات بيگرام 3.8.1:\n👤 البروفايل الذهبي (محلي فقط).\n👤 وضع مطور ميتا اللذي يسمح لك بفتح 38000 ميزة وتخصيص في انستكرام.\n🪄اصلاحات كثيرة هنا وهناك.\n#️⃣التوافق مع احدث اصدار من انستكرام.\n⚙️ يمكنك الوصول لاعدادات الاخفاء في قسم الحساب في بيگرام والمميزات الاضافية في قسم التخصيص.",
+        "versions": [
+          {
+            "version": "457.0.0",
+            "date": "2026-12-01T16:11:13.255691+00:00",
+            "downloadURL": "https://github.com/sgad73055-code/ipastrong/releases/download/beegram4.4.2/Beegram_4.2.2.ipa",
+            "size": 431141931,
+            "sha256": "3f32a0ac73b9b7df48aefc4684ff0f0cd823d6ec7315a8e3a6d0dd725d390944",
+            "buildVersion": "1120547232",
+            "minOSVersion": "16.0"
+          },
+          {
+            "version": "454.0.0",
+            "date": "2026-11-30T10:54:57.773557+00:00",
+            "downloadURL": "https://github.com/sgad73055-code/ipastrong/releases/download/beegram-453.0.0/Beegram_3.9.1.ipa",
+            "size": 415470119,
+            "sha256": "42cc82035781b7f1a341da811ece5d9ad40debd5c6be0a1514271d731c3c7620",
+            "buildVersion": "1104268342",
+            "minOSVersion": "16.0"
+          }
+        ],
+        "sha256": "3f32a0ac73b9b7df48aefc4684ff0f0cd823d6ec7315a8e3a6d0dd725d390944",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "minOSVersion": "16.0",
+        "_keepVersions": true
+      },
+      "keys": [
+        "175eb3496d728588"
+      ]
+    },
+    {
+      "keys": [
+        "0b7f39276c10e80e"
+      ],
+      "urls": [
+        "https://appstore.sidelix.vip/repos/download/17/app_17_nabzclan_sidelix.ipa"
+      ],
+      "deleted": true,
+      "seed": {
+        "name": "TikTok Douyin - plus (Hacked)",
+        "bundleIdentifier": "com.zhiliaoapp.musically",
+        "developerName": "IPA Strong",
+        "subtitle": "تيك توك الصيني (Douyin) 41.2.0 معدّل Plus. تسجيل الدخول يحتاج تثبيت بشهادة. بيه هواية إضافات، وإذا ما تحتاجها تگدر تطفيه",
+        "localizedDescription": "تيك توك الصيني (Douyin) 41.2.0 معدّل Plus. تسجيل الدخول يحتاج تثبيت بشهادة. بيه هواية إضافات، وإذا ما تحتاجها تگدر تطفيها بضغطة مطوّلة بثلاث أصابع.\n📱 يتطلب iOS 15.0 أو أحدث",
+        "iconURL": "https://apps.nabzclan.vip/images/1794979724_3166.webp",
+        "tintColor": "#2ecc71",
+        "category": "utilities",
+        "screenshots": [
+          "https://apps.nabzclan.vip/screenshots/17949797242428194.webp",
+          "https://apps.nabzclan.vip/screenshots/17949797248665469.webp",
+          "https://apps.nabzclan.vip/screenshots/17949797257346126.webp",
+          "https://apps.nabzclan.vip/screenshots/17949797251910743.webp",
+          "https://apps.nabzclan.vip/screenshots/17949797258474270.webp",
+          "https://apps.nabzclan.vip/screenshots/17949797252755686.webp"
+        ],
+        "screenshotURLs": [
+          "https://apps.nabzclan.vip/screenshots/17949797242428194.webp",
+          "https://apps.nabzclan.vip/screenshots/17949797248665469.webp",
+          "https://apps.nabzclan.vip/screenshots/17949797257346126.webp",
+          "https://apps.nabzclan.vip/screenshots/17949797251910743.webp",
+          "https://apps.nabzclan.vip/screenshots/17949797258474270.webp",
+          "https://apps.nabzclan.vip/screenshots/17949797252755686.webp"
+        ],
+        "versions": [
+          {
+            "version": "41.1.0",
+            "buildVersion": "411016",
+            "date": "2026-11-18T00:25:49-05:00",
+            "localizedDescription": "تيك توك الصيني (Douyin) 41.2.0 معدّل Plus. تسجيل الدخول يحتاج تثبيت بشهادة. بيه هواية إضافات، وإذا ما تحتاجها تگدر تطفيها بضغطة مطوّلة بثلاث أصابع.",
+            "downloadURL": "https://appstore.sidelix.vip/repos/download/17/app_17_nabzclan_sidelix.ipa",
+            "size": 729640330,
+            "minOSVersion": "15.0"
+          }
+        ],
+        "appPermissions": {
+          "entitlements": [],
+          "privacy": {
+            "NSAppleMusicUsageDescription": "用于选取手机内的本地音乐",
+            "NSBluetoothAlwaysUsageDescription": "允许后，你可以在抖音中使用投屏、智能设备等服务",
+            "NSBluetoothPeripheralUsageDescription": "允许后，你可以在抖音中使用投屏、智能设备等服务",
+            "NSCalendarsFullAccessUsageDescription": "抖音需要获取你的日历权限，以便你正常使用预约或促销提醒等服务",
+            "NSCalendarsUsageDescription": "抖音需要获取你的日历权限，以便你正常使用预约或促销提醒等服务",
+            "NSCalendarsWriteOnlyAccessUsageDescription": "抖音需要获取你的日历写入权限，以根据你在本应用内的预约，添加或编辑相应日程提醒",
+            "NSCameraUsageDescription": "用于拍照、录制视频、视频通话、直播、扫一扫及实名认证场景下的校验",
+            "NSContactsUsageDescription": "用于获知通讯录联系人中使用该应用的用户名单",
+            "NSFaceIDUsageDescription": "正在为您开通系统授权",
+            "NSLocalNetworkUsageDescription": "为了保障并优化视频播放；查找并连接到本地网络上的设备，以使用投屏功能，或完成跨设备身份校验。",
+            "NSLocationWhenInUseUsageDescription": "用于推荐附近的内容和服务",
+            "NSMicrophoneUsageDescription": "用于拍摄、直播、视频或语音通话、语音输入等录音或通讯场景",
+            "NSMotionUsageDescription": "请允许获取您的行走数据，以便于奖励的准确性发放",
+            "NSPhotoLibraryAddUsageDescription": "用于便捷地保存视频、图片等内容至本地",
+            "NSPhotoLibraryUsageDescription": "请允许访问所有照片，以便更自由地制作视频和保存作品至本地",
+            "NSUserTrackingUsageDescription": "请放心，开启权限不会获取你在其他站点的隐私信息，该权限仅用于标识设备并保障服务安全与提升浏览体验"
+          }
+        },
+        "version": "41.1.0",
+        "versionDate": "2026-11-18T00:25:49-05:00",
+        "versionDescription": "TikTok Douyin - plus (Hacked) v41.1.0 (694.26 MB) — IPA Strong",
+        "downloadURL": "https://appstore.sidelix.vip/repos/download/17/app_17_nabzclan_sidelix.ipa",
+        "size": 729640330,
+        "type": 1,
+        "badges": [
+          {
+            "key": "recently_updated",
+            "label": "Recently Updated",
+            "color": "#10b981",
+            "icon": "arrow.triangle.2.circlepath"
+          },
+          {
+            "key": "needs_update",
+            "label": "Needs Update (v47.9.0)",
+            "color": "#f39c12",
+            "icon": "arrow.triangle.2.circlepath"
+          },
+          {
+            "key": "free",
+            "label": "Free",
+            "color": "#27ae60",
+            "icon": "checkmark.circle.fill"
+          }
+        ],
+        "releaseType": "updated",
+        "addedDate": "2026-11-17T22:53:59-05:00",
+        "updatedDate": "2026-11-18T00:28:45-05:00",
+        "_sourceURL": "https://apps.nabzclan.vip/repos/altstore.php",
+        "minOSVersion": "15.0",
+        "_originalDescription": "Douyin 41.2.0 Official Modified Plus - Certificate Installation Login Method - Please use the DYkiller full-screen feature; DYYY has bugs. - The IPA package injects multiple plugins. If you don't need them, to remove them use the \"three-finger long press to disable\" features DY: Preserves original images and quality. DYKiller 0.7.1: Liquid Glass. DYYY 2.3.0: Screen recording trajectory. Please don't pause the music. It supports playing music while watching Douyin. Appdage: Top pill icon. Yuki: Anti-revoke 0.1-2. Automatic message continuation: 1.1-6. Netskao: Mini-program ad blocking plugin. Comment voice replacement: 1.4.",
+        "_descriptionHash": "5e7a84ac5446"
+      }
+    },
+    {
+      "urls": [
+        "https://github.com/sgad73055-code/ipastrong/releases/download/yacintv/Yacine_TV_noWelcome.ipa"
+      ],
+      "patch": {
+        "bundleIdentifier": "com.yazan.player",
+        "developerName": "IPA Strong",
+        "version": "1.0.1",
+        "versionDate": "2026-12-02T12:09:47.235231+00:00",
+        "downloadURL": "https://github.com/sgad73055-code/ipastrong/releases/download/yacintv/Yacine_TV_noWelcome.ipa",
+        "size": 24029176,
+        "versions": [
+          {
+            "version": "1.0.1",
+            "date": "2026-12-02T12:09:47.235231+00:00",
+            "downloadURL": "https://github.com/sgad73055-code/ipastrong/releases/download/yacintv/Yacine_TV_noWelcome.ipa",
+            "size": 24029176,
+            "sha256": "dabd0641763ed8b776fd3d861f0ba3eb009e24e08679b131a25b3acef15daca9",
+            "buildVersion": "2",
+            "minOSVersion": "12.0"
+          }
+        ],
+        "sha256": "dabd0641763ed8b776fd3d861f0ba3eb009e24e08679b131a25b3acef15daca9",
+        "minOSVersion": "12.0",
+        "name": "Yacine TV",
+        "iconURL": "https://raw.githubusercontent.com/sgad73055-code/ipastrong/main/assets/app-icons/owner-3637aba75514c732a444b7b9.jpg",
+        "localizedDescription": "Yacine TV: تطبيق لمتابعة القنوات والمباريات والبث الرياضي المباشر. نسخة بدون إعلانات.",
+        "_sourceURL": "local",
+        "_addedFromLink": true
+      },
+      "seed": {
+        "bundleIdentifier": "com.yazan.player",
+        "developerName": "IPA Strong",
+        "version": "1.0.1",
+        "versionDate": "2026-12-02T12:09:47.235231+00:00",
+        "downloadURL": "https://github.com/sgad73055-code/ipastrong/releases/download/yacintv/Yacine_TV_noWelcome.ipa",
+        "size": 24029176,
+        "versions": [
+          {
+            "version": "1.0.1",
+            "date": "2026-12-02T12:09:47.235231+00:00",
+            "downloadURL": "https://github.com/sgad73055-code/ipastrong/releases/download/yacintv/Yacine_TV_noWelcome.ipa",
+            "size": 24029176,
+            "sha256": "dabd0641763ed8b776fd3d861f0ba3eb009e24e08679b131a25b3acef15daca9",
+            "buildVersion": "2",
+            "minOSVersion": "12.0"
+          }
+        ],
+        "sha256": "dabd0641763ed8b776fd3d861f0ba3eb009e24e08679b131a25b3acef15daca9",
+        "minOSVersion": "12.0",
+        "name": "Yacine TV",
+        "iconURL": "https://raw.githubusercontent.com/sgad73055-code/ipastrong/main/assets/app-icons/owner-3637aba75514c732a444b7b9.jpg",
+        "localizedDescription": "Yacine TV: تطبيق لمتابعة القنوات والمباريات والبث الرياضي المباشر. نسخة بدون إعلانات.",
+        "_sourceURL": "local",
+        "_addedFromLink": true
+      },
+      "keys": [
+        "3769236d12dc4f89"
+      ]
+    }
+  ]
+}

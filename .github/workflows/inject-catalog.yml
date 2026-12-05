@@ -1,0 +1,63 @@
+name: Inject welcome into catalog
+
+# يحقن رسالة IPA Strong بتطبيقاتك المرفوعة بريبو ipastrong (مو روابط المتاجر الثانية) على دفعات، ويكمل من حيث وقف بكل تشغيل.
+# التقدّم بـ injected.json — وكل حفظ له يشغّل "Update and repair IPA Strong" اللي ينشر الروابط الجديدة.
+on:
+  schedule:
+    - cron: '41 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: 'أقصى وقت للتشغيل (دقائق)'
+        default: '320'
+      max_apps:
+        description: 'أقصى عدد تطبيقات بهالتشغيل'
+        default: '100000'
+      dry_run:
+        description: 'بس احسب (بدون حقن أو رفع)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: inject-catalog
+  cancel-in-progress: false
+
+jobs:
+  inject:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+      MINUTES: ${{ inputs.minutes || '320' }}
+      MAX_APPS: ${{ inputs.max_apps || '100000' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test injector
+        run: python3 -m unittest discover -s tools/inject -p 'test_*.py'
+      - name: Inject
+        run: |
+          set -eu
+          case "$MINUTES$MAX_APPS" in *[!0-9.]*) echo "قيم غير صالحة"; exit 1;; esac
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            python3 tools/inject/batch.py --dry-run
+          else
+            python3 tools/inject/batch.py --minutes "$MINUTES" --max-apps "$MAX_APPS"
+          fi
+      - name: Publish new links to the source
+        # الـ push من داخل workflow ما يشغّل workflow ثاني، فنشغّل تحديث المصدر يدوياً
+        if: success() && inputs.dry_run != true
+        run: |
+          git fetch -q origin main
+          if git diff --quiet "$GITHUB_SHA" origin/main -- injected.json; then echo "no new injected apps"; exit 0; fi
+          gh workflow run update-ipastrong.yml --ref main -f action=update

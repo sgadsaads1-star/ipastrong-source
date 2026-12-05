@@ -1,0 +1,78 @@
+name: Build welcome dylib
+
+on:
+  push:
+    paths:
+      - 'tweaks/welcome/**'
+      - '.github/workflows/build-welcome-dylib.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: welcome-dylib-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build dylib (iPhone arm64 + arm64e)
+        run: sh tweaks/welcome/build.sh
+
+      - name: Preview on iOS Simulator
+        continue-on-error: true
+        run: |
+          set -eu
+          cd tweaks/welcome
+          SDK="$(xcrun --sdk iphonesimulator --show-sdk-path)"
+          # نفس الكود، مبني للمحاكي، داخل تطبيق فارغ صغير حتى نشوف الشكل
+          xcrun --sdk iphonesimulator clang -arch arm64 -isysroot "$SDK" -mios-simulator-version-min=15.0 \
+            -fobjc-arc -Ibuild -framework Foundation -framework UIKit -framework CoreGraphics -o build/sim-host preview/Host.m IPAStrongWelcome.m
+          APP=build/Preview.app; mkdir -p "$APP"; cp build/sim-host "$APP/Preview"; cp preview/Info.plist "$APP/"
+          DEV=$(xcrun simctl list devices available -j | python3 -c "import json,sys;d=json.load(sys.stdin)['devices'];print(next(x['udid'] for k,v in d.items() if 'iOS' in k for x in v if x['name'].startswith('iPhone')))")
+          xcrun simctl boot "$DEV" || true
+          xcrun simctl bootstatus "$DEV" -b
+          xcrun simctl install "$DEV" "$APP"
+          xcrun simctl launch "$DEV" com.ipastrong.welcomepreview
+          sleep 6
+          xcrun simctl io "$DEV" screenshot build/preview.png
+          sips -Z 900 build/preview.png --out build/preview-small.png >/dev/null
+          echo "PREVIEW_B64_BEGIN"; base64 -i build/preview-small.png | tr -d '\n'; echo; echo "PREVIEW_B64_END"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: IPAStrongWelcome
+          path: |
+            tweaks/welcome/build/IPAStrongWelcome.dylib
+            tweaks/welcome/build/preview.png
+          if-no-files-found: warn
+
+      - name: Publish release asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          F=tweaks/welcome/build/IPAStrongWelcome.dylib
+          if gh release view welcome-dylib >/dev/null 2>&1; then
+            gh release upload welcome-dylib "$F" --clobber
+          else
+            gh release create welcome-dylib "$F" --target "$GITHUB_SHA" --title "IPA Strong Welcome dylib" \
+              --notes "رسالة ترحيبية تُحقن بالتطبيقات (المطور + قناة التلكرام + عدم الظهور مرة أخرى)."
+          fi
+
+      - name: Update dylib used by the injector page (main only)
+        if: github.ref == 'refs/heads/main'
+        run: |
+          set -eu
+          cp tweaks/welcome/build/IPAStrongWelcome.dylib inject/IPAStrongWelcome.dylib
+          git add inject/IPAStrongWelcome.dylib
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update welcome dylib for injector page'
+          for i in 1 2 3 4; do git pull --rebase -q origin main && git push origin HEAD:main && exit 0; sleep $((i*5)); done
+          exit 1

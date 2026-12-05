@@ -1,0 +1,11 @@
+{$DOMAIN} {
+	request_body {
+		max_size 1600MB
+	}
+	reverse_proxy signer:8080 {
+		transport http {
+			read_timeout 15m
+			write_timeout 15m
+		}
+	}
+}

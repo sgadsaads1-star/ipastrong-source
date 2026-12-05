@@ -1,0 +1,64 @@
+{
+  "_note": "إعدادات سورس IPA Strong بمكان واحد. أي تعديل هنا يطبقه الـ workflow تلقائياً.",
+  "brand": "IPA Strong",
+  "sources": [
+    "https://repository.apptesters.org",
+    "https://ipa.cypwn.xyz/cypwn.json",
+    "https://wuxu1.github.io/wuxu-complete.json",
+    "https://wuxu1.github.io/wuxu-complete-plus.json",
+    "https://repo.ikghd.me/repo.json",
+    "https://check0ver.site/repo.json",
+    "https://quarksources.github.io/dist/quantumsource%2B%2B.min.json",
+    "https://cdn.altstore.io/file/altstore/apps.json",
+    "https://alts.lao.sb/source.json",
+    "https://ipa.thuthuatjb.com/repo",
+    "https://repo.ethsign.fyi",
+    "https://source.ryuksign.com/"
+  ],
+  "blockedHosts": [
+    "fastsign.dev",
+    "sidelix.vip",
+    "nabzclan.vip"
+  ],
+  "blockedBundles": [
+    "ipaomtk.installer",
+    "Ed0ardo.CyPwn-Store",
+    "Ed0ardo.CyPwnStore",
+    "it.ned.appdb-ios",
+    "com.thuthuatjb.ttapps",
+    "vip.nabzclan.school",
+    "com.pandahelper.deb",
+    "com.julioverne.netflixchecker",
+    "cypwn.netflixchecker_ts.0.3",
+    "appcake2.iphonecake.com",
+    "com.i.card.verify.iCardVerify",
+    "Cash-App-by-ivglitched",
+    "com.trst.storek",
+    "cypwn.TSstore_TS.3.0.1",
+    "org.resonance.store",
+    "rn.notes.best",
+    "com.magis.abid"
+  ],
+  "blockedBundlePrefixes": [
+    "cypwn.AppDB_"
+  ],
+  "publishGuard": {
+    "maxDropPercent": 15,
+    "maxAddPerRun": 400
+  },
+  "blockedNames": [
+    "NabzCraft",
+    "AppCake",
+    "AppCake+",
+    "AppCake6_TS",
+    "AppCake7_TS",
+    "PropCashapp",
+    "Cash App - AlpineV5Trial (Hacked)"
+  ],
+  "siteOnlySources": [
+    "https://ikiraplus.pages.dev/IPA-AR.json"
+  ],
+  "officialOnly": {
+    "ryukgram": "source.ryuksign.com"
+  }
+}

@@ -1,0 +1,114 @@
+name: Clean IPA — إزالة dylib وإضافة للسورس
+run-name: "Clean · ${{ inputs.release_tag }}"
+
+# Actions → Clean IPA → Run workflow
+# يحذف dylib مضاف من متجر ثاني (مثل رسالة ترحيب IPAOMTK) من ملف IPA،
+# يرفع النسخة النظيفة على Releases، وبعدها يضيفها للسورس (ipastrong.json) والموقع.
+on:
+  workflow_dispatch:
+    inputs:
+      ipa_url:
+        description: 'رابط IPA مباشر (https)'
+        required: true
+      remove:
+        description: 'أسماء الـ dylib المطلوب حذفها (مفصولة بفاصلة)'
+        required: true
+        default: 'IPAOMTKWelcome.dylib'
+      release_tag:
+        description: 'اسم الريليس (حروف إنكليزية وأرقام و . _ -)'
+        required: true
+      file_name:
+        description: 'اسم ملف IPA النهائي (بدون .ipa، اختياري)'
+        required: false
+        default: ''
+      add_to_source:
+        description: 'إضافة النسخة النظيفة للسورس والموقع'
+        type: boolean
+        default: true
+      name:
+        description: 'اسم التطبيق بالسورس (اختياري)'
+        required: false
+        default: ''
+      description:
+        description: 'الوصف بالسورس (اختياري)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ipastrong-source-writer
+  cancel-in-progress: false
+
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      IPA_URL: ${{ inputs.ipa_url }}
+      REMOVE: ${{ inputs.remove }}
+      TAG: ${{ inputs.release_tag }}
+      FILE_NAME: ${{ inputs.file_name }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Download
+        run: |
+          set -eu
+          case "$IPA_URL" in https://*) ;; *) echo "الرابط لازم يبدي بـ https://"; exit 1;; esac
+          case "$TAG" in *[!A-Za-z0-9._-]*|'') echo "اسم الريليس غير صالح"; exit 1;; esac
+          case "$FILE_NAME" in *[!A-Za-z0-9._-]*) echo "اسم الملف غير صالح"; exit 1;; esac
+          mkdir -p /tmp/work
+          curl -fL --retry 3 -o /tmp/work/in.ipa "$IPA_URL"
+          ls -la /tmp/work/in.ipa
+      - name: Remove dylibs
+        run: |
+          set -euo pipefail
+          python3 -I tools/clean/ipa_remove_dylib.py /tmp/work/in.ipa /tmp/work/out.ipa "$REMOVE" | tee /tmp/work/report.json
+          NAME="${FILE_NAME:-$TAG}.ipa"
+          mv /tmp/work/out.ipa "/tmp/work/$NAME"
+          echo "OUT_NAME=$NAME" >> "$GITHUB_ENV"
+      - name: Upload to release
+        run: |
+          set -euo pipefail
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "$TAG" --notes "IPA Strong"
+          gh release upload "$TAG" "/tmp/work/$OUT_NAME" --clobber
+          URL="https://github.com/${GITHUB_REPOSITORY}/releases/download/${TAG}/${OUT_NAME}"
+          echo "RELEASE_URL=$URL" >> "$GITHUB_ENV"
+          { echo "## IPA نظيف"; echo; echo "$URL"; echo; echo '```'; cat /tmp/work/report.json; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Add to source
+        if: inputs.add_to_source
+        env:
+          MANAGE_ACTION: add
+          MANAGE_NAME: ${{ inputs.name }}
+          MANAGE_DESCRIPTION: ${{ inputs.description }}
+        run: |
+          set -euo pipefail
+          git pull --ff-only origin main
+          MANAGE_URL="$RELEASE_URL" python3 manage_catalog.py
+      - name: Change report
+        if: always() && inputs.add_to_source
+        uses: actions/upload-artifact@v4
+        with:
+          name: catalog-management-report
+          path: catalog-management-report.json
+          if-no-files-found: ignore
+          retention-days: 14
+      - name: Publish catalog
+        if: inputs.add_to_source
+        run: |
+          set -euo pipefail
+          git add ipastrong.json catalog-owner.json backups/ipastrong.last-good.json.gz
+          if [ -f status.json ]; then git add status.json; fi
+          if [ -d assets/app-icons ]; then git add assets/app-icons/; fi
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Add cleaned IPA: $OUT_NAME"
+          git push origin HEAD:main

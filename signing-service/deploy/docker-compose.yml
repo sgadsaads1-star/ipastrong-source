@@ -1,0 +1,31 @@
+# سيرفر التوقيع + Caddy (HTTPS تلقائي من Let's Encrypt)
+# الدومين يُقرأ من ملف .env بنفس المجلد (DOMAIN=...)
+services:
+  signer:
+    build: ..
+    restart: unless-stopped
+    environment:
+      PUBLIC_BASE_URL: https://${DOMAIN}
+      ALLOWED_ORIGIN: ${ALLOWED_ORIGIN:-*}
+      MAX_BODY_MB: "1500"
+    expose:
+      - "8080"
+
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      DOMAIN: ${DOMAIN}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - signer
+
+volumes:
+  caddy_data: {}
+  caddy_config: {}

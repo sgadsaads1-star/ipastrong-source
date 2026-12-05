@@ -1,0 +1,285 @@
+{
+ "apps": {
+  "https://github.com/sgad73055-code/ipastrong/releases/download/%D8%B3%D9%8A%D9%86%D9%85%D8%A7%D9%86%D8%A7%D9%A2/Cinemana_5.0.0.ipa": {
+   "asset": "Cinemana_5.0.0.ipa",
+   "at": 1796044151,
+   "dylibSha": "771a2f21bba902ce8a23070cfc7ab24bfacb368a94f220627ca6fa686ff386db",
+   "origSha256": "d3ed2e2d7e4bd126adba62eb35d3dcc01e3dd717145c557af082e103a54608d0",
+   "origSize": 51455888,
+   "sha256": "b00774eeee5805e070aa5f29bdfa55774664e9da20ebb954ec958ed41073d201",
+   "size": 51233383,
+   "tag": "injected-src-001",
+   "url": "https://github.com/sgad73055-code/ipastrong/releases/download/injected-src-001/Cinemana_5.0.0.ipa"
+  },
+  "https://github.com/sgad73055-code/ipastrong/releases/download/%D8%B3%D9%8A%D9%86%D9%85%D8%A7%D9%86%D8%A7/Cinemana_4.2.0.ipa": {
+   "asset": "Cinemana_4.2.0.ipa",
+   "at": 1796044213,
+   "dylibSha": "771a2f21bba902ce8a23070cfc7ab24bfacb368a94f220627ca6fa686ff386db",
+   "origSha256": "2bf97cf22334c8fac1f30b25aa27e72ab613bdece0e649ba54a1d5e152ab012c",
+   "origSize": 49116850,
+   "sha256": "e47cb2b95cd1fd6d7c52dc89e7140cb17189a1c7ae76fed0649c0501241cbfb5",
+   "size": 48894332,
+   "tag": "injected-src-001",
+   "url": "https://github.com/sgad73055-code/ipastrong/releases/download/injected-src-001/Cinemana_4.2.0.ipa"
+  },
+  "https://github.com/sgad73055-code/ipastrong/releases/download/1xbet/1xBet.1.24.ipa": {
+   "asset": "1xBet.1.24.ipa",
+   "at": 1796044207,
+   "dylibSha": "771a2f21bba902ce8a23070cfc7ab24bfacb368a94f220627ca6fa686ff386db",
+   "origSha256": "e95ea1ba3dff50b54fff48c093c1b3235d37f15363d457e8076e0bc4fdec7d19",
+   "origSize": 289674221,
+   "sha256": "0a699b27384d6419f17942dfda020818dbb9e03bfc43698d2db6b11bbdd20892",
+   "size": 286217963,
+   "tag": "injected-src-001",
+   "url": "https://github.com/sgad73055-code/ipastrong/releases/download/injected-src-001/1xBet.1.24.ipa"
+  },
+  "https://github.com/sgad73055-code/ipastrong/releases/download/8ball/8.Ball.pool.Fluorite.No.key.ipa": {
+   "asset": "8.Ball.pool.Fluorite.No.key.ipa",
+   "at": 1796044232,
+   "dylibSha": "771a2f21bba902ce8a23070cfc7ab24bfacb368a94f220627ca6fa686ff386db",
+   "origSha256": "56f24ed3716abb73a411d0236b9c4dc66772435e3fffc2852336c233c5611882",
+   "origSize": 184673204,
+   "sha256": "4e51e86872799ec982fdf4cab3effff447da5b933be676799cb6a7663ae76d64",
+   "size": 181612883,
+   "tag": "injected-src-001",
+   "url": "https://github.com/sgad73055-code/ipastrong/releases/download/injected-src-001/8.Ball.pool.Fluorite.No.key.ipa"
+  },
+  "https://github.com/sgad73055-code/ipastrong/releases/download/Carplay/CarPlay_1.0.8.ipa": {
+   "asset": "CarPlay_1.0.8.ipa",
+   "at": 1796044216,
+   "dylibSha": "771a2f21bba902ce8a23070cfc7ab24bfacb368a94f220627ca6fa686ff386db",
+   "origSha256": "57813312fc2f7af1f98bc344431b2b87e86036e6e76fe7ecce2dc90643564486",
+   "origSize": 23523673,
+   "sha256": "3a1cca891e14731eb3e14854fe593985f87f21124ba4e15b14140896a1b8c64a",
+   "size": 23589548,
+   "tag": "injected-src-001",
+   "url": "https://github.com/sgad73055-code/ipastrong/releases/download/injected-src-001/CarPlay_1.0.8.ipa"
+  },
+  "https://github.com/sgad73055-code/ipastrong/releases/download/Gtok/gtok.2.6.1_IPAStrong.ipa": {
+   "asset": "gtok.2.6.1_IPAStrong.ipa",
+   "at": 1796182095,
+   "dylibSha": "771a2f21bba902ce8a23070cfc7ab24bfacb368a94f220627ca6fa686ff386db",
+   "origSha256": "b78b13f4fe3844a4d09e361cc4f851f9d6b492ea7e9046fe1e97b82f91582e6b",
+   "origSize": 505797420,
+   "sha256": "45b481a8de4c2de12fd4c3dfea122b8eb3718075ba54f74ba4f76f65a4c5054e",
+   "size": 505797158,
+   "tag": "injected-src-001",
+   "url": "https://github.com/sgad73055-code/ipastrong/releases/download/injected-src-001/gtok.2.6.1_IPAStrong.ipa"
+  },
+  "https://github.com/sgad73055-code/ipastrong/releases/download/Pes/PES2027.ipa": {
+   "asset": "PES2027.ipa",
+   "at": 1796044302,
+   "dylibSha": "771a2f21bba902ce8a23070cfc7ab24bfacb368a94f220627ca6fa686ff386db",
+   "origSha256": "0334e85b0dfbdc96d11526a570ca0e99ffa7f4700c29b465f2fed8c2e30f6caa",
+   "origSize": 196368068,
+   "sha256": "5ebcf2e5536b59a542c10b76acb5c82651992d4210476083e87d44626c2ca3cd",
+   "size": 196433947,
+   "tag": "injected-src-001",
+   "url": "https://github.com/sgad73055-code/ipastrong/releases/download/injected-src-001/PES2027.ipa"
+  },
+  "https://github.com/sgad73055-code/ipastrong/releases/download/Vibetok-1.77/VibeTokV1.77.ipa": {
+   "asset": "VibeTokV1.77.ipa",
+   "at": 1796044354,
+   "dylibSha": "771a2f21bba902ce8a23070cfc7ab24bfacb368a94f220627ca6fa686ff386db",
+   "origSha256": null,
+   "origSize": 513953686,
+   "sha256": "b265cde735698091947534ff2d87ca5bd6cf5b120129a321f696b66d264e426f",
+   "size": 514018364,
+   "tag": "injected-src-001",
+   "url": "https://github.com/sgad73055-code/ipastrong/releases/download/injected-src-001/VibeTokV1.77.ipa"
+  },
+  "https://github.com/sgad73055-code/ipastrong/releases/download/Wgold/WGold_3.7.ipa": {
+   "asset": "WGold_3.7.ipa",
+   "at": 1796044115,
+   "dylibSha": "771a2f21bba902ce8a23070cfc7ab24bfacb368a94f220627ca6fa686ff386db",
+   "origSha256": "37e449a3424d1d566a4ff97911ef1be94172abc1c86666043d7e16a9e23ceb0d",
+   "origSize": 179768559,
+   "sha256": "8a91c1685d50e917780fafea78d66ad73cbe5a63e0ec563fbc4c912eddba861f",
+   "size": 179802105,
+   "tag": "injected-src-001",
+   "url": "https://github.com/sgad73055-code/ipastrong/releases/download/injected-src-001/WGold_3.7.ipa"
+  },
+  "https://github.com/sgad73055-code/ipastrong/releases/download/beegram-453.0.0/Beegram_3.9.1.ipa": {
+   "asset": "Beegram_3.9.1.ipa",
+   "at": 1796044025,
+   "dylibSha": "771a2f21bba902ce8a23070cfc7ab24bfacb368a94f220627ca6fa686ff386db",
+   "missingSince": 1796182034.225023,
+   "origSha256": "42cc82035781b7f1a341da811ece5d9ad40debd5c6be0a1514271d731c3c7620",
+   "origSize": 415470119,
+   "sha256": "8f20e15bd12fbf0b0f4bbc4cfda14abca09da1bc96db5fd1e1584e1c41af9503",
+   "size": 405186473,
+   "tag": "injected-src-001",
+   "url": "https://github.com/sgad73055-code/ipastrong/releases/download/injected-src-001/Beegram_3.9.1.ipa"
+  },
+  "https://github.com/sgad73055-code/ipastrong/releases/download/beegram4.4.2/Beegram_4.2.2.ipa": {
+   "asset": "Beegram_4.2.2.ipa",
+   "at": 1796182075,
+   "dylibSha": "771a2f21bba902ce8a23070cfc7ab24bfacb368a94f220627ca6fa686ff386db",
+   "origSha256": "3f32a0ac73b9b7df48aefc4684ff0f0cd823d6ec7315a8e3a6d0dd725d390944",
+   "origSize": 431141931,
+   "sha256": "f4513e269e23f06dc1763cca05d2b00d92a110791365f0415651044e5ed5719c",
+   "size": 420203879,
+   "tag": "injected-src-001",
+   "url": "https://github.com/sgad73055-code/ipastrong/releases/download/injected-src-001/Beegram_4.2.2.ipa"
+  },
+  "https://github.com/sgad73055-code/ipastrong/releases/download/gtavport/GTA.V.Port.-.1.3.3.ipa": {
+   "asset": "GTA.V.Port.-.1.3.3.ipa",
+   "at": 1796044163,
+   "dylibSha": "771a2f21bba902ce8a23070cfc7ab24bfacb368a94f220627ca6fa686ff386db",
+   "origSha256": "bcd5e2cd54b0a6ad9aae4f386fc22d3f2dae5dd172e7dff82dbddf45167ab096",
+   "origSize": 86301707,
+   "sha256": "37d9307e96c2e8f39f612221ff76e905918701704f08e29c8bfbb7b3426efbf4",
+   "size": 86367586,
+   "tag": "injected-src-001",
+   "url": "https://github.com/sgad73055-code/ipastrong/releases/download/injected-src-001/GTA.V.Port.-.1.3.3.ipa"
+  },
+  "https://github.com/sgad73055-code/ipastrong/releases/download/hitv/HItv_1.3.0.ipa": {
+   "asset": "HItv_1.3.0.ipa",
+   "at": 1796044237,
+   "dylibSha": "771a2f21bba902ce8a23070cfc7ab24bfacb368a94f220627ca6fa686ff386db",
+   "origSha256": "84c4424254e22c03ec812fe553af2a1cc8ea9fbfb62679ecea36478c4be2518f",
+   "origSize": 24968662,
+   "sha256": "c327797dc98f15cbdf78b4db47d0e26f20eee22853d0abbea8132ab7ac00262a",
+   "size": 25034508,
+   "tag": "injected-src-001",
+   "url": "https://github.com/sgad73055-code/ipastrong/releases/download/injected-src-001/HItv_1.3.0.ipa"
+  },
+  "https://github.com/sgad73055-code/ipastrong/releases/download/minecraft/Minecraft__Play_with_Friends_1.26.62_1793825688.ipa": {
+   "asset": "Minecraft__Play_with_Friends_1.26.62_1793825688.ipa",
+   "at": 1796044081,
+   "dylibSha": "771a2f21bba902ce8a23070cfc7ab24bfacb368a94f220627ca6fa686ff386db",
+   "origSha256": "967d45e7874109c6cfdb81c9e287b37f6eb3fa21ee25311ed688a14a90912dd5",
+   "origSize": 700919861,
+   "sha256": "9cc68bae0d8d0b7c02de99cda582f7308f9dd6d3b6359a2a46f67d748599b5c1",
+   "size": 700726949,
+   "tag": "injected-src-001",
+   "url": "https://github.com/sgad73055-code/ipastrong/releases/download/injected-src-001/Minecraft__Play_with_Friends_1.26.62_1793825688.ipa"
+  },
+  "https://github.com/sgad73055-code/ipastrong/releases/download/mushare/Mushare_1.1.ipa": {
+   "asset": "Mushare_1.1.ipa",
+   "at": 1796044305,
+   "dylibSha": "771a2f21bba902ce8a23070cfc7ab24bfacb368a94f220627ca6fa686ff386db",
+   "origSha256": "462844d32f60e4a84d9c10561803712e98509dfd8506791101b7e6e07468861e",
+   "origSize": 11741496,
+   "sha256": "bf0f47c83d3184164fc6ef22bd041e05e7d94a98e474f1610a255a6524d7b996",
+   "size": 11819544,
+   "tag": "injected-src-001",
+   "url": "https://github.com/sgad73055-code/ipastrong/releases/download/injected-src-001/Mushare_1.1.ipa"
+  },
+  "https://github.com/sgad73055-code/ipastrong/releases/download/netflix-pro/NetflixVIP_3.3_ipastrong.ipa": {
+   "asset": "NetflixVIP_3.3_ipastrong.ipa",
+   "at": 1796044243,
+   "dylibSha": "771a2f21bba902ce8a23070cfc7ab24bfacb368a94f220627ca6fa686ff386db",
+   "origSha256": "6d4e32b2d9c57f267db546032b489875775e9f0b3c431d94a6a2a6b496faf73d",
+   "origSize": 33669934,
+   "sha256": "8fd0a0dbf7b9191d9a53a6c0ab714c3bb693b881b28cbe24431a271cc7f7a438",
+   "size": 33724769,
+   "tag": "injected-src-001",
+   "url": "https://github.com/sgad73055-code/ipastrong/releases/download/injected-src-001/NetflixVIP_3.3_ipastrong.ipa"
+  },
+  "https://github.com/sgad73055-code/ipastrong/releases/download/rave/Rave.ipa": {
+   "asset": "Rave.ipa",
+   "at": 1796044180,
+   "dylibSha": "771a2f21bba902ce8a23070cfc7ab24bfacb368a94f220627ca6fa686ff386db",
+   "origSha256": "23d2d5329a6c03619132c75dcea37bd39c64dfeb8fbde2601a821dffca54d252",
+   "origSize": 161994733,
+   "sha256": "d5b0cdb9e31ae3db371eefdc0061b731c3ea65cf195366e4eb3dde1dfbac0db2",
+   "size": 156977956,
+   "tag": "injected-src-001",
+   "url": "https://github.com/sgad73055-code/ipastrong/releases/download/injected-src-001/Rave.ipa"
+  },
+  "https://github.com/sgad73055-code/ipastrong/releases/download/sifu/Sifu_1.0.ipa": {
+   "asset": "Sifu_1.0.ipa",
+   "at": 1796044429,
+   "dylibSha": "771a2f21bba902ce8a23070cfc7ab24bfacb368a94f220627ca6fa686ff386db",
+   "origSha256": null,
+   "origSize": 1170105844,
+   "sha256": "b95361a1bd1af55f711ef2d5a1d948d6c02250047f626f565947992fd70dedd7",
+   "size": 1170119171,
+   "tag": "injected-src-001",
+   "url": "https://github.com/sgad73055-code/ipastrong/releases/download/injected-src-001/Sifu_1.0.ipa"
+  },
+  "https://github.com/sgad73055-code/ipastrong/releases/download/spotifyappl/Taurus-0.61.0-BETA.ipa": {
+   "asset": "Taurus-0.61.0-BETA.ipa",
+   "at": 1796044144,
+   "dylibSha": "771a2f21bba902ce8a23070cfc7ab24bfacb368a94f220627ca6fa686ff386db",
+   "origSha256": "be20fa1bc05475c1c4264add1e7d5a1a29cc9c5fb87ddc5b6a0f634ca49377ba",
+   "origSize": 137982610,
+   "sha256": "9f3ba95461f0e7e971b4870a162edce8c7eb4e2c08479f4a2c7b697363c787c2",
+   "size": 138048265,
+   "tag": "injected-src-001",
+   "url": "https://github.com/sgad73055-code/ipastrong/releases/download/injected-src-001/Taurus-0.61.0-BETA.ipa"
+  },
+  "https://github.com/sgad73055-code/ipastrong/releases/download/subway/Subway.Surf.3.70.1.ipa": {
+   "asset": "Subway.Surf.3.70.1.ipa",
+   "at": 1796044322,
+   "dylibSha": "771a2f21bba902ce8a23070cfc7ab24bfacb368a94f220627ca6fa686ff386db",
+   "origSha256": "4f423d23e201f8ea1416b8744c83375f301e9cec2ebd8f81e6c647c4c3f5f673",
+   "origSize": 250014915,
+   "sha256": "c7911763fc5ed7ff2f60c4a09d4c5dcd564f567622c01a9673ddb298aff97fb9",
+   "size": 250078883,
+   "tag": "injected-src-001",
+   "url": "https://github.com/sgad73055-code/ipastrong/releases/download/injected-src-001/Subway.Surf.3.70.1.ipa"
+  },
+  "https://github.com/sgad73055-code/ipastrong/releases/download/telegram/TeleCeres@wahmipa.ipa": {
+   "asset": "TeleCeres_wahmipa.ipa",
+   "at": 1796044122,
+   "dylibSha": "771a2f21bba902ce8a23070cfc7ab24bfacb368a94f220627ca6fa686ff386db",
+   "origSha256": "dd71b0461bd967c8727fa5854b0878a9939e1d8afe10e60284efff7a7e92a0ad",
+   "origSize": 81208312,
+   "sha256": "13a4594fa979f48412cede6e44e36d0830a363a8992248c0f432fb33a10f88b5",
+   "size": 81274193,
+   "tag": "injected-src-001",
+   "url": "https://github.com/sgad73055-code/ipastrong/releases/download/injected-src-001/TeleCeres_wahmipa.ipa"
+  },
+  "https://github.com/sgad73055-code/ipastrong/releases/download/videostar/VideoStar.ipa": {
+   "asset": "VideoStar.ipa",
+   "at": 1796044280,
+   "dylibSha": "771a2f21bba902ce8a23070cfc7ab24bfacb368a94f220627ca6fa686ff386db",
+   "origSha256": "f6b3362d516675ded84082399f7ecb3f663b05f6d326c1b03f838df80433cc64",
+   "origSize": 459463677,
+   "sha256": "1a7c0d8e7fe6df63d6abddd83c2d34d6a734103b2d80019d5e588ecb7a57abe1",
+   "size": 458645046,
+   "tag": "injected-src-001",
+   "url": "https://github.com/sgad73055-code/ipastrong/releases/download/injected-src-001/VideoStar.ipa"
+  },
+  "https://github.com/sgad73055-code/ipastrong/releases/download/whatsapp_gold/WGold_4.3.ipa": {
+   "asset": "WGold_4.3.ipa",
+   "at": 1796094352,
+   "dylibSha": "771a2f21bba902ce8a23070cfc7ab24bfacb368a94f220627ca6fa686ff386db",
+   "origSha256": "60f260f57392ce4fc0fa6a9a1bc8cbc2f96b596b43b0f2051d7faf8eef139743",
+   "origSize": 186902429,
+   "sha256": "5ac731e9ec318261ed558a9e4080237ee572986bed781544a8edfa2ccc941abd",
+   "size": 186917252,
+   "tag": "injected-src-001",
+   "url": "https://github.com/sgad73055-code/ipastrong/releases/download/injected-src-001/WGold_4.3.ipa"
+  },
+  "https://github.com/sgad73055-code/ipastrong/releases/download/whitefram13.1.1/Whitegram.13.1.1.ipa": {
+   "asset": "Whitegram.13.1.1.ipa",
+   "at": 1796044092,
+   "dylibSha": "771a2f21bba902ce8a23070cfc7ab24bfacb368a94f220627ca6fa686ff386db",
+   "origSha256": "b9762923f3350fc73b4578f757ba0f4cd9d8d444c5d92823a0d1bb45c41edaa7",
+   "origSize": 150001379,
+   "sha256": "83d9983f2e95770c37847d87f61c60570b1d7823edda619426b61355db120cd3",
+   "size": 150066169,
+   "tag": "injected-src-001",
+   "url": "https://github.com/sgad73055-code/ipastrong/releases/download/injected-src-001/Whitegram.13.1.1.ipa"
+  },
+  "https://github.com/sgad73055-code/ipastrong/releases/download/yacintv/Yacine_TV_noWelcome.ipa": {
+   "asset": "Yacine_TV_noWelcome.ipa",
+   "at": 1796285341,
+   "dylibSha": "771a2f21bba902ce8a23070cfc7ab24bfacb368a94f220627ca6fa686ff386db",
+   "origSha256": "dabd0641763ed8b776fd3d861f0ba3eb009e24e08679b131a25b3acef15daca9",
+   "origSize": 24029176,
+   "sha256": "dfcc943d195c0f4c329f2997caa928758f4bb3dfda121f5a427043eab5b0c8a4",
+   "size": 24095167,
+   "tag": "injected-src-001",
+   "url": "https://github.com/sgad73055-code/ipastrong/releases/download/injected-src-001/Yacine_TV_noWelcome.ipa"
+  }
+ },
+ "failed": {},
+ "releases": {
+  "injected-src-001": true
+ },
+ "schema": 1
+}
