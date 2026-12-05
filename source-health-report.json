@@ -1,15 +1,15 @@
 {
   "checked": 400,
   "outcomes": {
-    "ok": 392,
-    "restricted": 5,
-    "missing": 3
+    "ok": 391,
+    "temporary": 2,
+    "missing": 7
   },
   "repaired": [],
   "unresolved": [],
-  "date": "2026-12-05T13:00:57.305597+00:00",
-  "inputApps": 4948,
-  "outputApps": 4948,
+  "date": "2026-12-05T13:04:53.647576+00:00",
+  "inputApps": 4935,
+  "outputApps": 4935,
   "preservedApps": 52,
   "recoveredPublishedSource": false,
   "removedApps": 111,
@@ -26,7 +26,7 @@
       },
       {
         "source": "https://ipa.cypwn.xyz/cypwn.json",
-        "apps": 209,
+        "apps": 210,
         "error": null
       },
       {
@@ -180,12 +180,12 @@
         "error": null
       }
     ],
-    "inputRecords": 25312,
-    "outputApps": 5812,
+    "inputRecords": 25300,
+    "outputApps": 5800,
     "rejectedRecords": 205
   },
   "deduplication": {
-    "removedApps": 42,
+    "removedApps": 43,
     "duplicates": [
       {
         "name": "Yacine TV",
@@ -214,6 +214,13 @@
         "bundleIdentifier": "com.zhiliaoapp.musically",
         "version": "47.6.0",
         "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/gtok/gtok.2.6.1_IPAStrong.ipa"
+      },
+      {
+        "name": "WhatsApp gold",
+        "keptName": "WhatsApp gold",
+        "bundleIdentifier": "net.whatsapp.WhatsApp",
+        "version": "26.46.74",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/Whatsapp-gold/WGold_4.3.ipa"
       },
       {
         "name": "YouMod + Tweaks",
