@@ -2,14 +2,13 @@
   "checked": 400,
   "outcomes": {
     "ok": 394,
-    "restricted": 1,
     "missing": 4,
-    "temporary": 1
+    "restricted": 2
   },
   "repaired": [],
   "unresolved": [],
-  "date": "2026-12-05T12:45:03.453450+00:00",
-  "inputApps": 4899,
+  "date": "2026-12-05T12:56:35.952632+00:00",
+  "inputApps": 4948,
   "outputApps": 4948,
   "preservedApps": 52,
   "recoveredPublishedSource": false,
@@ -181,7 +180,7 @@
         "error": null
       }
     ],
-    "inputRecords": 25313,
+    "inputRecords": 25312,
     "outputApps": 5812,
     "rejectedRecords": 205
   },
