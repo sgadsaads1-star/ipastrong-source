@@ -697,6 +697,84 @@
       "keys": [
         "a39d95be10e5f14f"
       ]
+    },
+    {
+      "urls": [
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/Gtav/GTA5.NEW.ipa"
+      ],
+      "patch": {
+        "bundleIdentifier": "com.macport.gtav",
+        "developerName": "IPA Strong",
+        "version": "1.0",
+        "versionDate": "2026-12-05T19:21:09.579083+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/Gtav/GTA5.NEW.ipa",
+        "size": 144128684,
+        "versions": [
+          {
+            "version": "1.0",
+            "date": "2026-12-05T19:21:09.579083+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/Gtav/GTA5.NEW.ipa",
+            "size": 144128684,
+            "sha256": "4fa2e3c183af3a308d3d7bb16de0a3a026949b27826761875995c5dd7bda819a",
+            "buildVersion": "1",
+            "minOSVersion": "10.0"
+          }
+        ],
+        "sha256": "4fa2e3c183af3a308d3d7bb16de0a3a026949b27826761875995c5dd7bda819a",
+        "minOSVersion": "10.0",
+        "name": "GTA New",
+        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/d906bc85c5d6a32929d0fd50.png",
+        "localizedDescription": "نسخة جديدة من GTA V على الآيفون، مع قائمة المودات Menyoo و ScriptHookV.",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "screenshotURLs": [
+          "https://ipastrong.pages.dev/assets/app-icons/7919f18d4044438b042f3df4.jpg",
+          "https://ipastrong.pages.dev/assets/app-icons/8f102d33e5d743b61841d10e.jpg",
+          "https://ipastrong.pages.dev/assets/app-icons/c3a36d4174897cac8df626cc.jpg"
+        ],
+        "category": "games",
+        "_category": "Games",
+        "_subcategory": "Action",
+        "subtitle": "GTA V بمودات Menyoo"
+      },
+      "seed": {
+        "bundleIdentifier": "com.macport.gtav",
+        "developerName": "IPA Strong",
+        "version": "1.0",
+        "versionDate": "2026-12-05T19:21:09.579083+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/Gtav/GTA5.NEW.ipa",
+        "size": 144128684,
+        "versions": [
+          {
+            "version": "1.0",
+            "date": "2026-12-05T19:21:09.579083+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/Gtav/GTA5.NEW.ipa",
+            "size": 144128684,
+            "sha256": "4fa2e3c183af3a308d3d7bb16de0a3a026949b27826761875995c5dd7bda819a",
+            "buildVersion": "1",
+            "minOSVersion": "10.0"
+          }
+        ],
+        "sha256": "4fa2e3c183af3a308d3d7bb16de0a3a026949b27826761875995c5dd7bda819a",
+        "minOSVersion": "10.0",
+        "name": "GTA New",
+        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/d906bc85c5d6a32929d0fd50.png",
+        "localizedDescription": "نسخة جديدة من GTA V على الآيفون، مع قائمة المودات Menyoo و ScriptHookV.",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "screenshotURLs": [
+          "https://ipastrong.pages.dev/assets/app-icons/7919f18d4044438b042f3df4.jpg",
+          "https://ipastrong.pages.dev/assets/app-icons/8f102d33e5d743b61841d10e.jpg",
+          "https://ipastrong.pages.dev/assets/app-icons/c3a36d4174897cac8df626cc.jpg"
+        ],
+        "category": "games",
+        "_category": "Games",
+        "_subcategory": "Action",
+        "subtitle": "GTA V بمودات Menyoo"
+      },
+      "keys": [
+        "d1226f52c6a6248a"
+      ]
     }
   ]
 }
