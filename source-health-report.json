@@ -1,13 +1,13 @@
 {
   "checked": 400,
   "outcomes": {
-    "ok": 391,
-    "temporary": 2,
-    "missing": 7
+    "ok": 394,
+    "missing": 5,
+    "temporary": 1
   },
   "repaired": [],
   "unresolved": [],
-  "date": "2026-12-05T13:04:53.647576+00:00",
+  "date": "2026-12-05T13:07:59.706601+00:00",
   "inputApps": 4935,
   "outputApps": 4935,
   "preservedApps": 52,
@@ -15,7 +15,7 @@
   "removedApps": 111,
   "catalogPolicy": {
     "removedApps": 111,
-    "removedVersions": 9
+    "removedVersions": 10
   },
   "upstream": {
     "sources": [
@@ -185,7 +185,7 @@
     "rejectedRecords": 205
   },
   "deduplication": {
-    "removedApps": 43,
+    "removedApps": 42,
     "duplicates": [
       {
         "name": "Yacine TV",
@@ -193,13 +193,6 @@
         "bundleIdentifier": "com.yazan.player",
         "version": "1.0.1",
         "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/yacine-tv/Yacine_TV_noWelcome.ipa"
-      },
-      {
-        "name": "Beegram-457.0.0",
-        "keptName": "Beegram-457.0.0",
-        "bundleIdentifier": "com.burbn.instagram",
-        "version": "457.0.0",
-        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/beegram/Beegram_4.2.2.ipa"
       },
       {
         "name": "Beegram-457.0.0",
