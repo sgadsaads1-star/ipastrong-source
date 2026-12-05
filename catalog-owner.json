@@ -223,8 +223,6 @@
     },
     {
       "urls": [
-        "https://github.com/sgad73055-code/ipastrong/releases/download/beegram-453.0.0/Beegram_453.0.0.ipa",
-        "https://github.com/sgad73055-code/ipastrong/releases/download/beegram-453.0.0/Beegram_3.9.1.ipa",
         "https://github.com/sgadsaads1-star/ipa-link/releases/download/beegram/Beegram_4.2.2.ipa"
       ],
       "patch": {
@@ -244,15 +242,6 @@
             "sha256": "3f32a0ac73b9b7df48aefc4684ff0f0cd823d6ec7315a8e3a6d0dd725d390944",
             "buildVersion": "1120547232",
             "minOSVersion": "16.0"
-          },
-          {
-            "version": "454.0.0",
-            "date": "2026-11-30T10:54:57.773557+00:00",
-            "downloadURL": "https://github.com/sgad73055-code/ipastrong/releases/download/beegram-453.0.0/Beegram_3.9.1.ipa",
-            "size": 415470119,
-            "sha256": "42cc82035781b7f1a341da811ece5d9ad40debd5c6be0a1514271d731c3c7620",
-            "buildVersion": "1104268342",
-            "minOSVersion": "16.0"
           }
         ],
         "sha256": "3f32a0ac73b9b7df48aefc4684ff0f0cd823d6ec7315a8e3a6d0dd725d390944",
@@ -270,17 +259,7 @@
         "size": 377327726,
         "iconURL": "https://ipastrong.pages.dev/assets/app-icons/8fa7843436df6aba14d85580.png",
         "localizedDescription": "👤 البروفايل الذهبي (محلي فقط). 👁 اخافاء متابعينك عن الاخرين. 👁 اخفاء الذين تتابعهم عن الاخرين. 👁 اخفاء نفسك من الاشخاص المتابعهم. 👤 وضع مطور ميتا اللذي يسمح لك بفتح 38000 ميزة وتخصيص في انستكرام. 🪄اصلاحات كثيرة هنا وهناك. #️⃣التوافق مع احدث اصدار من انستكرام. . ⚙️ يمكنك الوصول لاعدادات الاخفاء في قسم الحساب في بيگرام والمميزات الاضافية في قسم التخصيص  هذه اهم المميزات المضافة في بيگرام 3.8.1   @Alibusut",
-        "versions": [
-          {
-            "version": "453.0.0",
-            "date": "2026-10-30T08:47:54.879895+00:00",
-            "downloadURL": "https://github.com/sgad73055-code/ipastrong/releases/download/beegram-453.0.0/Beegram_453.0.0.ipa",
-            "size": 377327726,
-            "sha256": "8fa7843436df6aba14d85580ed602c08dbae9b18f734e4cb4c3a90f6833e2bdc",
-            "buildVersion": "1099096960",
-            "minOSVersion": "16.0"
-          }
-        ],
+        "versions": [],
         "sha256": "8fa7843436df6aba14d85580ed602c08dbae9b18f734e4cb4c3a90f6833e2bdc",
         "_sourceURL": "local",
         "_addedFromLink": true,
@@ -290,7 +269,8 @@
         "3bf500a3809ef1f6",
         "1018914160019efc",
         "49ab73f005676fd9"
-      ]
+      ],
+      "deleted": true
     },
     {
       "urls": [
@@ -317,15 +297,6 @@
             "size": 431141931,
             "sha256": "3f32a0ac73b9b7df48aefc4684ff0f0cd823d6ec7315a8e3a6d0dd725d390944",
             "buildVersion": "1120547232",
-            "minOSVersion": "16.0"
-          },
-          {
-            "version": "454.0.0",
-            "date": "2026-11-30T10:54:57.773557+00:00",
-            "downloadURL": "https://github.com/sgad73055-code/ipastrong/releases/download/beegram-453.0.0/Beegram_3.9.1.ipa",
-            "size": 415470119,
-            "sha256": "42cc82035781b7f1a341da811ece5d9ad40debd5c6be0a1514271d731c3c7620",
-            "buildVersion": "1104268342",
             "minOSVersion": "16.0"
           }
         ],
