@@ -1,14 +1,15 @@
 {
   "checked": 400,
   "outcomes": {
-    "ok": 388,
-    "missing": 12
+    "ok": 384,
+    "missing": 15,
+    "temporary": 1
   },
   "repaired": [],
   "unresolved": [],
-  "date": "2026-12-07T19:40:49.832717+00:00",
-  "inputApps": 4938,
-  "outputApps": 4951,
+  "date": "2026-12-07T19:56:44.964037+00:00",
+  "inputApps": 4953,
+  "outputApps": 4953,
   "preservedApps": 52,
   "recoveredPublishedSource": false,
   "removedApps": 111,
@@ -20,7 +21,7 @@
     "sources": [
       {
         "source": "https://repository.apptesters.org",
-        "apps": 10693,
+        "apps": 10694,
         "error": null
       },
       {
@@ -179,8 +180,8 @@
         "error": null
       }
     ],
-    "inputRecords": 25347,
-    "outputApps": 5803,
+    "inputRecords": 25350,
+    "outputApps": 5805,
     "rejectedRecords": 207
   },
   "deduplication": {
