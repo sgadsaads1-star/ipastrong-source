@@ -775,6 +775,126 @@
       "keys": [
         "d1226f52c6a6248a"
       ]
+    },
+    {
+      "urls": [
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/gtavport/GTA5Port-ipastrong-online.ipa"
+      ],
+      "patch": {
+        "bundleIdentifier": "io.github.playgta5ios.app",
+        "developerName": "IPA Strong",
+        "version": "2.0.0",
+        "versionDate": "2026-12-07T19:55:42.058205+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/gtavport/GTA5Port-ipastrong-online.ipa",
+        "size": 152687112,
+        "versions": [
+          {
+            "version": "2.0.0",
+            "date": "2026-12-07T19:55:42.058205+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/gtavport/GTA5Port-ipastrong-online.ipa",
+            "size": 152687112,
+            "sha256": "bce20c82cfa17eb9979f5196293c02e52dfafa6ba13dc50b7d4752bb7b8c43dd",
+            "buildVersion": "45",
+            "minOSVersion": "16.0"
+          }
+        ],
+        "sha256": "bce20c82cfa17eb9979f5196293c02e52dfafa6ba13dc50b7d4752bb7b8c43dd",
+        "minOSVersion": "16.0",
+        "name": "GTA5 Port",
+        "iconURL": "",
+        "localizedDescription": "",
+        "_sourceURL": "local",
+        "_addedFromLink": true
+      },
+      "seed": {
+        "bundleIdentifier": "io.github.playgta5ios.app",
+        "developerName": "IPA Strong",
+        "version": "2.0.0",
+        "versionDate": "2026-12-07T19:55:42.058205+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/gtavport/GTA5Port-ipastrong-online.ipa",
+        "size": 152687112,
+        "versions": [
+          {
+            "version": "2.0.0",
+            "date": "2026-12-07T19:55:42.058205+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/gtavport/GTA5Port-ipastrong-online.ipa",
+            "size": 152687112,
+            "sha256": "bce20c82cfa17eb9979f5196293c02e52dfafa6ba13dc50b7d4752bb7b8c43dd",
+            "buildVersion": "45",
+            "minOSVersion": "16.0"
+          }
+        ],
+        "sha256": "bce20c82cfa17eb9979f5196293c02e52dfafa6ba13dc50b7d4752bb7b8c43dd",
+        "minOSVersion": "16.0",
+        "name": "GTA5 Port",
+        "iconURL": "",
+        "localizedDescription": "",
+        "_sourceURL": "local",
+        "_addedFromLink": true
+      },
+      "keys": [
+        "81ec232f5d101fc8"
+      ]
+    },
+    {
+      "urls": [
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/hajwala/uhd-hajwala-drift-simulator-v1.2.69-IPAOMTK.COM.ipa"
+      ],
+      "patch": {
+        "bundleIdentifier": "io.madhook.uhddrifter",
+        "developerName": "IPA Strong",
+        "version": "1.2.69",
+        "versionDate": "2026-12-07T19:55:49.601994+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/hajwala/uhd-hajwala-drift-simulator-v1.2.69-IPAOMTK.COM.ipa",
+        "size": 650145232,
+        "versions": [
+          {
+            "version": "1.2.69",
+            "date": "2026-12-07T19:55:49.601994+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/hajwala/uhd-hajwala-drift-simulator-v1.2.69-IPAOMTK.COM.ipa",
+            "size": 650145232,
+            "sha256": "576192102107da213ee1cd545e97687c3a12698ee2bc43c1dad2fa40efee7cc6",
+            "buildVersion": "1",
+            "minOSVersion": "10.0"
+          }
+        ],
+        "sha256": "576192102107da213ee1cd545e97687c3a12698ee2bc43c1dad2fa40efee7cc6",
+        "minOSVersion": "10.0",
+        "name": "Hajwala Drift Simulator",
+        "iconURL": "",
+        "localizedDescription": "",
+        "_sourceURL": "local",
+        "_addedFromLink": true
+      },
+      "seed": {
+        "bundleIdentifier": "io.madhook.uhddrifter",
+        "developerName": "IPA Strong",
+        "version": "1.2.69",
+        "versionDate": "2026-12-07T19:55:49.601994+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/hajwala/uhd-hajwala-drift-simulator-v1.2.69-IPAOMTK.COM.ipa",
+        "size": 650145232,
+        "versions": [
+          {
+            "version": "1.2.69",
+            "date": "2026-12-07T19:55:49.601994+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/hajwala/uhd-hajwala-drift-simulator-v1.2.69-IPAOMTK.COM.ipa",
+            "size": 650145232,
+            "sha256": "576192102107da213ee1cd545e97687c3a12698ee2bc43c1dad2fa40efee7cc6",
+            "buildVersion": "1",
+            "minOSVersion": "10.0"
+          }
+        ],
+        "sha256": "576192102107da213ee1cd545e97687c3a12698ee2bc43c1dad2fa40efee7cc6",
+        "minOSVersion": "10.0",
+        "name": "Hajwala Drift Simulator",
+        "iconURL": "",
+        "localizedDescription": "",
+        "_sourceURL": "local",
+        "_addedFromLink": true
+      },
+      "keys": [
+        "7d834e1c918e8776"
+      ]
     }
   ]
 }
