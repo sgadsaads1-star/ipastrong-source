@@ -1168,27 +1168,28 @@
     },
     {
       "urls": [
-        "https://github.com/sgadsaads1-star/ipa-link/releases/download/mafia/MafiaII-Arabic.ipa"
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/mafia/MafiaII-Arabic.ipa",
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/mafia/MafiaII-Arabic-v3.ipa"
       ],
       "patch": {
         "bundleIdentifier": "com.dedsec.mafia2",
         "developerName": "IPA Strong",
         "version": "1.2.16",
-        "versionDate": "2026-12-08T20:49:47.179969+00:00",
-        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/mafia/MafiaII-Arabic.ipa",
-        "size": 51265453,
+        "versionDate": "2026-12-08T21:15:55.779275+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/mafia/MafiaII-Arabic-v3.ipa",
+        "size": 51268759,
         "versions": [
           {
             "version": "1.2.16",
-            "date": "2026-12-08T20:49:47.179969+00:00",
-            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/mafia/MafiaII-Arabic.ipa",
-            "size": 51265453,
-            "sha256": "e27d4ad69a5252f0ed30d46ecd4775032d9d3c86115dede70f2e9d7c4cab5644",
+            "date": "2026-12-08T21:15:55.779275+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/mafia/MafiaII-Arabic-v3.ipa",
+            "size": 51268759,
+            "sha256": "bebaa5bb4192f2b5b725424d32e68e92f8ef4223988068a83d295c18a97638a1",
             "buildVersion": "136",
             "minOSVersion": "17.0"
           }
         ],
-        "sha256": "e27d4ad69a5252f0ed30d46ecd4775032d9d3c86115dede70f2e9d7c4cab5644",
+        "sha256": "bebaa5bb4192f2b5b725424d32e68e92f8ef4223988068a83d295c18a97638a1",
         "minOSVersion": "17.0",
         "name": "Mafia II عربي",
         "iconURL": "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/icon.png",
@@ -1252,7 +1253,8 @@
         "category": "games"
       },
       "keys": [
-        "939261a313af9858"
+        "939261a313af9858",
+        "8a670d232a61e4cc"
       ]
     }
   ]
