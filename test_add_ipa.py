@@ -190,8 +190,11 @@ class AddIpaTests(unittest.TestCase):
             self.run_tool(store=other, url='https://example.org/n.ipa', appstore='6451399876')
         self.assertIn('Delta Force', str(caught.exception))
         self.assertEqual((self.root / 'ipastrong.json').read_bytes(), before)
+        # "!" uses the App Store pictures anyway (another edition of the same game).
+        forced = self.run_tool(store=other, url='https://example.org/n2.ipa', appstore='6451399876!')['apps'][0]
+        self.assertEqual(forced['iconURL'], STORE['artworkUrl512'])
         # With the App Store turned off the owner can still add it on purpose.
-        self.assertEqual(len(self.run_tool(store=other, url='https://example.org/n.ipa', appstore='لا')['apps']), 3)
+        self.assertEqual(len(self.run_tool(store=other, url='https://example.org/n.ipa', appstore='لا')['apps']), 4)
 
     def test_plain_extra_text_is_subtitle(self):
         added = self.run_tool(url='https://example.org/new.ipa', extra='نسخه مهكره لا تلعب على حسابك الاساسي')['apps'][0]

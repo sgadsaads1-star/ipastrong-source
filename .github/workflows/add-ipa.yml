@@ -12,7 +12,7 @@ on:
         type: string
         required: true
       appstore:
-        description: '🍎 الآب ستور: فارغ = بحث تلقائي بمعرّف التطبيق، أو رابط apps.apple.com، أو رقم id، أو اسم للبحث، أو «لا» للإيقاف'
+        description: '🍎 الآب ستور: فارغ = بحث تلقائي بمعرّف التطبيق، أو رابط apps.apple.com، أو رقم id، أو اسم للبحث، أو «لا» للإيقاف. حط ! بالآخر لنسخة ثانية من نفس اللعبة'
         type: string
         required: false
       name:

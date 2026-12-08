@@ -24,6 +24,8 @@ import add_app_from_url as importer
 import manage_catalog as manager
 
 COUNTRIES = ('sa', 'us')
+# Regional editions (e.g. Garena games) are often only in their own store.
+MORE_COUNTRIES = ('vn', 'th', 'id', 'ph', 'my', 'sg', 'tw', 'hk', 'kr', 'jp', 'br', 'tr', 'ru', 'in', 'ae', 'iq', 'eg', 'gb', 'de', 'fr')
 MAX_SCREENSHOTS = 10
 MAX_DESCRIPTION = 1500
 CATEGORIES = ('games', 'entertainment', 'photo-video', 'social', 'utilities', 'lifestyle', 'developer', 'other')
@@ -40,8 +42,9 @@ def env(name):
 
 
 def parse_appstore(value):
-    """Return (kind, value, country): kind is auto | off | id | search."""
-    value = value.strip()
+    """Return (kind, value, country): kind is auto | off | id | search.
+    A trailing "!" (see make_enricher) means: use it even if the IPA is another edition."""
+    value = value.strip().rstrip('!').strip()
     if not value:
         return 'auto', '', None
     if value.casefold() in OFF:
@@ -78,6 +81,8 @@ def lookup(kind, value, country, bundle):
         return None
     countries = [country] if country else []
     countries += [c for c in COUNTRIES if c not in countries]
+    if kind == 'auto':
+        countries += [c for c in MORE_COUNTRIES if c not in countries]
     for c in countries:
         if kind == 'id':
             found = itunes('lookup', {'id': value, 'country': c, 'entity': 'software'})
@@ -182,6 +187,7 @@ def build_updates():
 
 
 def make_enricher(spec, log):
+    force = spec.strip().endswith('!')
     kind, value, country = parse_appstore(spec)
 
     def enrich(action, bundle, current):
@@ -197,11 +203,12 @@ def make_enricher(spec, log):
         log['appStore'] = record.get('trackViewUrl', '').split('?')[0] or record.get('trackName', '')
         log['appStoreName'] = record.get('trackName', '')
         found = str(record.get('bundleId') or '')
-        if kind in ('id', 'search') and found and bundle and found.casefold() != bundle.casefold():
+        if kind in ('id', 'search') and not force and found and bundle and found.casefold() != bundle.casefold():
             # The App Store app and the IPA are different apps: most likely the wrong IPA link.
             raise ValueError(
                 'ملف IPA ({}) مو نفس تطبيق الآب ستور «{}» ({}). تأكد من رابط IPA، '
-                'أو اكتب «لا» بخانة appstore إذا متأكد. ما تغيّر شي بالسورس.'.format(
+                'أو اترك خانة appstore فارغة حتى يدوّر بمعرّف الملف، أو حط ! بآخر الرابط إذا نفس اللعبة '
+                'بس نسخة ثانية (مثل نسخة دولة ثانية). ما تغيّر شي بالسورس.'.format(
                     bundle, record.get('trackName', ''), found))
         fields = from_appstore(record)
         if fields.get('category') == 'games':
