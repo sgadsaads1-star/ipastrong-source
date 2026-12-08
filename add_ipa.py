@@ -244,6 +244,29 @@ def summary(report, log):
         f.write('\n'.join(lines) + '\n')
 
 
+CARRY = ('name', 'localizedDescription', 'iconURL', 'screenshotURLs', 'screenshots', 'category',
+         '_category', 'subtitle', 'tintColor', '_featured')
+
+
+def replace_other_bundle(root, source, old_url, updates, dry, enrich):
+    """The new IPA has another bundle ID: add it as a new entry that keeps the old entry's
+    name, pictures and description, then delete the old entry. Add first, so a failure
+    leaves the old app in place."""
+    matches = [a for a in source['apps'] if a.get('downloadURL') == old_url]
+    if len(matches) != 1:
+        raise ValueError('replace= link matched {} apps; nothing changed.'.format(len(matches)))
+    carried = dict(updates)
+    for key in CARRY:
+        if key not in carried and matches[0].get(key) not in (None, '', []):
+            carried[key] = matches[0][key]
+    report = manager.execute(root, 'add', '', carried, dry, enrich=enrich)
+    if not dry:
+        removed = manager.execute(root, 'delete', old_url)
+        report['after'] = removed['after']
+    report['replaced'] = old_url
+    return report
+
+
 def write_report(root, report):
     text = json.dumps(report, ensure_ascii=False, indent=2)
     (root / 'catalog-management-report.json').write_text(text + '\n', encoding='utf-8')
@@ -269,8 +292,13 @@ def main():
             updates.pop('downloadURL')
         else:
             action, target = 'add', ''
-        report = manager.execute(root, action, target, updates, env('DRY_RUN') == 'true',
-                                 enrich=make_enricher(env('APPSTORE'), log))
+        dry = env('DRY_RUN') == 'true'
+        try:
+            report = manager.execute(root, action, target, updates, dry, enrich=make_enricher(env('APPSTORE'), log))
+        except ValueError as error:
+            if not (replace and 'different bundle identifier' in str(error)):
+                raise
+            report = replace_other_bundle(root, source, replace, updates, dry, make_enricher(env('APPSTORE'), log))
         report['appStore'] = log.get('appStore', '')
     except (ValueError, OSError) as error:
         report = {'error': str(error), 'written': False}

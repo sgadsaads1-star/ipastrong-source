@@ -133,6 +133,23 @@ class AddIpaTests(unittest.TestCase):
         owner.apply_file(upstream, self.root)
         self.assertEqual([a['downloadURL'] for a in upstream['apps']].count('https://example.org/a.ipa'), 0)
 
+    def test_replace_with_other_bundle_carries_presentation(self):
+        before_apps = len(self.source['apps'])
+        with patch.dict(os.environ, {'ADD_URL': 'https://example.org/v10.ipa', 'ADD_APPSTORE': 'لا',
+                                     'ADD_EXTRA': 'replace=https://example.org/a.ipa'}), \
+             patch.object(add_ipa, '__file__', str(self.root / 'add_ipa.py')), \
+             patch('urllib.request.urlopen', side_effect=lambda r, timeout=None: Response(ipa('com.changed'))):
+            add_ipa.main()
+        result = json.loads((self.root / 'ipastrong.json').read_text())
+        self.assertEqual(len(result['apps']), before_apps)
+        new = result['apps'][0]
+        self.assertEqual((new['downloadURL'], new['bundleIdentifier']), ('https://example.org/v10.ipa', 'com.changed'))
+        self.assertEqual((new['name'], new['iconURL'], new['localizedDescription']), ('Test', 'https://example.org/old.png', 'Old'))
+        self.assertFalse(any(a['downloadURL'] == 'https://example.org/a.ipa' for a in result['apps']))
+        upstream = json.loads(json.dumps(self.source))
+        owner.apply_file(upstream, self.root)
+        self.assertFalse(any(a['downloadURL'] == 'https://example.org/a.ipa' for a in upstream['apps']))
+
     def test_app_store_off_and_not_found(self):
         added = self.run_tool(store=None, url='https://example.org/new.ipa', appstore='لا')['apps'][0]
         self.assertFalse(any('itunes' in c for c in self.calls))
