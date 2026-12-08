@@ -897,6 +897,104 @@
         "d88e056b58ac79f9",
         "e55823417b96ebc0"
       ]
+    },
+    {
+      "urls": [
+        "https://dl.ikiraplus.workers.dev/dl/garena-delta-force-hack_1.203.37119"
+      ],
+      "patch": {
+        "bundleIdentifier": "com.garena.game.dfvn",
+        "developerName": "IPA Strong",
+        "version": "1.203.37119",
+        "versionDate": "2026-12-08T15:42:01.219773+00:00",
+        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/garena-delta-force-hack_1.203.37119",
+        "size": 1157001683,
+        "versions": [
+          {
+            "version": "1.203.37119",
+            "date": "2026-12-08T15:42:01.219773+00:00",
+            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/garena-delta-force-hack_1.203.37119",
+            "size": 1157001683,
+            "sha256": "460894c43a7a96f8e6d7fbdc8534ce39fd2061b4a93dcaba8d57a3e4098e1cf5",
+            "buildVersion": "47",
+            "minOSVersion": "13"
+          }
+        ],
+        "sha256": "460894c43a7a96f8e6d7fbdc8534ce39fd2061b4a93dcaba8d57a3e4098e1cf5",
+        "minOSVersion": "13",
+        "name": "Delta force",
+        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/d3/b5/f1d3b5b2-f1ba-98be-b02a-a28b1387327e/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+        "localizedDescription": "العناوين الرئيسية\n• القائمة الرئيسية\n• المركز / التحكم الأساسي\n• تيليجرام\n• الموقع الإلكتروني\n• ضبط الكاميرا\n\nالمميزات والخيارات\n• كشف الخريطة / إظهار الرؤية\n• إظهار الرتب\n• فتح جميع السكنات\n• إظهار وقت تبريد المهارات\n• مؤقت البوفات / وحوش الغابة\n• الاسم الافتراضي\n\nإعدادات الكاميرا\n• زاوية الكاميرا (0.0)\n• قفل الكاميرا",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "subtitle": "نسخه مهكره لا تلعب على حسابك الاساسي",
+        "screenshotURLs": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c7/58/a8/c758a8a1-1927-656f-48aa-d848cb1599ff/Banner_1_PBZ_2208x1242.jpg/406x228bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/fe/f4/92fef4ac-aaad-70ea-956a-a2de0e994991/IMG-HOR-2208x1242-114238-6.jpg/406x228bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/03/1f/8c/031f8cc8-ce42-b2e9-87e0-71c49ec3cf31/IMG-HOR-2208x1242-114537-2.jpg/406x228bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/6c/f1/456cf1a2-6529-68d7-fef5-c3b6071bf524/IMG-HOR-2208x1242-114240-8.jpg/406x228bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/52/4b/11/524b1168-adda-d22b-3324-48145c01ea69/IMG-HOR-2208x1242-114241-9.jpg/406x228bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f3/df/35/f3df3592-cd03-ab8d-c34a-c4fc18fd7bdf/IMG-HOR-2208x1242-114536-1.jpg/406x228bb.jpg"
+        ],
+        "screenshots": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c7/58/a8/c758a8a1-1927-656f-48aa-d848cb1599ff/Banner_1_PBZ_2208x1242.jpg/406x228bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/fe/f4/92fef4ac-aaad-70ea-956a-a2de0e994991/IMG-HOR-2208x1242-114238-6.jpg/406x228bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/03/1f/8c/031f8cc8-ce42-b2e9-87e0-71c49ec3cf31/IMG-HOR-2208x1242-114537-2.jpg/406x228bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/6c/f1/456cf1a2-6529-68d7-fef5-c3b6071bf524/IMG-HOR-2208x1242-114240-8.jpg/406x228bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/52/4b/11/524b1168-adda-d22b-3324-48145c01ea69/IMG-HOR-2208x1242-114241-9.jpg/406x228bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f3/df/35/f3df3592-cd03-ab8d-c34a-c4fc18fd7bdf/IMG-HOR-2208x1242-114536-1.jpg/406x228bb.jpg"
+        ],
+        "category": "games",
+        "_category": "Games"
+      },
+      "seed": {
+        "bundleIdentifier": "com.garena.game.dfvn",
+        "developerName": "IPA Strong",
+        "version": "1.203.37119",
+        "versionDate": "2026-12-08T15:42:01.219773+00:00",
+        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/garena-delta-force-hack_1.203.37119",
+        "size": 1157001683,
+        "versions": [
+          {
+            "version": "1.203.37119",
+            "date": "2026-12-08T15:42:01.219773+00:00",
+            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/garena-delta-force-hack_1.203.37119",
+            "size": 1157001683,
+            "sha256": "460894c43a7a96f8e6d7fbdc8534ce39fd2061b4a93dcaba8d57a3e4098e1cf5",
+            "buildVersion": "47",
+            "minOSVersion": "13"
+          }
+        ],
+        "sha256": "460894c43a7a96f8e6d7fbdc8534ce39fd2061b4a93dcaba8d57a3e4098e1cf5",
+        "minOSVersion": "13",
+        "name": "Delta force",
+        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/d3/b5/f1d3b5b2-f1ba-98be-b02a-a28b1387327e/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+        "localizedDescription": "العناوين الرئيسية\n• القائمة الرئيسية\n• المركز / التحكم الأساسي\n• تيليجرام\n• الموقع الإلكتروني\n• ضبط الكاميرا\n\nالمميزات والخيارات\n• كشف الخريطة / إظهار الرؤية\n• إظهار الرتب\n• فتح جميع السكنات\n• إظهار وقت تبريد المهارات\n• مؤقت البوفات / وحوش الغابة\n• الاسم الافتراضي\n\nإعدادات الكاميرا\n• زاوية الكاميرا (0.0)\n• قفل الكاميرا",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "subtitle": "نسخه مهكره لا تلعب على حسابك الاساسي",
+        "screenshotURLs": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c7/58/a8/c758a8a1-1927-656f-48aa-d848cb1599ff/Banner_1_PBZ_2208x1242.jpg/406x228bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/fe/f4/92fef4ac-aaad-70ea-956a-a2de0e994991/IMG-HOR-2208x1242-114238-6.jpg/406x228bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/03/1f/8c/031f8cc8-ce42-b2e9-87e0-71c49ec3cf31/IMG-HOR-2208x1242-114537-2.jpg/406x228bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/6c/f1/456cf1a2-6529-68d7-fef5-c3b6071bf524/IMG-HOR-2208x1242-114240-8.jpg/406x228bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/52/4b/11/524b1168-adda-d22b-3324-48145c01ea69/IMG-HOR-2208x1242-114241-9.jpg/406x228bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f3/df/35/f3df3592-cd03-ab8d-c34a-c4fc18fd7bdf/IMG-HOR-2208x1242-114536-1.jpg/406x228bb.jpg"
+        ],
+        "screenshots": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c7/58/a8/c758a8a1-1927-656f-48aa-d848cb1599ff/Banner_1_PBZ_2208x1242.jpg/406x228bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/fe/f4/92fef4ac-aaad-70ea-956a-a2de0e994991/IMG-HOR-2208x1242-114238-6.jpg/406x228bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/03/1f/8c/031f8cc8-ce42-b2e9-87e0-71c49ec3cf31/IMG-HOR-2208x1242-114537-2.jpg/406x228bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/6c/f1/456cf1a2-6529-68d7-fef5-c3b6071bf524/IMG-HOR-2208x1242-114240-8.jpg/406x228bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/52/4b/11/524b1168-adda-d22b-3324-48145c01ea69/IMG-HOR-2208x1242-114241-9.jpg/406x228bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f3/df/35/f3df3592-cd03-ab8d-c34a-c4fc18fd7bdf/IMG-HOR-2208x1242-114536-1.jpg/406x228bb.jpg"
+        ],
+        "category": "games",
+        "_category": "Games"
+      },
+      "keys": [
+        "42f44f112a4af897"
+      ]
     }
   ]
 }
