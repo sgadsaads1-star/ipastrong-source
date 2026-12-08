@@ -1,20 +1,24 @@
 {
   "checked": 400,
   "outcomes": {
-    "ok": 395,
-    "temporary": 1,
-    "missing": 4
+    "ok": 393,
+    "missing": 2,
+    "restricted": 5
   },
   "repaired": [],
   "unresolved": [
+    {
+      "name": "PUBG MOBILE",
+      "url": "https://dl.ikiraplus.workers.dev/dl/pubg-mobile-hack-v4.6.0"
+    },
     {
       "name": "Last Green:Tower Defense",
       "url": "https://file.ipaomtk.com/last-greentower-defense/last-greentower-defense-IPAOMTK.COM.ipa"
     }
   ],
-  "date": "2026-12-08T09:56:11.541745+00:00",
-  "inputApps": 4956,
-  "outputApps": 4958,
+  "date": "2026-12-08T13:32:49.889609+00:00",
+  "inputApps": 4958,
+  "outputApps": 4959,
   "preservedApps": 52,
   "recoveredPublishedSource": false,
   "removedApps": 111,
@@ -26,12 +30,12 @@
     "sources": [
       {
         "source": "https://repository.apptesters.org",
-        "apps": 10708,
+        "apps": 10709,
         "error": null
       },
       {
         "source": "https://ipa.cypwn.xyz/cypwn.json",
-        "apps": 210,
+        "apps": 209,
         "error": null
       },
       {
@@ -488,7 +492,7 @@
       }
     ],
     "mirrors": {
-      "removedMirrors": 714
+      "removedMirrors": 713
     }
   },
   "blockedFamilies": {
