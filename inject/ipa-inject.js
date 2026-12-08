@@ -1,4 +1,5 @@
-/* IPA Strong — حقن dylib داخل IPA بالمتصفح (بدون رفع أي ملف لأي سيرفر).
+/* IPA Strong — حقن وإزالة dylib داخل IPA بالمتصفح (بدون رفع أي ملف لأي سيرفر).
+   الإزالة: تشيل أمر التحميل من الملف التنفيذي (كل المعماريات) وتحذف الملف من Frameworks.
    نفس منطق tools/inject/ipa_inject.py:
    - يضيف LC_LOAD_WEAK_DYLIB للملف التنفيذي الرئيسي (كل المعماريات).
    - ينسخ الـ dylib إلى Payload/<App>.app/Frameworks/.
@@ -116,6 +117,85 @@
       return changed;
     }
     return patchSlice(buf, dv, 0, buf.length, loadPath);
+  }
+
+  /* حذف أوامر تحميل dylib (حسب اسم الملف) من slice واحد. يرجع المسارات المحذوفة. */
+  function removeFromSlice(buf, dv, off, end, names) {
+    const magic = dv.getUint32(off, true);
+    if (magic !== 0xFEEDFACF && magic !== 0xFEEDFACE) throw new InjectError('الملف التنفيذي ليس Mach-O مدعوم');
+    const hdr = magic === 0xFEEDFACF ? 32 : 28;
+    const ncmds = dv.getUint32(off + 16, true), sizeofcmds = dv.getUint32(off + 20, true);
+    const start = off + hdr, keep = [], removed = [];
+    let p = start;
+    for (let i = 0; i < ncmds; i++) {
+      const cmd = dv.getUint32(p, true), cmdsize = dv.getUint32(p + 4, true);
+      if (cmdsize < 8 || p + cmdsize > end) throw new InjectError('أوامر التحميل تالفة');
+      if (DYLIB_CMDS.has(cmd) && cmd !== 0x20) {
+        const path = cmdString(buf, dv, p, cmdsize);
+        if (names.has(baseName(path))) { removed.push(path); p += cmdsize; continue; }
+      }
+      keep.push(buf.slice(p, p + cmdsize)); p += cmdsize;
+    }
+    if (removed.length) {
+      const blob = concat(keep);
+      buf.set(blob, start); buf.fill(0, start + blob.length, start + sizeofcmds);
+      dv.setUint32(off + 16, keep.length, true); dv.setUint32(off + 20, blob.length, true);
+    }
+    return removed;
+  }
+
+  function cmdString(buf, dv, p, cmdsize) {
+    let q = p + dv.getUint32(p + 8, true), s = '';
+    while (q < p + cmdsize && buf[q]) s += String.fromCharCode(buf[q++]);
+    return s;
+  }
+  const baseName = path => path.slice(path.lastIndexOf('/') + 1);
+
+  /* كل slices الملف (fat أو عادي) */
+  function slices(buf) {
+    const dv = new DataView(buf.buffer, buf.byteOffset, buf.byteLength);
+    if (buf.length < 32) throw new InjectError('الملف التنفيذي صغير جداً');
+    const magic = dv.getUint32(0, false), out = [];
+    if (magic === 0xCAFEBABE || magic === 0xCAFEBABF) {
+      const n = dv.getUint32(4, false);
+      if (n > 32) throw new InjectError('ملف fat غير صالح');
+      for (let i = 0; i < n; i++) {
+        let off, size;
+        if (magic === 0xCAFEBABE) { off = dv.getUint32(8 + i * 20 + 8, false); size = dv.getUint32(8 + i * 20 + 12, false); }
+        else { off = Number(dv.getBigUint64(8 + i * 32 + 8, false)); size = Number(dv.getBigUint64(8 + i * 32 + 16, false)); }
+        if (off + size > buf.length) throw new InjectError('ملف fat تالف');
+        out.push([off, off + size]);
+      }
+    } else out.push([0, buf.length]);
+    return { dv, list: out };
+  }
+
+  function removeDylibLoads(buf, names) {
+    const { dv, list } = slices(buf), removed = new Set();
+    for (const [a, b] of list) for (const r of removeFromSlice(buf, dv, a, b, names)) removed.add(r);
+    return [...removed];
+  }
+
+  /* أوامر التحميل غير النظامية: [{path, weak}] */
+  function dylibLoads(buf) {
+    const { dv, list } = slices(buf), seen = new Map();
+    for (const [off, end] of list) {
+      const magic = dv.getUint32(off, true);
+      if (magic !== 0xFEEDFACF && magic !== 0xFEEDFACE) continue;
+      const ncmds = dv.getUint32(off + 16, true);
+      let p = off + (magic === 0xFEEDFACF ? 32 : 28);
+      for (let i = 0; i < ncmds && p + 8 <= end; i++) {
+        const cmd = dv.getUint32(p, true), cmdsize = dv.getUint32(p + 4, true);
+        if (cmdsize < 8) break;
+        if (DYLIB_CMDS.has(cmd) && cmd !== 0x20) {
+          const path = cmdString(buf, dv, p, cmdsize);
+          if (!path.startsWith('/usr/lib/') && !path.startsWith('/System/'))
+            seen.set(path, (seen.get(path) || false) || cmd === LC_LOAD_WEAK_DYLIB);
+        }
+        p += cmdsize;
+      }
+    }
+    return [...seen].map(([path, weak]) => ({ path, weak }));
   }
 
   function isMachO(bytes) {
@@ -302,15 +382,12 @@
 
   /** file: Blob/File للـ IPA. dylibs: [{name, bytes}]. onStep: (نص) => void
    *  يرجع {blob, info} — blob هو الـ IPA الجديد (غير موقّع). */
-  async function injectIPA(file, dylibs, onStep = () => {}) {
+  function needStreams() {
     if (typeof DecompressionStream === 'undefined' || typeof CompressionStream === 'undefined')
       throw new InjectError('المتصفح قديم: حدّث iOS إلى 16.4 أو أحدث');
-    if (!dylibs.length) throw new InjectError('اختار dylib واحد على الأقل');
-    for (const d of dylibs) {
-      if (!/^[A-Za-z0-9._+-]{1,100}\.dylib$/.test(d.name)) throw new InjectError('اسم الـ dylib غير صالح: ' + d.name);
-      if (!isMachO(d.bytes)) throw new InjectError('الملف ' + d.name + ' مو dylib (Mach-O)');
-    }
-    onStep('قراءة محتويات الـ IPA…');
+  }
+
+  async function openApp(file) {
     const entries = await readCentral(file);
     const plistEntry = entries.find(e => APP_PLIST.test(e.name));
     if (!plistEntry) throw new InjectError('ما لكيت Payload/*.app/Info.plist — الملف مو IPA');
@@ -318,10 +395,101 @@
     const info = parsePlist(await readEntry(file, plistEntry));
     const exeEntry = entries.find(e => e.name === appDir + '/' + info.CFBundleExecutable);
     if (!info.CFBundleExecutable || !exeEntry) throw new InjectError('ما لكيت الملف التنفيذي للتطبيق');
+    return { entries, appDir, info, exeEntry };
+  }
+
+  // مكتبات حقن/هوكات معروفة، ورسائل ترحيب متاجر ثانية
+  const TWEAK_LIBS = /^(lib)?(substrate|cydiasubstrate|substitute|ellekit|libhooker|blackjack|fishhook)\b|^libsubstrate|^CydiaSubstrate/i;
+  const OWN = new Set(['IPAStrongWelcome.dylib']);
+
+  /** يفحص الـ IPA ويرجع الدايلبات اللي داخل Frameworks:
+   *  [{name, size, linked, weak, usedBy, links, suspect, own, reason}] */
+  async function scanIPA(file, onStep = () => {}) {
+    needStreams();
+    onStep('قراءة محتويات الـ IPA…');
+    const { entries, appDir, info, exeEntry } = await openApp(file);
+    const exe = await readEntry(file, exeEntry);
+    const loads = dylibLoads(exe);
+    const fw = appDir + '/Frameworks/';
+    const files = entries.filter(e => e.name.startsWith(fw) && e.name.endsWith('.dylib') && !e.name.slice(fw.length).includes('/'));
+    const out = [];
+    for (const e of files) {
+      const name = e.name.slice(fw.length);
+      const load = loads.find(l => baseName(l.path) === name);
+      let deps = [], links = [];
+      if (e.usize <= 30 * 1048576) {
+        onStep('فحص ' + name + '…');
+        const bytes = await readEntry(file, e);
+        try { deps = dylibLoads(bytes).map(l => baseName(l.path)); } catch { deps = []; }
+        links = findLinks(bytes);
+      }
+      out.push({ name, size: e.usize, linked: !!load, weak: !!(load && load.weak), loadPath: load ? load.path : '', deps, links });
+    }
+    for (const d of out) {
+      d.usedBy = out.filter(o => o.deps.includes(d.name)).map(o => o.name);
+      d.own = OWN.has(d.name);
+      d.swift = /^libswift/i.test(d.name);
+    }
+    // مشبوه: محقون كـ weak، أو مكتبة هوكات، أو رابط تلكرام، أو ما يستعمله غير دايلب مشبوه
+    for (const d of out) {
+      if (d.own || d.swift) continue;
+      if (d.weak) { d.suspect = true; d.reason = 'محقون (weak) بالملف التنفيذي'; }
+      else if (d.links.length) { d.suspect = true; d.reason = 'بيه رابط ' + d.links[0]; }
+      else if (TWEAK_LIBS.test(d.name)) { d.suspect = true; d.reason = 'مكتبة حقن/هوكات'; }
+    }
+    for (const d of out) {
+      if (!d.suspect && !d.own && !d.swift && !d.linked && d.usedBy.length && d.usedBy.every(n => (out.find(o => o.name === n) || {}).suspect)) {
+        d.suspect = true; d.reason = 'يحتاجه ' + d.usedBy.join('، ') + ' بس';
+      }
+    }
+    return { info: appInfo(info, appDir), dylibs: out };
+  }
+
+  function findLinks(bytes) {
+    const text = new TextDecoder('latin1').decode(bytes), found = new Set();
+    const re = /https?:\/\/t\.me\/[A-Za-z0-9_+\/]{3,40}|@[A-Za-z0-9_]{4,32} - Telegram/g; let m;
+    while ((m = re.exec(text)) && found.size < 5) found.add(m[0].replace(/ - Telegram$/, ''));
+    return [...found];
+  }
+
+  function appInfo(info, appDir) {
+    return { name: info.CFBundleDisplayName || info.CFBundleName || appDir.slice(8, -4), bundleId: info.CFBundleIdentifier,
+             version: info.CFBundleShortVersionString };
+  }
+
+  /** حقن فقط (نفس السابق) */
+  async function injectIPA(file, dylibs, onStep = () => {}) {
+    if (!dylibs.length) throw new InjectError('اختار dylib واحد على الأقل');
+    return processIPA(file, { inject: dylibs }, onStep);
+  }
+
+  /** إزالة فقط: names = أسماء ملفات الدايلب */
+  async function removeIPA(file, names, onStep = () => {}) {
+    return processIPA(file, { remove: names }, onStep);
+  }
+
+  /** opts: {inject: [{name, bytes}], remove: [names]} — يشيل أولاً بعدين يحقن */
+  async function processIPA(file, opts, onStep = () => {}) {
+    needStreams();
+    const dylibs = opts.inject || [];
+    const remove = new Set((opts.remove || []).filter(n => !dylibs.some(d => d.name === n)));
+    if (!dylibs.length && !remove.size) throw new InjectError('اختار شي تحقنه أو تشيله');
+    for (const n of remove) if (!/^[A-Za-z0-9._+-]{1,100}\.dylib$/.test(n)) throw new InjectError('اسم غير صالح: ' + n);
+    for (const d of dylibs) {
+      if (!/^[A-Za-z0-9._+-]{1,100}\.dylib$/.test(d.name)) throw new InjectError('اسم الـ dylib غير صالح: ' + d.name);
+      if (!isMachO(d.bytes)) throw new InjectError('الملف ' + d.name + ' مو dylib (Mach-O)');
+    }
+    onStep('قراءة محتويات الـ IPA…');
+    const { entries, appDir, info, exeEntry } = await openApp(file);
 
     onStep('فك الملف التنفيذي…');
     const exe = await readEntry(file, exeEntry);
-    onStep('إضافة الـ dylib للملف التنفيذي…');
+    let removedLoads = [];
+    if (remove.size) { onStep('إزالة الـ dylib من الملف التنفيذي…'); removedLoads = removeDylibLoads(exe, remove); }
+    const dropNames = new Set([...remove].map(n => appDir + '/Frameworks/' + n));
+    const removedFiles = entries.filter(e => dropNames.has(e.name)).map(e => e.name.slice(appDir.length + 12));
+    if (remove.size && !removedLoads.length && !removedFiles.length) throw new InjectError('ما لكيت الدايلب المختار داخل التطبيق');
+    if (dylibs.length) onStep('إضافة الـ dylib للملف التنفيذي…');
     const injected = [];
     for (const d of dylibs) {
       const changed = patchMachO(exe, '@executable_path/Frameworks/' + d.name);
@@ -337,7 +505,7 @@
     const parts = [], written = [];
     let pos = 0;
     for (const e of [...entries].sort((a, b) => a.offset - b.offset)) {
-      if (dyNames.has(e.name)) continue;
+      if (dyNames.has(e.name) || dropNames.has(e.name)) continue;
       if (e === exeEntry) {
         const h = localHeader(newExe.e); parts.push(h, newExe.blob);
         written.push([newExe.e, pos]); pos += h.length + newExe.blob.size;
@@ -368,11 +536,10 @@
     parts.push(end);
     return {
       blob: new Blob(parts, { type: 'application/octet-stream' }),
-      info: { name: info.CFBundleDisplayName || info.CFBundleName || appDir.slice(8, -4), bundleId: info.CFBundleIdentifier,
-              version: info.CFBundleShortVersionString, injected },
+      info: Object.assign(appInfo(info, appDir), { injected, removed: { loads: removedLoads, files: removedFiles } }),
     };
   }
 
-  const api = { injectIPA, patchMachO, crc32, parsePlist, InjectError };
+  const api = { injectIPA, removeIPA, processIPA, scanIPA, patchMachO, removeDylibLoads, dylibLoads, crc32, parsePlist, InjectError };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.IPAInject = api;
 })(typeof self !== 'undefined' ? self : this);

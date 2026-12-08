@@ -6,7 +6,7 @@
 <title>IPA Strong Injector</title>
 <style>
 :root{color-scheme:dark;--bg:#07080d;--card:#10131c;--line:#232838;--text:#f5f7ff;--muted:#9ca5ba;--accent:#7c5cff;--accent2:#00d4ff;--ok:#39d98a;--danger:#ff5c77;--tg:#229ED9}
-*{box-sizing:border-box}
+*{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Arial,sans-serif;background:radial-gradient(circle at 50% -10%,#25204d 0,#0b0c14 38%,var(--bg) 100%);color:var(--text);min-height:100vh}
 .wrap{width:min(720px,100%);margin:auto;padding:24px 16px 50px}
 .top{text-align:center;padding:18px 0 22px}
@@ -29,18 +29,27 @@ input[type=file]{display:none}
 .note{font-size:12px;line-height:1.8;color:var(--muted);margin:12px 2px 0}
 .status{margin-top:14px;font-size:14px;color:#cbd2e5;min-height:20px}
 .err{color:var(--danger)}.okc{color:var(--ok)}
+.dy{display:flex;align-items:flex-start;gap:10px;padding:11px 12px;margin-top:8px;border-radius:13px;background:#0c0f17;border:1px solid #1c2232;cursor:pointer}
+.dy input{width:20px;height:20px;accent-color:var(--danger);flex:none;margin-top:2px}.dy.bad{border-color:#5a2633;background:#170d13}
+.dy b{font-size:14px;overflow-wrap:anywhere}.dy small{display:block;color:var(--muted);font-size:12px;margin-top:3px;overflow-wrap:anywhere}
+.tag{display:inline-block;font-size:11px;padding:2px 7px;border-radius:8px;margin-inline-start:6px;background:#2a1520;color:var(--danger);font-weight:700}.tag.ok{background:#10261c;color:var(--ok)}
 .spin{display:inline-block;width:14px;height:14px;border:2px solid #fff4;border-top-color:#fff;border-radius:50%;animation:s .8s linear infinite;vertical-align:-2px;margin-left:6px}
 @keyframes s{to{transform:rotate(360deg)}}
 </style>
 </head>
 <body>
 <div class="wrap">
-<header class="top"><div class="logo">💉</div><h1>IPA Strong Injector</h1><p>احقن dylib بأي ملف IPA واحفظه عندك أو دزّه لقناتك.<br>كل شي يصير داخل جهازك — الملف ما ينرفع لأي سيرفر.</p></header>
+<header class="top"><div class="logo">💉</div><h1>IPA Strong Injector</h1><p>شيل الـ dylib الغريب واحقن مالتك بأي ملف IPA، واحفظه عندك أو دزّه لقناتك.<br>كل شي يصير داخل جهازك — الملف ما ينرفع لأي سيرفر.</p></header>
 
 <section class="card">
 <div class="row"><div class="icon">📦</div><div class="grow"><div class="title">ملف IPA</div><div id="ipaName" class="sub">ما مختار أي ملف</div></div></div>
 <label class="pick" for="ipa"><b>اختيار ملف IPA</b><small>من تطبيق الملفات</small></label>
 <input id="ipa" type="file" accept=".ipa,.tipa,application/octet-stream">
+</section>
+
+<section class="card" id="removeCard" hidden>
+<div class="row"><div class="icon">🧹</div><div class="grow"><div class="title">إزالة dylib</div><div id="scanSub" class="sub">الدايلبات الموجودة داخل التطبيق — المؤشرة بالأحمر شكلها محقونة من متجر ثاني</div></div></div>
+<div id="scanList"></div>
 </section>
 
 <section class="card">
@@ -72,13 +81,57 @@ input[type=file]{display:none}
 
   const mb = n => (n / 1048576).toFixed(1) + ' MB';
   const setStatus = (html, cls = '') => { $('status').className = 'status ' + cls; $('status').innerHTML = html; };
-  const refresh = () => { $('go').disabled = !ipa || (!$('welcome').checked && !extra.length); };
+  let scanned = [];
+  const toRemove = () => scanned.filter(d => d.checked).map(d => d.name);
+  const injectWanted = () => $('welcome').checked || extra.length > 0;
+  const refresh = () => {
+    const rm = toRemove().length, inj = injectWanted();
+    $('go').disabled = !ipa || (!rm && !inj);
+    $('go').textContent = rm && inj ? '🧹💉 إزالة وحقن وحفظ' : rm ? '🧹 إزالة وحفظ' : '💉 حقن وحفظ';
+  };
 
   $('ipa').onchange = e => {
     ipa = e.target.files[0] || null;
     $('ipaName').textContent = ipa ? ipa.name + ' — ' + mb(ipa.size) : 'ما مختار أي ملف';
-    $('result').hidden = true; setStatus(''); refresh();
+    $('result').hidden = true; setStatus(''); scanned = []; renderScan(); refresh();
+    if (ipa) scan(ipa);
   };
+
+  async function scan(file) {
+    $('removeCard').hidden = false; $('scanSub').innerHTML = '<span class="spin"></span> فحص الدايلبات داخل التطبيق…';
+    try {
+      const r = await IPAInject.scanIPA(file, s => { if (ipa === file) $('scanSub').innerHTML = '<span class="spin"></span> ' + esc(s); });
+      if (ipa !== file) return;
+      scanned = r.dylibs.map(d => Object.assign(d, { checked: !!d.suspect }));
+      const bad = scanned.filter(d => d.suspect).length;
+      $('scanSub').innerHTML = esc(r.info.name + ' ' + (r.info.version || '')) + ' — ' +
+        (!scanned.length ? 'ما بيه أي dylib' : bad ? `لكيت <b class="err">${bad}</b> شكلها محقونة، مؤشرة للإزالة` : 'ما لكيت شي محقون غريب ✅');
+      renderScan(); refresh();
+    } catch (e) {
+      if (ipa !== file) return;
+      $('scanSub').innerHTML = '<span class="err">❌ ' + esc(e instanceof IPAInject.InjectError ? e.message : 'ما گدرت أفحص الملف: ' + (e && e.message || e)) + '</span>';
+    }
+  }
+  function renderScan() {
+    $('scanList').innerHTML = '';
+    if (!scanned.length) { if (!ipa) $('removeCard').hidden = true; return; }
+    for (const d of scanned) {
+      const row = document.createElement('label'); row.className = 'dy' + (d.suspect ? ' bad' : '');
+      const cb = document.createElement('input'); cb.type = 'checkbox'; cb.checked = d.checked;
+      cb.onchange = () => { d.checked = cb.checked; refresh(); };
+      const info = [];
+      if (d.own) info.push('رسالة IPA Strong مالتك');
+      else if (d.swift) info.push('مكتبة Swift من التطبيق نفسه — لا تشيلها');
+      if (d.reason) info.push(d.reason);
+      if (d.links.length) info.push('يفتح: ' + d.links.join(' ، '));
+      if (d.usedBy.length && !d.reason) info.push('يحتاجه: ' + d.usedBy.join('، '));
+      if (!d.linked && !d.usedBy.length && !d.own) info.push('ما مربوط بالتطبيق');
+      const tag = d.own ? '<span class="tag ok">مالتك</span>' : d.suspect ? '<span class="tag">محقون</span>' : '';
+      const text = document.createElement('div');
+      text.innerHTML = `<b>${esc(d.name)}</b>${tag} <small>${esc(mb(d.size))}${info.length ? ' — ' + esc(info.join(' · ')) : ''}</small>`;
+      row.append(cb, text); $('scanList').append(row);
+    }
+  }
   $('welcome').onchange = refresh;
   $('dylib').onchange = async e => {
     for (const f of e.target.files) {
@@ -108,18 +161,20 @@ input[type=file]{display:none}
     $('go').disabled = true; $('result').hidden = true;
     if (outURL) { URL.revokeObjectURL(outURL); outURL = null; }
     try {
-      const list = [...extra];
+      const list = [...extra], remove = toRemove();
       if ($('welcome').checked) { setStatus('<span class="spin"></span> تحميل رسالة الترحيب…'); list.unshift(await welcomeDylib()); }
       const t0 = performance.now();
-      const { blob, info } = await IPAInject.injectIPA(ipa, list, s => setStatus('<span class="spin"></span> ' + s));
-      const base = ipa.name.replace(/\.t?ipa$/i, '');
-      const name = base + '_IPAStrong.ipa';
+      const { blob, info } = await IPAInject.processIPA(ipa, { inject: list, remove }, s => setStatus('<span class="spin"></span> ' + s));
+      const base = ipa.name.replace(/\.t?ipa$/i, '').replace(/_IPAStrong$/i, '');
+      const name = base + (list.length ? '_IPAStrong.ipa' : '_clean.ipa');
       outFile = new File([blob], name, { type: 'application/octet-stream' });
       outURL = URL.createObjectURL(outFile);
       $('save').href = outURL; $('save').download = name;
       $('share').hidden = !(navigator.canShare && navigator.canShare({ files: [outFile] }));
       const again = info.injected.filter(x => x.alreadyInjected).map(x => x.name);
-      setStatus(`✅ تم الحقن: <b>${esc(info.name)}</b> ${esc(info.version || '')} — ${mb(blob.size)} (${((performance.now() - t0) / 1000).toFixed(1)} ث)` +
+      const gone = info.removed.files.length ? info.removed.files : info.removed.loads.map(p => p.slice(p.lastIndexOf('/') + 1));
+      const did = [gone.length ? 'تمت إزالة ' + gone.join('، ') : '', list.length ? 'تم الحقن' : ''].filter(Boolean).join(' و');
+      setStatus(`✅ ${esc(did)}: <b>${esc(info.name)}</b> ${esc(info.version || '')} — ${mb(blob.size)} (${((performance.now() - t0) / 1000).toFixed(1)} ث)` +
         (again.length ? `<br><small>كان محقون مسبقاً بـ ${esc(again.join('، '))}، تم تحديث الملف فقط.</small>` : ''), 'okc');
       $('result').hidden = false;
     } catch (e) {
