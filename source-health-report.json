@@ -1,15 +1,20 @@
 {
   "checked": 400,
   "outcomes": {
-    "ok": 397,
-    "missing": 1,
-    "restricted": 2
+    "ok": 395,
+    "temporary": 1,
+    "missing": 4
   },
   "repaired": [],
-  "unresolved": [],
-  "date": "2026-12-08T07:34:44.609459+00:00",
-  "inputApps": 4955,
-  "outputApps": 4956,
+  "unresolved": [
+    {
+      "name": "Last Green:Tower Defense",
+      "url": "https://file.ipaomtk.com/last-greentower-defense/last-greentower-defense-IPAOMTK.COM.ipa"
+    }
+  ],
+  "date": "2026-12-08T09:56:11.541745+00:00",
+  "inputApps": 4956,
+  "outputApps": 4958,
   "preservedApps": 52,
   "recoveredPublishedSource": false,
   "removedApps": 111,
@@ -21,7 +26,7 @@
     "sources": [
       {
         "source": "https://repository.apptesters.org",
-        "apps": 10702,
+        "apps": 10708,
         "error": null
       },
       {
@@ -180,9 +185,9 @@
         "error": null
       }
     ],
-    "inputRecords": 25358,
+    "inputRecords": 25364,
     "outputApps": 5805,
-    "rejectedRecords": 207
+    "rejectedRecords": 208
   },
   "deduplication": {
     "removedApps": 42,
@@ -483,7 +488,7 @@
       }
     ],
     "mirrors": {
-      "removedMirrors": 716
+      "removedMirrors": 714
     }
   },
   "blockedFamilies": {
