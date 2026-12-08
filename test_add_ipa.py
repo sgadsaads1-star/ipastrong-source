@@ -13,7 +13,7 @@ import catalog_owner as owner
 import source_guard
 from test_manage_catalog import app
 
-STORE = {'kind': 'software', 'trackName': 'New App', 'trackViewUrl': 'https://apps.apple.com/sa/app/new/id123?uo=4',
+STORE = {'kind': 'software', 'bundleId': 'com.new', 'trackName': 'New App', 'trackViewUrl': 'https://apps.apple.com/sa/app/new/id123?uo=4',
          'artworkUrl512': 'https://is1-ssl.mzstatic.com/image/thumb/a/512x512bb.jpg',
          'screenshotUrls': ['https://is1-ssl.mzstatic.com/s1.jpg', 'https://is1-ssl.mzstatic.com/s2.jpg'],
          'description': 'Store description', 'primaryGenreName': 'Games'}
@@ -155,7 +155,7 @@ class AddIpaTests(unittest.TestCase):
         for inputs in ({'url': ''}, {'url': 'http://example.org/a.ipa'},
                        {'url': 'https://example.org/n.ipa', 'screenshots': 'ftp://x'},
                        {'url': 'https://example.org/n.ipa', 'appstore': 'https://evil.example/id1'},
-                       {'url': 'https://example.org/n.ipa', 'extra': 'tint=blue'}, {'url': 'https://example.org/n.ipa', 'extra': 'what'}):
+                       {'url': 'https://example.org/n.ipa', 'extra': 'tint=blue'}, {'url': 'https://example.org/n.ipa', 'extra': '=x'}):
             with self.subTest(inputs=inputs), self.assertRaises(SystemExit):
                 self.run_tool(**inputs)
             self.assertEqual((self.root / 'ipastrong.json').read_bytes(), before)
@@ -165,6 +165,20 @@ class AddIpaTests(unittest.TestCase):
         before = (self.root / 'ipastrong.json').read_bytes()
         self.run_tool(url='https://example.org/new.ipa', dry_run='true')
         self.assertEqual((self.root / 'ipastrong.json').read_bytes(), before)
+
+    def test_wrong_ipa_for_app_store_app_is_refused(self):
+        before = (self.root / 'ipastrong.json').read_bytes()
+        other = dict(STORE, bundleId='com.levelinfinite.deltaforce', trackName='Delta Force')
+        with self.assertRaises(SystemExit) as caught:
+            self.run_tool(store=other, url='https://example.org/n.ipa', appstore='6451399876')
+        self.assertIn('Delta Force', str(caught.exception))
+        self.assertEqual((self.root / 'ipastrong.json').read_bytes(), before)
+        # With the App Store turned off the owner can still add it on purpose.
+        self.assertEqual(len(self.run_tool(store=other, url='https://example.org/n.ipa', appstore='لا')['apps']), 3)
+
+    def test_plain_extra_text_is_subtitle(self):
+        added = self.run_tool(url='https://example.org/new.ipa', extra='نسخه مهكره لا تلعب على حسابك الاساسي')['apps'][0]
+        self.assertEqual(added['subtitle'], 'نسخه مهكره لا تلعب على حسابك الاساسي')
 
     def test_parse_appstore(self):
         self.assertEqual(add_ipa.parse_appstore('https://apps.apple.com/sa/app/whatsapp/id310633997'), ('id', '310633997', 'sa'))

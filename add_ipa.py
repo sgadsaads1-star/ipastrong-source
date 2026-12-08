@@ -136,11 +136,15 @@ def parse_extra(value):
         if not part.strip():
             continue
         key, sep, val = part.partition('=')
+        if not sep:
+            # Plain text (no "=") is a short note under the name, e.g. "نسخه مهكره".
+            out['SUBTITLE'] = (out.get('SUBTITLE', '') + ' ' + part.strip()).strip()
+            continue
         key = key.strip().casefold()
         key = {'subtitle': 'SUBTITLE', 'عنوان': 'SUBTITLE', 'tint': 'TINT', 'color': 'TINT', 'لون': 'TINT',
                'replace': 'REPLACE', 'بدل': 'REPLACE', 'استبدال': 'REPLACE'}.get(key)
-        if not sep or not key:
-            raise ValueError('Extra settings look like: subtitle=text ; tint=#1E88E5 ; replace=<old IPA link>')
+        if not key:
+            raise ValueError('خانة extra تكون مثل: subtitle=نص قصير ; tint=#1E88E5 ; replace=رابط IPA القديم')
         out[key] = val.strip()
     return out
 
@@ -192,6 +196,13 @@ def make_enricher(spec, log):
             return {}
         log['appStore'] = record.get('trackViewUrl', '').split('?')[0] or record.get('trackName', '')
         log['appStoreName'] = record.get('trackName', '')
+        found = str(record.get('bundleId') or '')
+        if kind in ('id', 'search') and found and bundle and found.casefold() != bundle.casefold():
+            # The App Store app and the IPA are different apps: most likely the wrong IPA link.
+            raise ValueError(
+                'ملف IPA ({}) مو نفس تطبيق الآب ستور «{}» ({}). تأكد من رابط IPA، '
+                'أو اكتب «لا» بخانة appstore إذا متأكد. ما تغيّر شي بالسورس.'.format(
+                    bundle, record.get('trackName', ''), found))
         fields = from_appstore(record)
         if fields.get('category') == 'games':
             fields['_category'] = 'Games'

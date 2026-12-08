@@ -41,7 +41,7 @@ on:
         type: boolean
         default: false
       extra:
-        description: '⚙️ ترتيبات إضافية (اختياري): subtitle=نص قصير ; tint=#1E88E5 ; replace=رابط IPA القديم حتى يتبدّل'
+        description: '⚙️ ترتيبات (اختياري): نص قصير يظهر تحت الاسم، أو subtitle=نص ; tint=#1E88E5 ; replace=رابط IPA القديم حتى يتبدّل'
         type: string
         required: false
       dry_run:
