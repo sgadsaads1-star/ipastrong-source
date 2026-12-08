@@ -1168,99 +1168,6 @@
     },
     {
       "urls": [
-        "https://github.com/sgadsaads1-star/ipa-link/releases/download/mafia/MafiaII-Arabic.ipa",
-        "https://github.com/sgadsaads1-star/ipa-link/releases/download/mafia/MafiaII-Arabic-v3.ipa",
-        "https://github.com/sgadsaads1-star/ipa-link/releases/download/mafia/MafiaII-Arabic-v4.ipa"
-      ],
-      "patch": {
-        "bundleIdentifier": "com.dedsec.mafia2",
-        "developerName": "IPA Strong",
-        "version": "1.2.16",
-        "versionDate": "2026-12-08T21:34:40.645668+00:00",
-        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/mafia/MafiaII-Arabic-v4.ipa",
-        "size": 51269936,
-        "versions": [
-          {
-            "version": "1.2.16",
-            "date": "2026-12-08T21:34:40.645668+00:00",
-            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/mafia/MafiaII-Arabic-v4.ipa",
-            "size": 51269936,
-            "sha256": "370733e8dba683d6bc31aa76e4b6f50e5c45c22a5a8f1a55b5e5e5dd06b42dbb",
-            "buildVersion": "136",
-            "minOSVersion": "17.0"
-          }
-        ],
-        "sha256": "370733e8dba683d6bc31aa76e4b6f50e5c45c22a5a8f1a55b5e5e5dd06b42dbb",
-        "minOSVersion": "17.0",
-        "name": "Mafia II عربي",
-        "iconURL": "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/icon.png",
-        "localizedDescription": "مافيا 2 على الآيفون بواجهة عربية كاملة 🇮🇶\n\n✅ المشغّل والإعدادات والمودات وشاشات التحميل كلها بالعربي\n✅ القيادة الحرة: انتقال إلى 24 مكان، 6 أنواع طقس، 12 زي إضافي\n✅ مهمات Rags to Riches المحذوفة (تجريبي)\n✅ بدون أي إضافات أو إعلانات خارجية\n\n📥 طريقة التشغيل:\n1- ثبّت التطبيق وافتحه\n2- اضغط «تحميل اللعبة» (ملفات اللعبة حوالي 7.8 غيغابايت تنزل وتنفك تلقائياً)\n3- العب\n\n⚠️ خلي مساحة فارغة 16 غيغابايت أو أكثر، وينصح بآيفون حديث\n\nمنفذ iOS: DEDSEC\nالتعريب: IPA Strong",
-        "_sourceURL": "local",
-        "_addedFromLink": true,
-        "subtitle": "واجهة عربية كاملة • IPA Strong",
-        "screenshotURLs": [
-          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/s1.jpg",
-          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/s2.jpg",
-          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/s3.jpg",
-          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/s4.jpg"
-        ],
-        "screenshots": [
-          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/s1.jpg",
-          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/s2.jpg",
-          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/s3.jpg",
-          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/s4.jpg"
-        ],
-        "category": "games",
-        "_featured": true
-      },
-      "seed": {
-        "bundleIdentifier": "com.dedsec.mafia2",
-        "developerName": "IPA Strong",
-        "version": "1.2.16",
-        "versionDate": "2026-12-08T20:49:47.179969+00:00",
-        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/mafia/MafiaII-Arabic.ipa",
-        "size": 51265453,
-        "versions": [
-          {
-            "version": "1.2.16",
-            "date": "2026-12-08T20:49:47.179969+00:00",
-            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/mafia/MafiaII-Arabic.ipa",
-            "size": 51265453,
-            "sha256": "e27d4ad69a5252f0ed30d46ecd4775032d9d3c86115dede70f2e9d7c4cab5644",
-            "buildVersion": "136",
-            "minOSVersion": "17.0"
-          }
-        ],
-        "sha256": "e27d4ad69a5252f0ed30d46ecd4775032d9d3c86115dede70f2e9d7c4cab5644",
-        "minOSVersion": "17.0",
-        "name": "Mafia II عربي",
-        "iconURL": "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/icon.png",
-        "localizedDescription": "مافيا 2 على الآيفون بواجهة عربية كاملة 🇮🇶\n\n✅ المشغّل والإعدادات والمودات وشاشات التحميل كلها بالعربي\n✅ القيادة الحرة: انتقال إلى 24 مكان، 6 أنواع طقس، 12 زي إضافي\n✅ مهمات Rags to Riches المحذوفة (تجريبي)\n✅ بدون أي إضافات أو إعلانات خارجية\n\n📥 طريقة التشغيل:\n1- ثبّت التطبيق وافتحه\n2- اضغط «تحميل اللعبة» (ملفات اللعبة حوالي 7.8 غيغابايت تنزل وتنفك تلقائياً)\n3- العب\n\n⚠️ خلي مساحة فارغة 16 غيغابايت أو أكثر، وينصح بآيفون حديث\n\nمنفذ iOS: DEDSEC\nالتعريب: IPA Strong",
-        "_sourceURL": "local",
-        "_addedFromLink": true,
-        "subtitle": "واجهة عربية كاملة • IPA Strong",
-        "screenshotURLs": [
-          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/s1.jpg",
-          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/s2.jpg",
-          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/s3.jpg",
-          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/s4.jpg"
-        ],
-        "screenshots": [
-          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/s1.jpg",
-          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/s2.jpg",
-          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/s3.jpg",
-          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/s4.jpg"
-        ],
-        "category": "games"
-      },
-      "keys": [
-        "939261a313af9858",
-        "8a670d232a61e4cc",
-        "13230091dc716927"
-      ]
-    },
-    {
-      "urls": [
         "https://github.com/sgadsaads1-star/ipa-link/releases/download/gta4/Theft4-0.3.2-Arabic.ipa"
       ],
       "patch": {
@@ -1341,6 +1248,101 @@
       },
       "keys": [
         "3485bbef35ef55e3"
+      ]
+    },
+    {
+      "urls": [
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/mafia/MafiaII-Arabic.ipa",
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/mafia/MafiaII-Arabic-v3.ipa",
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/mafia/MafiaII-Arabic-v4.ipa",
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/mafia/MafiaII-Arabic-v5.ipa"
+      ],
+      "patch": {
+        "bundleIdentifier": "com.dedsec.mafia2",
+        "developerName": "IPA Strong",
+        "version": "1.2.16",
+        "versionDate": "2026-12-08T23:10:03.671707+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/mafia/MafiaII-Arabic-v5.ipa",
+        "size": 51530197,
+        "versions": [
+          {
+            "version": "1.2.16",
+            "date": "2026-12-08T23:10:03.671707+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/mafia/MafiaII-Arabic-v5.ipa",
+            "size": 51530197,
+            "sha256": "108045d02c538eecdec955f4f66260df8a581ea2a9ebf7e745b506ff39f84d5b",
+            "buildVersion": "136",
+            "minOSVersion": "17.0"
+          }
+        ],
+        "sha256": "108045d02c538eecdec955f4f66260df8a581ea2a9ebf7e745b506ff39f84d5b",
+        "minOSVersion": "17.0",
+        "name": "Mafia II عربي",
+        "iconURL": "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/icon.png",
+        "localizedDescription": "مافيا 2 على الآيفون بواجهة عربية كاملة 🇮🇶\n\n✅ المشغّل والإعدادات والمودات وشاشات التحميل كلها بالعربي\n✅ القيادة الحرة: انتقال إلى 24 مكان، 6 أنواع طقس، 12 زي إضافي\n✅ مهمات Rags to Riches المحذوفة (تجريبي)\n✅ بدون أي إضافات أو إعلانات خارجية\n\n📥 طريقة التشغيل:\n1- ثبّت التطبيق وافتحه\n2- اضغط «تحميل اللعبة» (ملفات اللعبة حوالي 7.8 غيغابايت تنزل وتنفك تلقائياً)\n3- العب\n\n⚠️ خلي مساحة فارغة 16 غيغابايت أو أكثر، وينصح بآيفون حديث\n\nمنفذ iOS: DEDSEC\nالتعريب: IPA Strong",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "subtitle": "واجهة عربية كاملة • IPA Strong",
+        "screenshotURLs": [
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/s1.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/s2.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/s3.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/s4.jpg"
+        ],
+        "screenshots": [
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/s1.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/s2.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/s3.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/s4.jpg"
+        ],
+        "category": "games",
+        "_featured": true
+      },
+      "seed": {
+        "bundleIdentifier": "com.dedsec.mafia2",
+        "developerName": "IPA Strong",
+        "version": "1.2.16",
+        "versionDate": "2026-12-08T20:49:47.179969+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/mafia/MafiaII-Arabic.ipa",
+        "size": 51265453,
+        "versions": [
+          {
+            "version": "1.2.16",
+            "date": "2026-12-08T20:49:47.179969+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/mafia/MafiaII-Arabic.ipa",
+            "size": 51265453,
+            "sha256": "e27d4ad69a5252f0ed30d46ecd4775032d9d3c86115dede70f2e9d7c4cab5644",
+            "buildVersion": "136",
+            "minOSVersion": "17.0"
+          }
+        ],
+        "sha256": "e27d4ad69a5252f0ed30d46ecd4775032d9d3c86115dede70f2e9d7c4cab5644",
+        "minOSVersion": "17.0",
+        "name": "Mafia II عربي",
+        "iconURL": "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/icon.png",
+        "localizedDescription": "مافيا 2 على الآيفون بواجهة عربية كاملة 🇮🇶\n\n✅ المشغّل والإعدادات والمودات وشاشات التحميل كلها بالعربي\n✅ القيادة الحرة: انتقال إلى 24 مكان، 6 أنواع طقس، 12 زي إضافي\n✅ مهمات Rags to Riches المحذوفة (تجريبي)\n✅ بدون أي إضافات أو إعلانات خارجية\n\n📥 طريقة التشغيل:\n1- ثبّت التطبيق وافتحه\n2- اضغط «تحميل اللعبة» (ملفات اللعبة حوالي 7.8 غيغابايت تنزل وتنفك تلقائياً)\n3- العب\n\n⚠️ خلي مساحة فارغة 16 غيغابايت أو أكثر، وينصح بآيفون حديث\n\nمنفذ iOS: DEDSEC\nالتعريب: IPA Strong",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "subtitle": "واجهة عربية كاملة • IPA Strong",
+        "screenshotURLs": [
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/s1.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/s2.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/s3.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/s4.jpg"
+        ],
+        "screenshots": [
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/s1.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/s2.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/s3.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/s4.jpg"
+        ],
+        "category": "games"
+      },
+      "keys": [
+        "939261a313af9858",
+        "8a670d232a61e4cc",
+        "13230091dc716927",
+        "e02fe4547c5a7070"
       ]
     }
   ]
