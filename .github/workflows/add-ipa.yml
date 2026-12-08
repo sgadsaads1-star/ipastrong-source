@@ -1,0 +1,125 @@
+name: ➕ إضافة تطبيق IPA للسورس
+run-name: "➕ ${{ inputs.name || inputs.url }}"
+
+# Actions ← "➕ إضافة تطبيق IPA للسورس" ← Run workflow
+# يفحص ملف IPA، يجيب الأيقونة والصور والوصف من الآب ستور، يضيفه لأعلى السورس،
+# يحفظه بقواعد المالك (catalog-owner.json) حتى ما ينحذف بالتحديث التلقائي، وينشر على Cloudflare.
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: '🔗 رابط ملف IPA المباشر (مطلوب). إذا الرابط موجود بالسورس يتحدّث بدل ما يتكرر'
+        type: string
+        required: true
+      appstore:
+        description: '🍎 الآب ستور: فارغ = بحث تلقائي بمعرّف التطبيق، أو رابط apps.apple.com، أو رقم id، أو اسم للبحث، أو «لا» للإيقاف'
+        type: string
+        required: false
+      name:
+        description: '🏷️ اسم التطبيق (اختياري)'
+        type: string
+        required: false
+      description:
+        description: '📝 الوصف (اختياري). استعمل \n لسطر جديد. فارغ = وصف الآب ستور'
+        type: string
+        required: false
+      icon:
+        description: '🖼️ رابط صورة الأيقونة HTTPS (اختياري، فارغ = أيقونة الآب ستور)'
+        type: string
+        required: false
+      screenshots:
+        description: '📸 روابط صور العرض HTTPS بينها مسافة أو فاصلة (اختياري، فارغ = صور الآب ستور)'
+        type: string
+        required: false
+      category:
+        description: '🗂️ التصنيف'
+        type: choice
+        default: auto
+        options: [auto, games, entertainment, photo-video, social, utilities, lifestyle, developer, other]
+      featured:
+        description: '⭐ مميز: يظهر بالواجهة الرئيسية ويبقى مثبت بأعلى السورس'
+        type: boolean
+        default: false
+      extra:
+        description: '⚙️ ترتيبات إضافية (اختياري): subtitle=نص قصير ; tint=#1E88E5'
+        type: string
+        required: false
+      dry_run:
+        description: '👁️ معاينة فقط بدون حفظ'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ipastrong-source-writer
+  cancel-in-progress: false
+
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Test the tool
+        run: python3 -m unittest test_add_ipa test_manage_catalog -v
+
+      - name: Add the app
+        env:
+          ADD_URL: ${{ inputs.url }}
+          ADD_APPSTORE: ${{ inputs.appstore }}
+          ADD_NAME: ${{ inputs.name }}
+          ADD_DESCRIPTION: ${{ inputs.description }}
+          ADD_ICON: ${{ inputs.icon }}
+          ADD_SCREENSHOTS: ${{ inputs.screenshots }}
+          ADD_CATEGORY: ${{ inputs.category }}
+          ADD_FEATURED: ${{ inputs.featured }}
+          ADD_EXTRA: ${{ inputs.extra }}
+          ADD_DRY_RUN: ${{ inputs.dry_run }}
+        run: python3 add_ipa.py
+
+      - name: Keep the report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: add-ipa-report
+          path: catalog-management-report.json
+          if-no-files-found: ignore
+
+      - name: Save to the repository
+        if: ${{ !inputs.dry_run }}
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add ipastrong.json catalog-owner.json
+          for f in backups/ipastrong.last-good.json.gz status.json assets/app-icons; do
+            [ -e "$f" ] && git add "$f"
+          done
+          if git diff --cached --quiet; then echo 'No changes needed.'; exit 0; fi
+          git commit -m 'Add IPA to the source from the add-ipa tool'
+          for i in 1 2 3 4; do
+            git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep $((i * 5))
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+          done
+          exit 1
+
+      - name: Publish to Cloudflare Pages
+        if: ${{ !inputs.dry_run }}
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "::warning::CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID not set — saved to the repo, will go live with the next source update"; exit 0
+          fi
+          rm -f catalog-management-report.json
+          mkdir -p ../site
+          tar --exclude=.git --exclude=.github --exclude=__pycache__ -cf - . | tar -xf - -C ../site
+          npx --yes wrangler@3 pages deploy ../site --project-name=ipastrong --branch=main --commit-dirty=true

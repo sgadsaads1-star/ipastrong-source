@@ -57,7 +57,15 @@ def prepare_icon(value):
     return url, ('assets/app-icons/' + name, data)
 
 
-def execute(root, action, target='', updates=None, dry_run=False, clear_description=False, clear_icon=False):
+# Presentation fields the owner may set; they are kept by the owner rule across refreshes.
+PRESENTATION = ('name', 'localizedDescription', 'iconURL', 'subtitle', 'screenshotURLs', 'screenshots',
+                'category', '_category', 'tintColor', '_featured')
+URL_LISTS = ('screenshotURLs', 'screenshots')
+
+
+def execute(root, action, target='', updates=None, dry_run=False, clear_description=False, clear_icon=False, enrich=None):
+    """enrich(action, bundle, current) may return extra presentation fields (e.g. App Store
+    pictures); values given explicitly in updates always win."""
     updates = dict(updates or {})
     icon_asset = None
     if updates.get('iconURL'):
@@ -89,6 +97,7 @@ def execute(root, action, target='', updates=None, dry_run=False, clear_descript
         if action == 'add' and not updates.get('downloadURL'):
             raise ValueError('Add requires a direct HTTPS IPA URL in url.')
         old_url = original['downloadURL'] if original else updates['downloadURL']
+        metadata = None
         prior = next((r for r in state['rules'] if (owner.app_id(original) in r['keys'] if original else old_url in r['urls'])), None)
         if action == 'add' and (any(a['downloadURL'] == old_url for a in source['apps']) or (prior and not prior.get('deleted'))):
             raise ValueError('URL already exists or has an active owner rule; use edit or restore.')
@@ -117,10 +126,22 @@ def execute(root, action, target='', updates=None, dry_run=False, clear_descript
                     for k in ('minOSVersion', 'maxOSVersion'):
                         if k not in imported:
                             patch.pop(k, None)
-            for key in ('name', 'localizedDescription', 'iconURL'):
+            if enrich:
+                current = copy.deepcopy(original or {})
+                current.update(patch)
+                bundle = metadata['bundle'] if metadata else current.get('bundleIdentifier', '')
+                for key, value in (enrich(action, bundle, current) or {}).items():
+                    if key in PRESENTATION and key not in updates:
+                        updates[key] = value
+            for key in PRESENTATION:
                 if key in updates:
-                    if key == 'iconURL':
+                    if key == 'iconURL' and updates[key]:
                         importer.check_url(updates[key])
+                    if key in URL_LISTS:
+                        if not isinstance(updates[key], list):
+                            raise ValueError('Screenshots must be a list of HTTPS image URLs.')
+                        for url in updates[key]:
+                            importer.check_url(url)
                     patch[key] = updates[key]
             if clear_description:
                 patch['localizedDescription'] = ''
