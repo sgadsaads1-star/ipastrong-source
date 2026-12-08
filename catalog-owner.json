@@ -814,92 +814,6 @@
     },
     {
       "urls": [
-        "https://github.com/sgadsaads1-star/ipa-link/releases/download/rave/Rave.ipa",
-        "https://github.com/sgadsaads1-star/ipa-link/releases/download/rave/Rave_IPAStrong.ipa",
-        "https://github.com/sgadsaads1-star/ipa-link/releases/download/rave/Rave-IPAStrong.ipa"
-      ],
-      "patch": {
-        "bundleIdentifier": "io.rave",
-        "developerName": "IPA Strong",
-        "version": "9.0",
-        "versionDate": "2026-12-08T15:23:11.097898+00:00",
-        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/rave/Rave-IPAStrong.ipa",
-        "size": 150910655,
-        "versions": [
-          {
-            "version": "9.0",
-            "date": "2026-12-08T15:23:11.097898+00:00",
-            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/rave/Rave-IPAStrong.ipa",
-            "size": 150910655,
-            "sha256": "0a615e1339398003e48587b2062de947c01d5c596f413b48db4635f7ca2bf3de",
-            "buildVersion": "2897",
-            "minOSVersion": "18.6"
-          }
-        ],
-        "sha256": "0a615e1339398003e48587b2062de947c01d5c596f413b48db4635f7ca2bf3de",
-        "minOSVersion": "18.6",
-        "name": "Rave 🍿",
-        "localizedDescription": "تطبيق محذوف من الاب ستور ✅\nالمميزات؟\nتم تحديثة الى اخر اصدار (10.0)\nتم اصلاح اللائحه المعكوسة للغه العربية\nتمت ازالة الاعلانات من التطبيق",
-        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/fa3eef033e50d7b9e04f209a.png",
-        "screenshotURLs": [
-          "https://play-lh.googleusercontent.com/VUnWe50cRMJkPgehbaj6fdDhLWKFgoLY0W3jkTq9Gel_yIKp-YE39gS8I0H5UhWyrtuS2QiCnLyafR1UPLD9L60=w720",
-          "https://play-lh.googleusercontent.com/wjZa7gv4YPj6EfYtvaPXp1w3XoethE6u8-lNTxNdpuhTrX7XsYW1hpLA0bROZKspJb27r7zPACA33K9isCd4=w720",
-          "https://play-lh.googleusercontent.com/ekM_Iq5V0lwa3iDffQXxhToPmnIHR15IBa_X6BKmU0kvtA_UWjPq-wzJ05ZXrndATNFSwba0pHG-AL4KBfRR-Tw=w720",
-          "https://play-lh.googleusercontent.com/tiRPtkw3zuumGPjMDUy0im5gOKQeezKzICsmuHe4KpQCzxwq7eBVeKbtKJj4ke9y8iLu-viFXKKIcKvfhM84NJA=w720",
-          "https://play-lh.googleusercontent.com/eZt08losKriHrkrWnh3xZHvwTBbMvUqWF8iW81uJSYaL_zvpn3pWwHHbKwKNwFM17U9NjjhVWcZe3S-pNa-KjSY=w720",
-          "https://play-lh.googleusercontent.com/wWhW0H9UCDIIyJXVr5c_j_IBHdqjsvkjA9XJu9PNzIJo8lDDRNGBZkpWOeZ4fRUisKd25KIqPuOaT0nAjxYsu7I=w720"
-        ],
-        "category": "entertainment",
-        "_category": "Entertainment",
-        "subtitle": "شاهد ويا أصدقائك"
-      },
-      "seed": {
-        "name": "rave",
-        "bundleIdentifier": "io.rave",
-        "developerName": "IPA Strong",
-        "version": "9.0",
-        "versionDate": "2026-11-10T18:07:22.292374+00:00",
-        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/rave/Rave.ipa",
-        "size": 161994733,
-        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/fa3eef033e50d7b9e04f209a.png",
-        "localizedDescription": "محذوف من ابل ستور",
-        "versions": [
-          {
-            "version": "9.0",
-            "date": "2026-11-10T18:07:22.292374+00:00",
-            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/rave/Rave.ipa",
-            "size": 161994733,
-            "sha256": "23d2d5329a6c03619132c75dcea37bd39c64dfeb8fbde2601a821dffca54d252",
-            "buildVersion": "2897",
-            "minOSVersion": "18.6"
-          }
-        ],
-        "sha256": "23d2d5329a6c03619132c75dcea37bd39c64dfeb8fbde2601a821dffca54d252",
-        "_sourceURL": "local",
-        "_addedFromLink": true,
-        "minOSVersion": "18.6",
-        "_category": "Entertainment",
-        "category": "entertainment",
-        "_isNew": true,
-        "screenshotURLs": [
-          "https://play-lh.googleusercontent.com/VUnWe50cRMJkPgehbaj6fdDhLWKFgoLY0W3jkTq9Gel_yIKp-YE39gS8I0H5UhWyrtuS2QiCnLyafR1UPLD9L60=w720",
-          "https://play-lh.googleusercontent.com/wjZa7gv4YPj6EfYtvaPXp1w3XoethE6u8-lNTxNdpuhTrX7XsYW1hpLA0bROZKspJb27r7zPACA33K9isCd4=w720",
-          "https://play-lh.googleusercontent.com/ekM_Iq5V0lwa3iDffQXxhToPmnIHR15IBa_X6BKmU0kvtA_UWjPq-wzJ05ZXrndATNFSwba0pHG-AL4KBfRR-Tw=w720",
-          "https://play-lh.googleusercontent.com/tiRPtkw3zuumGPjMDUy0im5gOKQeezKzICsmuHe4KpQCzxwq7eBVeKbtKJj4ke9y8iLu-viFXKKIcKvfhM84NJA=w720",
-          "https://play-lh.googleusercontent.com/eZt08losKriHrkrWnh3xZHvwTBbMvUqWF8iW81uJSYaL_zvpn3pWwHHbKwKNwFM17U9NjjhVWcZe3S-pNa-KjSY=w720",
-          "https://play-lh.googleusercontent.com/wWhW0H9UCDIIyJXVr5c_j_IBHdqjsvkjA9XJu9PNzIJo8lDDRNGBZkpWOeZ4fRUisKd25KIqPuOaT0nAjxYsu7I=w720"
-        ],
-        "subtitle": "شاهد ويا أصدقائك"
-      },
-      "keys": [
-        "6c77ac67b7a7b905",
-        "312e7e61e3059354",
-        "d88e056b58ac79f9",
-        "e55823417b96ebc0"
-      ]
-    },
-    {
-      "urls": [
         "https://dl.ikiraplus.workers.dev/dl/garena-delta-force-hack_1.203.37119"
       ],
       "patch": {
@@ -995,6 +909,140 @@
       "keys": [
         "42f44f112a4af897"
       ]
+    },
+    {
+      "urls": [
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/Rave10/Rave-IPAStrong.ipa"
+      ],
+      "patch": {
+        "bundleIdentifier": "rave.io2898",
+        "developerName": "IPA Strong",
+        "version": "10.0",
+        "versionDate": "2026-12-08T15:43:44.371535+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/Rave10/Rave-IPAStrong.ipa",
+        "size": 193349471,
+        "versions": [
+          {
+            "version": "10.0",
+            "date": "2026-12-08T15:43:44.371535+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/Rave10/Rave-IPAStrong.ipa",
+            "size": 193349471,
+            "sha256": "44fc822e742e4285ec7894d87c34bff56ca777e0d37416d50707991d9dd3829e",
+            "buildVersion": "2898",
+            "minOSVersion": "18.6"
+          }
+        ],
+        "sha256": "44fc822e742e4285ec7894d87c34bff56ca777e0d37416d50707991d9dd3829e",
+        "minOSVersion": "18.6",
+        "name": "Rave 🍿",
+        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/fa3eef033e50d7b9e04f209a.png",
+        "localizedDescription": "تطبيق محذوف من الاب ستور ✅\nالمميزات؟\nتم تحديثة الى اخر اصدار (10.0)\nتم اصلاح اللائحه المعكوسة للغه العربية\nتمت ازالة الاعلانات من التطبيق",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "subtitle": "شاهد ويا أصدقائك",
+        "screenshotURLs": [
+          "https://play-lh.googleusercontent.com/VUnWe50cRMJkPgehbaj6fdDhLWKFgoLY0W3jkTq9Gel_yIKp-YE39gS8I0H5UhWyrtuS2QiCnLyafR1UPLD9L60=w720",
+          "https://play-lh.googleusercontent.com/wjZa7gv4YPj6EfYtvaPXp1w3XoethE6u8-lNTxNdpuhTrX7XsYW1hpLA0bROZKspJb27r7zPACA33K9isCd4=w720",
+          "https://play-lh.googleusercontent.com/ekM_Iq5V0lwa3iDffQXxhToPmnIHR15IBa_X6BKmU0kvtA_UWjPq-wzJ05ZXrndATNFSwba0pHG-AL4KBfRR-Tw=w720",
+          "https://play-lh.googleusercontent.com/tiRPtkw3zuumGPjMDUy0im5gOKQeezKzICsmuHe4KpQCzxwq7eBVeKbtKJj4ke9y8iLu-viFXKKIcKvfhM84NJA=w720",
+          "https://play-lh.googleusercontent.com/eZt08losKriHrkrWnh3xZHvwTBbMvUqWF8iW81uJSYaL_zvpn3pWwHHbKwKNwFM17U9NjjhVWcZe3S-pNa-KjSY=w720",
+          "https://play-lh.googleusercontent.com/wWhW0H9UCDIIyJXVr5c_j_IBHdqjsvkjA9XJu9PNzIJo8lDDRNGBZkpWOeZ4fRUisKd25KIqPuOaT0nAjxYsu7I=w720"
+        ],
+        "category": "entertainment",
+        "_category": "Entertainment"
+      },
+      "seed": {
+        "bundleIdentifier": "rave.io2898",
+        "developerName": "IPA Strong",
+        "version": "10.0",
+        "versionDate": "2026-12-08T15:43:44.371535+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/Rave10/Rave-IPAStrong.ipa",
+        "size": 193349471,
+        "versions": [
+          {
+            "version": "10.0",
+            "date": "2026-12-08T15:43:44.371535+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/Rave10/Rave-IPAStrong.ipa",
+            "size": 193349471,
+            "sha256": "44fc822e742e4285ec7894d87c34bff56ca777e0d37416d50707991d9dd3829e",
+            "buildVersion": "2898",
+            "minOSVersion": "18.6"
+          }
+        ],
+        "sha256": "44fc822e742e4285ec7894d87c34bff56ca777e0d37416d50707991d9dd3829e",
+        "minOSVersion": "18.6",
+        "name": "Rave 🍿",
+        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/fa3eef033e50d7b9e04f209a.png",
+        "localizedDescription": "تطبيق محذوف من الاب ستور ✅\nالمميزات؟\nتم تحديثة الى اخر اصدار (10.0)\nتم اصلاح اللائحه المعكوسة للغه العربية\nتمت ازالة الاعلانات من التطبيق",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "subtitle": "شاهد ويا أصدقائك",
+        "screenshotURLs": [
+          "https://play-lh.googleusercontent.com/VUnWe50cRMJkPgehbaj6fdDhLWKFgoLY0W3jkTq9Gel_yIKp-YE39gS8I0H5UhWyrtuS2QiCnLyafR1UPLD9L60=w720",
+          "https://play-lh.googleusercontent.com/wjZa7gv4YPj6EfYtvaPXp1w3XoethE6u8-lNTxNdpuhTrX7XsYW1hpLA0bROZKspJb27r7zPACA33K9isCd4=w720",
+          "https://play-lh.googleusercontent.com/ekM_Iq5V0lwa3iDffQXxhToPmnIHR15IBa_X6BKmU0kvtA_UWjPq-wzJ05ZXrndATNFSwba0pHG-AL4KBfRR-Tw=w720",
+          "https://play-lh.googleusercontent.com/tiRPtkw3zuumGPjMDUy0im5gOKQeezKzICsmuHe4KpQCzxwq7eBVeKbtKJj4ke9y8iLu-viFXKKIcKvfhM84NJA=w720",
+          "https://play-lh.googleusercontent.com/eZt08losKriHrkrWnh3xZHvwTBbMvUqWF8iW81uJSYaL_zvpn3pWwHHbKwKNwFM17U9NjjhVWcZe3S-pNa-KjSY=w720",
+          "https://play-lh.googleusercontent.com/wWhW0H9UCDIIyJXVr5c_j_IBHdqjsvkjA9XJu9PNzIJo8lDDRNGBZkpWOeZ4fRUisKd25KIqPuOaT0nAjxYsu7I=w720"
+        ],
+        "category": "entertainment",
+        "_category": "Entertainment"
+      },
+      "keys": [
+        "87546f6e04971219"
+      ]
+    },
+    {
+      "keys": [
+        "6c77ac67b7a7b905",
+        "312e7e61e3059354",
+        "d88e056b58ac79f9",
+        "e55823417b96ebc0"
+      ],
+      "urls": [
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/rave/Rave.ipa",
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/rave/Rave_IPAStrong.ipa",
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/rave/Rave-IPAStrong.ipa"
+      ],
+      "deleted": true,
+      "seed": {
+        "name": "rave",
+        "bundleIdentifier": "io.rave",
+        "developerName": "IPA Strong",
+        "version": "9.0",
+        "versionDate": "2026-11-10T18:07:22.292374+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/rave/Rave.ipa",
+        "size": 161994733,
+        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/fa3eef033e50d7b9e04f209a.png",
+        "localizedDescription": "محذوف من ابل ستور",
+        "versions": [
+          {
+            "version": "9.0",
+            "date": "2026-11-10T18:07:22.292374+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/rave/Rave.ipa",
+            "size": 161994733,
+            "sha256": "23d2d5329a6c03619132c75dcea37bd39c64dfeb8fbde2601a821dffca54d252",
+            "buildVersion": "2897",
+            "minOSVersion": "18.6"
+          }
+        ],
+        "sha256": "23d2d5329a6c03619132c75dcea37bd39c64dfeb8fbde2601a821dffca54d252",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "minOSVersion": "18.6",
+        "_category": "Entertainment",
+        "category": "entertainment",
+        "_isNew": true,
+        "screenshotURLs": [
+          "https://play-lh.googleusercontent.com/VUnWe50cRMJkPgehbaj6fdDhLWKFgoLY0W3jkTq9Gel_yIKp-YE39gS8I0H5UhWyrtuS2QiCnLyafR1UPLD9L60=w720",
+          "https://play-lh.googleusercontent.com/wjZa7gv4YPj6EfYtvaPXp1w3XoethE6u8-lNTxNdpuhTrX7XsYW1hpLA0bROZKspJb27r7zPACA33K9isCd4=w720",
+          "https://play-lh.googleusercontent.com/ekM_Iq5V0lwa3iDffQXxhToPmnIHR15IBa_X6BKmU0kvtA_UWjPq-wzJ05ZXrndATNFSwba0pHG-AL4KBfRR-Tw=w720",
+          "https://play-lh.googleusercontent.com/tiRPtkw3zuumGPjMDUy0im5gOKQeezKzICsmuHe4KpQCzxwq7eBVeKbtKJj4ke9y8iLu-viFXKKIcKvfhM84NJA=w720",
+          "https://play-lh.googleusercontent.com/eZt08losKriHrkrWnh3xZHvwTBbMvUqWF8iW81uJSYaL_zvpn3pWwHHbKwKNwFM17U9NjjhVWcZe3S-pNa-KjSY=w720",
+          "https://play-lh.googleusercontent.com/wWhW0H9UCDIIyJXVr5c_j_IBHdqjsvkjA9XJu9PNzIJo8lDDRNGBZkpWOeZ4fRUisKd25KIqPuOaT0nAjxYsu7I=w720"
+        ],
+        "subtitle": "شاهد ويا أصدقائك"
+      }
     }
   ]
 }
