@@ -1,9 +1,9 @@
 {
   "checked": 400,
   "outcomes": {
-    "ok": 393,
-    "missing": 2,
-    "restricted": 5
+    "ok": 398,
+    "missing": 1,
+    "not_ipa": 1
   },
   "repaired": [],
   "unresolved": [
@@ -14,10 +14,14 @@
     {
       "name": "Last Green:Tower Defense",
       "url": "https://file.ipaomtk.com/last-greentower-defense/last-greentower-defense-IPAOMTK.COM.ipa"
+    },
+    {
+      "name": "Guardian Hunter",
+      "url": "https://file.ipaomtk.com/guardian-hunter/Guardian-Hunter-IPAOMTK.COM.ipa"
     }
   ],
-  "date": "2026-12-08T13:32:49.889609+00:00",
-  "inputApps": 4958,
+  "date": "2026-12-08T15:11:58.347828+00:00",
+  "inputApps": 4959,
   "outputApps": 4959,
   "preservedApps": 52,
   "recoveredPublishedSource": false,
@@ -30,12 +34,12 @@
     "sources": [
       {
         "source": "https://repository.apptesters.org",
-        "apps": 10709,
+        "apps": 10710,
         "error": null
       },
       {
         "source": "https://ipa.cypwn.xyz/cypwn.json",
-        "apps": 209,
+        "apps": 210,
         "error": null
       },
       {
@@ -189,7 +193,7 @@
         "error": null
       }
     ],
-    "inputRecords": 25364,
+    "inputRecords": 25366,
     "outputApps": 5805,
     "rejectedRecords": 208
   },
