@@ -1,9 +1,10 @@
 {
   "checked": 400,
   "outcomes": {
-    "ok": 398,
-    "missing": 1,
-    "not_ipa": 1
+    "ok": 396,
+    "restricted": 2,
+    "temporary": 1,
+    "missing": 1
   },
   "repaired": [],
   "unresolved": [
@@ -18,23 +19,27 @@
     {
       "name": "Guardian Hunter",
       "url": "https://file.ipaomtk.com/guardian-hunter/Guardian-Hunter-IPAOMTK.COM.ipa"
+    },
+    {
+      "name": "CaseChase CS:GO",
+      "url": "https://file.ipaomtk.com/case-chase-clicker-csgo-skins/Case-Chase-Clicker-IPAOMTK.COM.ipa"
     }
   ],
-  "date": "2026-12-08T15:11:58.347828+00:00",
-  "inputApps": 4959,
-  "outputApps": 4959,
-  "preservedApps": 52,
+  "date": "2026-12-08T19:21:39.363726+00:00",
+  "inputApps": 4960,
+  "outputApps": 4960,
+  "preservedApps": 48,
   "recoveredPublishedSource": false,
-  "removedApps": 111,
+  "removedApps": 108,
   "catalogPolicy": {
-    "removedApps": 111,
+    "removedApps": 108,
     "removedVersions": 9
   },
   "upstream": {
     "sources": [
       {
         "source": "https://repository.apptesters.org",
-        "apps": 10710,
+        "apps": 10714,
         "error": null
       },
       {
@@ -79,8 +84,8 @@
       },
       {
         "source": "https://ipa.thuthuatjb.com/repo",
-        "apps": 10495,
-        "error": null
+        "apps": 0,
+        "error": "IncompleteRead(7438336 bytes read)"
       },
       {
         "source": "https://repo.ethsign.fyi",
@@ -193,9 +198,9 @@
         "error": null
       }
     ],
-    "inputRecords": 25366,
-    "outputApps": 5805,
-    "rejectedRecords": 208
+    "inputRecords": 15037,
+    "outputApps": 5092,
+    "rejectedRecords": 190
   },
   "deduplication": {
     "removedApps": 42,
@@ -496,11 +501,11 @@
       }
     ],
     "mirrors": {
-      "removedMirrors": 713
+      "removedMirrors": 1
     }
   },
   "blockedFamilies": {
-    "removedApps": 36,
+    "removedApps": 33,
     "strippedCredits": 0
   },
   "catalogLimit": {
