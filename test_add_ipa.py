@@ -112,6 +112,27 @@ class AddIpaTests(unittest.TestCase):
         self.assertEqual(edited['iconURL'], 'https://example.org/old.png')
         self.assertEqual(edited['localizedDescription'], 'Old')
 
+    def test_replace_old_link_keeps_one_entry(self):
+        def opener(request, timeout=None):
+            url = getattr(request, 'full_url', request)
+            if url.startswith('https://itunes.apple.com/'):
+                return Response(json.dumps({'results': []}).encode())
+            return Response(ipa('com.test'))
+        with patch.dict(os.environ, {'ADD_URL': 'https://example.org/new-a.ipa', 'ADD_DESCRIPTION': 'جديد',
+                                     'ADD_EXTRA': 'replace=https://example.org/a.ipa'}), \
+             patch.object(add_ipa, '__file__', str(self.root / 'add_ipa.py')), \
+             patch('urllib.request.urlopen', side_effect=opener):
+            add_ipa.main()
+        result = json.loads((self.root / 'ipastrong.json').read_text())
+        self.assertEqual(len(result['apps']), 2)
+        self.assertEqual(result['apps'][0]['downloadURL'], 'https://example.org/new-a.ipa')
+        self.assertEqual(result['apps'][0]['localizedDescription'], 'جديد')
+        self.assertFalse(any(a['downloadURL'] == 'https://example.org/a.ipa' for a in result['apps']))
+        # A refresh that brings the old link back does not duplicate it.
+        upstream = json.loads(json.dumps(self.source))
+        owner.apply_file(upstream, self.root)
+        self.assertEqual([a['downloadURL'] for a in upstream['apps']].count('https://example.org/a.ipa'), 0)
+
     def test_app_store_off_and_not_found(self):
         added = self.run_tool(store=None, url='https://example.org/new.ipa', appstore='لا')['apps'][0]
         self.assertFalse(any('itunes' in c for c in self.calls))

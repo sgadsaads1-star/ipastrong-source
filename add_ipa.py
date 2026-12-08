@@ -130,16 +130,17 @@ def split_urls(value):
 
 
 def parse_extra(value):
-    """'subtitle=text ; tint=#1E88E5' -> {'SUBTITLE': 'text', 'TINT': '#1E88E5'}"""
+    """'subtitle=text ; tint=#1E88E5 ; replace=<old IPA link>' -> {'SUBTITLE': .., 'TINT': .., 'REPLACE': ..}"""
     out = {}
     for part in re.split(r'[;؛]', value):
         if not part.strip():
             continue
         key, sep, val = part.partition('=')
         key = key.strip().casefold()
-        key = {'subtitle': 'SUBTITLE', 'عنوان': 'SUBTITLE', 'tint': 'TINT', 'color': 'TINT', 'لون': 'TINT'}.get(key)
+        key = {'subtitle': 'SUBTITLE', 'عنوان': 'SUBTITLE', 'tint': 'TINT', 'color': 'TINT', 'لون': 'TINT',
+               'replace': 'REPLACE', 'بدل': 'REPLACE', 'استبدال': 'REPLACE'}.get(key)
         if not sep or not key:
-            raise ValueError('Extra settings look like: subtitle=text ; tint=#1E88E5')
+            raise ValueError('Extra settings look like: subtitle=text ; tint=#1E88E5 ; replace=<old IPA link>')
         out[key] = val.strip()
     return out
 
@@ -245,7 +246,13 @@ def main():
         url = updates['downloadURL']
         source = json.loads((root / 'ipastrong.json').read_bytes())
         existing = [a for a in source['apps'] if a.get('downloadURL') == url]
-        if existing:
+        replace = parse_extra(env('EXTRA')).get('REPLACE', '')
+        if replace and replace != url:
+            # Swap the IPA of an app already in the source: same entry, new file (bundle ID is checked).
+            if existing:
+                raise ValueError('The new link is already in the source; remove replace= or use another link.')
+            action, target = 'edit', replace
+        elif existing:
             # Same link already in the source: update its presentation instead of failing.
             action, target = 'edit', url
             updates.pop('downloadURL')
