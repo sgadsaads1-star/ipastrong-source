@@ -1103,6 +1103,68 @@
       "keys": [
         "a7aecc1202ea690c"
       ]
+    },
+    {
+      "urls": [
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/Gtavpro/GTA5.PRO.ipa"
+      ],
+      "patch": {
+        "bundleIdentifier": "com.macport.gtav",
+        "developerName": "IPA Strong",
+        "version": "1.0",
+        "versionDate": "2026-12-08T19:39:51.558181+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/Gtavpro/GTA5.PRO.ipa",
+        "size": 110279952,
+        "versions": [
+          {
+            "version": "1.0",
+            "date": "2026-12-08T19:39:51.558181+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/Gtavpro/GTA5.PRO.ipa",
+            "size": 110279952,
+            "sha256": "29bf40a614f77e8063431c7052452d0130e96f33965126e2fa5587678900b73b",
+            "buildVersion": "1",
+            "minOSVersion": "10.0"
+          }
+        ],
+        "sha256": "29bf40a614f77e8063431c7052452d0130e96f33965126e2fa5587678900b73b",
+        "minOSVersion": "10.0",
+        "name": "Gta v pro",
+        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/29bf40a614f77e8063431c70.png",
+        "localizedDescription": "الداتا والشرح موجود في قناه ipastrong",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "category": "games"
+      },
+      "seed": {
+        "bundleIdentifier": "com.macport.gtav",
+        "developerName": "IPA Strong",
+        "version": "1.0",
+        "versionDate": "2026-12-08T19:39:51.558181+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/Gtavpro/GTA5.PRO.ipa",
+        "size": 110279952,
+        "versions": [
+          {
+            "version": "1.0",
+            "date": "2026-12-08T19:39:51.558181+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/Gtavpro/GTA5.PRO.ipa",
+            "size": 110279952,
+            "sha256": "29bf40a614f77e8063431c7052452d0130e96f33965126e2fa5587678900b73b",
+            "buildVersion": "1",
+            "minOSVersion": "10.0"
+          }
+        ],
+        "sha256": "29bf40a614f77e8063431c7052452d0130e96f33965126e2fa5587678900b73b",
+        "minOSVersion": "10.0",
+        "name": "Gta v pro",
+        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/29bf40a614f77e8063431c70.png",
+        "localizedDescription": "الداتا والشرح موجود في قناه ipastrong",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "category": "games"
+      },
+      "keys": [
+        "8788331aa9bba6b2"
+      ]
     }
   ]
 }
