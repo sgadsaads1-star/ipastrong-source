@@ -1043,6 +1043,66 @@
         ],
         "subtitle": "شاهد ويا أصدقائك"
       }
+    },
+    {
+      "urls": [
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/Voxapro/VOXA.PRO.ipa"
+      ],
+      "patch": {
+        "bundleIdentifier": "Geniral-Pro-PlayerGeniral-Pro-Player.Geniral-Pro-Player",
+        "developerName": "IPA Strong",
+        "version": "1.3",
+        "versionDate": "2026-12-08T19:28:42.396337+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/Voxapro/VOXA.PRO.ipa",
+        "size": 18303715,
+        "versions": [
+          {
+            "version": "1.3",
+            "date": "2026-12-08T19:28:42.396337+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/Voxapro/VOXA.PRO.ipa",
+            "size": 18303715,
+            "sha256": "ad850517f0b790109230c18f7968932fb07c96b837513880ab7967cee8dc7a49",
+            "buildVersion": "3",
+            "minOSVersion": "10.0"
+          }
+        ],
+        "sha256": "ad850517f0b790109230c18f7968932fb07c96b837513880ab7967cee8dc7a49",
+        "minOSVersion": "10.0",
+        "name": "Voxa pro",
+        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/ad850517f0b790109230c18f.png",
+        "localizedDescription": "رمز الدخول 5050",
+        "_sourceURL": "local",
+        "_addedFromLink": true
+      },
+      "seed": {
+        "bundleIdentifier": "Geniral-Pro-PlayerGeniral-Pro-Player.Geniral-Pro-Player",
+        "developerName": "IPA Strong",
+        "version": "1.3",
+        "versionDate": "2026-12-08T19:28:42.396337+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/Voxapro/VOXA.PRO.ipa",
+        "size": 18303715,
+        "versions": [
+          {
+            "version": "1.3",
+            "date": "2026-12-08T19:28:42.396337+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/Voxapro/VOXA.PRO.ipa",
+            "size": 18303715,
+            "sha256": "ad850517f0b790109230c18f7968932fb07c96b837513880ab7967cee8dc7a49",
+            "buildVersion": "3",
+            "minOSVersion": "10.0"
+          }
+        ],
+        "sha256": "ad850517f0b790109230c18f7968932fb07c96b837513880ab7967cee8dc7a49",
+        "minOSVersion": "10.0",
+        "name": "Voxa pro",
+        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/ad850517f0b790109230c18f.png",
+        "localizedDescription": "رمز الدخول 5050",
+        "_sourceURL": "local",
+        "_addedFromLink": true
+      },
+      "keys": [
+        "a7aecc1202ea690c"
+      ]
     }
   ]
 }
