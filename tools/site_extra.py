@@ -17,6 +17,8 @@ from blocked_apps import is_blocked  # noqa: E402
 from pipeline.branding import BRAND, clean_name, clean_text  # noqa: E402
 
 OUT = ROOT / 'site-extra-apps.json'
+# روابط محذوفة يدوياً (نفس قائمة merge_sources): ما ترجع حتى لو المصدر الخارجي لسه يعرضها
+EXCLUDED = set(json.loads((ROOT / 'excluded-downloads.json').read_text(encoding='utf-8')).get('urls', []))
 KEEP = ('name', 'bundleIdentifier', 'version', 'versionDate', 'size', 'iconURL',
         'localizedDescription', 'category', 'downloadURL')
 # Source credits that must never show on the site.
@@ -64,7 +66,7 @@ def build(upstream, published):
             continue
         app = convert(raw)
         url = app['downloadURL']
-        if not url.startswith('https://') or url in have or url in seen or is_blocked(app):
+        if not url.startswith('https://') or url in have or url in seen or url in EXCLUDED or is_blocked(app):
             continue
         seen.add(url)
         apps.append(app)
