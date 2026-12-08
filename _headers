@@ -4,3 +4,12 @@
 /certs/manifests/*
   Content-Type: text/xml; charset=utf-8
   Cache-Control: no-cache
+
+/inject.html
+  Cache-Control: no-cache
+
+/inject
+  Cache-Control: no-cache
+
+/inject/*
+  Cache-Control: no-cache

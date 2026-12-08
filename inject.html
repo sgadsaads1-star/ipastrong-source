@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>IPA Strong Injector</title>
+<meta http-equiv="Cache-Control" content="no-cache">
 <style>
 :root{color-scheme:dark;--bg:#07080d;--card:#10131c;--line:#232838;--text:#f5f7ff;--muted:#9ca5ba;--accent:#7c5cff;--accent2:#00d4ff;--ok:#39d98a;--danger:#ff5c77;--tg:#229ED9}
 *{box-sizing:border-box}[hidden]{display:none!important}
@@ -47,8 +48,8 @@ input[type=file]{display:none}
 <input id="ipa" type="file" accept=".ipa,.tipa,application/octet-stream">
 </section>
 
-<section class="card" id="removeCard" hidden>
-<div class="row"><div class="icon">🧹</div><div class="grow"><div class="title">إزالة dylib</div><div id="scanSub" class="sub">الدايلبات الموجودة داخل التطبيق — المؤشرة بالأحمر شكلها محقونة من متجر ثاني</div></div></div>
+<section class="card" id="removeCard">
+<div class="row"><div class="icon">🧹</div><div class="grow"><div class="title">إزالة dylib</div><div id="scanSub" class="sub">اختار ملف IPA فوگ، وأطلّعلك الدايلبات اللي بداخله. المحقونة من متجر ثاني تتأشر بالأحمر</div></div></div>
 <div id="scanList"></div>
 </section>
 
@@ -71,7 +72,7 @@ input[type=file]{display:none}
 </section>
 </div>
 
-<script src="inject/ipa-inject.js"></script>
+<script src="inject/ipa-inject.js?v=2"></script>
 <script>
 (() => {
   const $ = id => document.getElementById(id);
@@ -98,7 +99,7 @@ input[type=file]{display:none}
   };
 
   async function scan(file) {
-    $('removeCard').hidden = false; $('scanSub').innerHTML = '<span class="spin"></span> فحص الدايلبات داخل التطبيق…';
+    $('scanSub').innerHTML = '<span class="spin"></span> فحص الدايلبات داخل التطبيق…';
     try {
       const r = await IPAInject.scanIPA(file, s => { if (ipa === file) $('scanSub').innerHTML = '<span class="spin"></span> ' + esc(s); });
       if (ipa !== file) return;
@@ -114,7 +115,7 @@ input[type=file]{display:none}
   }
   function renderScan() {
     $('scanList').innerHTML = '';
-    if (!scanned.length) { if (!ipa) $('removeCard').hidden = true; return; }
+    if (!scanned.length) { if (!ipa) $('scanSub').textContent = 'اختار ملف IPA فوگ، وأطلّعلك الدايلبات اللي بداخله. المحقونة من متجر ثاني تتأشر بالأحمر'; return; }
     for (const d of scanned) {
       const row = document.createElement('label'); row.className = 'dy' + (d.suspect ? ' bad' : '');
       const cb = document.createElement('input'); cb.type = 'checkbox'; cb.checked = d.checked;
