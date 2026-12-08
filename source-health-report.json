@@ -1,26 +1,27 @@
 {
   "checked": 400,
   "outcomes": {
-    "ok": 392,
-    "missing": 8
+    "ok": 398,
+    "restricted": 1,
+    "temporary": 1
   },
   "repaired": [],
   "unresolved": [],
-  "date": "2026-12-07T22:52:50.174472+00:00",
-  "inputApps": 4953,
-  "outputApps": 4954,
+  "date": "2026-12-08T01:30:08.145070+00:00",
+  "inputApps": 4954,
+  "outputApps": 4955,
   "preservedApps": 52,
   "recoveredPublishedSource": false,
-  "removedApps": 112,
+  "removedApps": 111,
   "catalogPolicy": {
-    "removedApps": 112,
+    "removedApps": 111,
     "removedVersions": 9
   },
   "upstream": {
     "sources": [
       {
         "source": "https://repository.apptesters.org",
-        "apps": 10699,
+        "apps": 10700,
         "error": null
       },
       {
@@ -180,7 +181,7 @@
       }
     ],
     "inputRecords": 25355,
-    "outputApps": 5806,
+    "outputApps": 5805,
     "rejectedRecords": 207
   },
   "deduplication": {
@@ -482,7 +483,7 @@
       }
     ],
     "mirrors": {
-      "removedMirrors": 718
+      "removedMirrors": 717
     }
   },
   "blockedFamilies": {
