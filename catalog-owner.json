@@ -1208,7 +1208,8 @@
           "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/s3.jpg",
           "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/s4.jpg"
         ],
-        "category": "games"
+        "category": "games",
+        "_featured": true
       },
       "seed": {
         "bundleIdentifier": "com.dedsec.mafia2",
