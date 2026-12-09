@@ -1745,6 +1745,118 @@
       "keys": [
         "a6f71985aa7f0fb4"
       ]
+    },
+    {
+      "urls": [
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/medvil/Medieval.II.Total.War.-.1.2.3.ipa"
+      ],
+      "patch": {
+        "bundleIdentifier": "com.feralinteractive.medieval2-ios",
+        "developerName": "IPA Strong",
+        "version": "1.2.3",
+        "versionDate": "2026-12-09T19:30:03.348265+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/medvil/Medieval.II.Total.War.-.1.2.3.ipa",
+        "size": 1286761835,
+        "versions": [
+          {
+            "version": "1.2.3",
+            "date": "2026-12-09T19:30:03.348265+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/medvil/Medieval.II.Total.War.-.1.2.3.ipa",
+            "size": 1286761835,
+            "sha256": "481d6b487a4c65a15143fa9234b6534b0061a91bd55e3d0249a6b29cbc3950e8",
+            "buildVersion": "322282.60008.27191",
+            "minOSVersion": "10.0"
+          }
+        ],
+        "sha256": "481d6b487a4c65a15143fa9234b6534b0061a91bd55e3d0249a6b29cbc3950e8",
+        "minOSVersion": "10.0",
+        "name": "Medieval II Total War",
+        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/27/04/ff27048d-864b-03a1-70a9-d558de4c53cf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+        "localizedDescription": "READ BEFORE BUYING: Please expand this description and read the full list of supported devices below to confirm that your device is supported.\n\nMEDIEVAL II brings Total War’s compelling mix of massive real-time battles and intricate turn-based strategy to iPhone and iPad. Set across three continents during the turbulent Middle Ages, spectacular conflicts and scheming rivals line the path to power as the great kingdoms of the medieval world vie for supremacy. Be it through diplomacy or conquest, trade or subterfuge, you must secure the resources and loyalty required to rule an empire from the shores of Western Europe to the sands of Arabia.\n\nTHE STRENGTH OF NATIONS\nUnlock up to 17 playable factions and build them into major world powers through statecraft, subterfuge or all-out war.\n\nTHE KINGDOMS EXPANSION\nAvailable via in-app purchase, this massive expansion includes 24 playable factions across four unique, fully featured campaigns. Wage war from the jungles of the Americas to the deserts of the Holy Land, from the deceptively gentle shores of the British Isles to the frigid Baltic plains.\n\nTHE HOTSEATS & HALBERDS UPDATE\nThis major update adds a host of balance improvements to Pikemen, Zweihanders and other late-era units, and, for owners of the Kingdoms expansion, introduces asynchronous multiplayer campaigns on a single device.\n\nTHE ART OF WAR\nDeploy infantry, archers and cavalry into huge real-time battles, with a full range of medieval weaponry at your command.\n\nTHE…",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "screenshotURLs": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/f8/e5/30f8e5b7-2bec-6b77-0e1e-c71c7bcf95a2/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_1_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/11/27/70112765-b573-aff0-f338-4918f44bb408/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_2_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/37/d9/4537d99a-776e-13eb-c493-f9c3bf480222/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_4_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/ae/29/a0ae29ff-f1f1-82b3-00f8-b8a8c4dd9d4b/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_3_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/75/9f/b7/759fb7c1-6838-7bfb-53b7-7afb6261d1a3/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_5_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ed/ab/e5/edabe5d8-68da-38bf-0c40-e563f65c37c0/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_9_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/d7/62/3ed7620a-1f45-35e4-544d-a5ab44b41300/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_6_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/b4/0d/a3b40d31-845a-877d-308d-543da2462d93/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_7_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/e0/4d/6ae04dc4-6a92-b02e-42f0-1aeed67f5023/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_8_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/e5/b7/62e5b7f8-3e63-09c3-9eaf-49de2fd8e356/BobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_10_EN.png/320x480bb.jpg"
+        ],
+        "screenshots": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/f8/e5/30f8e5b7-2bec-6b77-0e1e-c71c7bcf95a2/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_1_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/11/27/70112765-b573-aff0-f338-4918f44bb408/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_2_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/37/d9/4537d99a-776e-13eb-c493-f9c3bf480222/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_4_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/ae/29/a0ae29ff-f1f1-82b3-00f8-b8a8c4dd9d4b/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_3_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/75/9f/b7/759fb7c1-6838-7bfb-53b7-7afb6261d1a3/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_5_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ed/ab/e5/edabe5d8-68da-38bf-0c40-e563f65c37c0/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_9_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/d7/62/3ed7620a-1f45-35e4-544d-a5ab44b41300/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_6_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/b4/0d/a3b40d31-845a-877d-308d-543da2462d93/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_7_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/e0/4d/6ae04dc4-6a92-b02e-42f0-1aeed67f5023/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_8_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/e5/b7/62e5b7f8-3e63-09c3-9eaf-49de2fd8e356/BobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_10_EN.png/320x480bb.jpg"
+        ],
+        "category": "games",
+        "_category": "Games"
+      },
+      "seed": {
+        "bundleIdentifier": "com.feralinteractive.medieval2-ios",
+        "developerName": "IPA Strong",
+        "version": "1.2.3",
+        "versionDate": "2026-12-09T19:30:03.348265+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/medvil/Medieval.II.Total.War.-.1.2.3.ipa",
+        "size": 1286761835,
+        "versions": [
+          {
+            "version": "1.2.3",
+            "date": "2026-12-09T19:30:03.348265+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/medvil/Medieval.II.Total.War.-.1.2.3.ipa",
+            "size": 1286761835,
+            "sha256": "481d6b487a4c65a15143fa9234b6534b0061a91bd55e3d0249a6b29cbc3950e8",
+            "buildVersion": "322282.60008.27191",
+            "minOSVersion": "10.0"
+          }
+        ],
+        "sha256": "481d6b487a4c65a15143fa9234b6534b0061a91bd55e3d0249a6b29cbc3950e8",
+        "minOSVersion": "10.0",
+        "name": "Medieval II Total War",
+        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/27/04/ff27048d-864b-03a1-70a9-d558de4c53cf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+        "localizedDescription": "READ BEFORE BUYING: Please expand this description and read the full list of supported devices below to confirm that your device is supported.\n\nMEDIEVAL II brings Total War’s compelling mix of massive real-time battles and intricate turn-based strategy to iPhone and iPad. Set across three continents during the turbulent Middle Ages, spectacular conflicts and scheming rivals line the path to power as the great kingdoms of the medieval world vie for supremacy. Be it through diplomacy or conquest, trade or subterfuge, you must secure the resources and loyalty required to rule an empire from the shores of Western Europe to the sands of Arabia.\n\nTHE STRENGTH OF NATIONS\nUnlock up to 17 playable factions and build them into major world powers through statecraft, subterfuge or all-out war.\n\nTHE KINGDOMS EXPANSION\nAvailable via in-app purchase, this massive expansion includes 24 playable factions across four unique, fully featured campaigns. Wage war from the jungles of the Americas to the deserts of the Holy Land, from the deceptively gentle shores of the British Isles to the frigid Baltic plains.\n\nTHE HOTSEATS & HALBERDS UPDATE\nThis major update adds a host of balance improvements to Pikemen, Zweihanders and other late-era units, and, for owners of the Kingdoms expansion, introduces asynchronous multiplayer campaigns on a single device.\n\nTHE ART OF WAR\nDeploy infantry, archers and cavalry into huge real-time battles, with a full range of medieval weaponry at your command.\n\nTHE…",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "screenshotURLs": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/f8/e5/30f8e5b7-2bec-6b77-0e1e-c71c7bcf95a2/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_1_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/11/27/70112765-b573-aff0-f338-4918f44bb408/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_2_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/37/d9/4537d99a-776e-13eb-c493-f9c3bf480222/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_4_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/ae/29/a0ae29ff-f1f1-82b3-00f8-b8a8c4dd9d4b/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_3_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/75/9f/b7/759fb7c1-6838-7bfb-53b7-7afb6261d1a3/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_5_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ed/ab/e5/edabe5d8-68da-38bf-0c40-e563f65c37c0/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_9_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/d7/62/3ed7620a-1f45-35e4-544d-a5ab44b41300/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_6_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/b4/0d/a3b40d31-845a-877d-308d-543da2462d93/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_7_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/e0/4d/6ae04dc4-6a92-b02e-42f0-1aeed67f5023/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_8_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/e5/b7/62e5b7f8-3e63-09c3-9eaf-49de2fd8e356/BobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_10_EN.png/320x480bb.jpg"
+        ],
+        "screenshots": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/f8/e5/30f8e5b7-2bec-6b77-0e1e-c71c7bcf95a2/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_1_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/11/27/70112765-b573-aff0-f338-4918f44bb408/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_2_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/37/d9/4537d99a-776e-13eb-c493-f9c3bf480222/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_4_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/ae/29/a0ae29ff-f1f1-82b3-00f8-b8a8c4dd9d4b/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_3_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/75/9f/b7/759fb7c1-6838-7bfb-53b7-7afb6261d1a3/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_5_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ed/ab/e5/edabe5d8-68da-38bf-0c40-e563f65c37c0/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_9_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/d7/62/3ed7620a-1f45-35e4-544d-a5ab44b41300/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_6_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/b4/0d/a3b40d31-845a-877d-308d-543da2462d93/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_7_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/e0/4d/6ae04dc4-6a92-b02e-42f0-1aeed67f5023/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_8_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/e5/b7/62e5b7f8-3e63-09c3-9eaf-49de2fd8e356/BobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_10_EN.png/320x480bb.jpg"
+        ],
+        "category": "games",
+        "_category": "Games"
+      },
+      "keys": [
+        "2ff1b32cabf39737"
+      ]
     }
   ]
 }
