@@ -1313,6 +1313,110 @@
         "ae83fc0b1e06d212",
         "d6169994ab51a1d6"
       ]
+    },
+    {
+      "urls": [
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/football2027/Football.2027.-.0.2.25.ipa"
+      ],
+      "patch": {
+        "bundleIdentifier": "com.football.soccer.league",
+        "developerName": "IPA Strong",
+        "version": "0.2.25",
+        "versionDate": "2026-12-09T18:19:23.286141+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/football2027/Football.2027.-.0.2.25.ipa",
+        "size": 497394909,
+        "versions": [
+          {
+            "version": "0.2.25",
+            "date": "2026-12-09T18:19:23.286141+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/football2027/Football.2027.-.0.2.25.ipa",
+            "size": 497394909,
+            "sha256": "8f58c51d88e8059148ac289d19fd821928aaaa322cd02e86e5a4dc90658be193",
+            "buildVersion": "225",
+            "minOSVersion": "10.0"
+          }
+        ],
+        "sha256": "8f58c51d88e8059148ac289d19fd821928aaaa322cd02e86e5a4dc90658be193",
+        "minOSVersion": "10.0",
+        "name": "Football 2027",
+        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/98/df/3198dfa2-5b49-cc82-6ff0-bf5b1820a365/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+        "localizedDescription": "عملات غير محدوده",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "screenshotURLs": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/9b/80/199b8093-731d-acd6-bcff-52378d1d379d/1.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/0e/c6/190ec67b-1e5c-dd2d-ee76-3aada9a406bd/2.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/cf/9c/44cf9c52-e5eb-f528-ab80-219c53ea4e60/3.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ba/75/70/ba7570bd-bde9-4bb2-f44d-db13cc4f9d39/4.1.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/54/8c/4d/548c4d07-7417-e79a-5d9f-29e7a2d196b6/6.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b5/00/2e/b5002ec4-20d4-4e08-8941-1232a057172c/6.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/39/e6/af/39e6af4e-9ea2-7dcc-3cd7-a61d576fc4c7/7.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/52/f0/c252f0ee-3e48-1cde-2f5e-9d7676ef3520/8.png/320x480bb.jpg"
+        ],
+        "screenshots": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/9b/80/199b8093-731d-acd6-bcff-52378d1d379d/1.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/0e/c6/190ec67b-1e5c-dd2d-ee76-3aada9a406bd/2.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/cf/9c/44cf9c52-e5eb-f528-ab80-219c53ea4e60/3.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ba/75/70/ba7570bd-bde9-4bb2-f44d-db13cc4f9d39/4.1.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/54/8c/4d/548c4d07-7417-e79a-5d9f-29e7a2d196b6/6.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b5/00/2e/b5002ec4-20d4-4e08-8941-1232a057172c/6.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/39/e6/af/39e6af4e-9ea2-7dcc-3cd7-a61d576fc4c7/7.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/52/f0/c252f0ee-3e48-1cde-2f5e-9d7676ef3520/8.png/320x480bb.jpg"
+        ],
+        "category": "games",
+        "_category": "Games"
+      },
+      "seed": {
+        "bundleIdentifier": "com.football.soccer.league",
+        "developerName": "IPA Strong",
+        "version": "0.2.25",
+        "versionDate": "2026-12-09T18:19:23.286141+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/football2027/Football.2027.-.0.2.25.ipa",
+        "size": 497394909,
+        "versions": [
+          {
+            "version": "0.2.25",
+            "date": "2026-12-09T18:19:23.286141+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/football2027/Football.2027.-.0.2.25.ipa",
+            "size": 497394909,
+            "sha256": "8f58c51d88e8059148ac289d19fd821928aaaa322cd02e86e5a4dc90658be193",
+            "buildVersion": "225",
+            "minOSVersion": "10.0"
+          }
+        ],
+        "sha256": "8f58c51d88e8059148ac289d19fd821928aaaa322cd02e86e5a4dc90658be193",
+        "minOSVersion": "10.0",
+        "name": "Football 2027",
+        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/98/df/3198dfa2-5b49-cc82-6ff0-bf5b1820a365/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+        "localizedDescription": "عملات غير محدوده",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "screenshotURLs": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/9b/80/199b8093-731d-acd6-bcff-52378d1d379d/1.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/0e/c6/190ec67b-1e5c-dd2d-ee76-3aada9a406bd/2.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/cf/9c/44cf9c52-e5eb-f528-ab80-219c53ea4e60/3.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ba/75/70/ba7570bd-bde9-4bb2-f44d-db13cc4f9d39/4.1.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/54/8c/4d/548c4d07-7417-e79a-5d9f-29e7a2d196b6/6.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b5/00/2e/b5002ec4-20d4-4e08-8941-1232a057172c/6.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/39/e6/af/39e6af4e-9ea2-7dcc-3cd7-a61d576fc4c7/7.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/52/f0/c252f0ee-3e48-1cde-2f5e-9d7676ef3520/8.png/320x480bb.jpg"
+        ],
+        "screenshots": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/9b/80/199b8093-731d-acd6-bcff-52378d1d379d/1.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/0e/c6/190ec67b-1e5c-dd2d-ee76-3aada9a406bd/2.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/cf/9c/44cf9c52-e5eb-f528-ab80-219c53ea4e60/3.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ba/75/70/ba7570bd-bde9-4bb2-f44d-db13cc4f9d39/4.1.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/54/8c/4d/548c4d07-7417-e79a-5d9f-29e7a2d196b6/6.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b5/00/2e/b5002ec4-20d4-4e08-8941-1232a057172c/6.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/39/e6/af/39e6af4e-9ea2-7dcc-3cd7-a61d576fc4c7/7.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/52/f0/c252f0ee-3e48-1cde-2f5e-9d7676ef3520/8.png/320x480bb.jpg"
+        ],
+        "category": "games",
+        "_category": "Games"
+      },
+      "keys": [
+        "77233b9612cf19ab"
+      ]
     }
   ]
 }
