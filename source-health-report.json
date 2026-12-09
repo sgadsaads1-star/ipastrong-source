@@ -1,7 +1,8 @@
 {
   "checked": 400,
   "outcomes": {
-    "ok": 400
+    "ok": 399,
+    "temporary": 1
   },
   "repaired": [],
   "unresolved": [
@@ -22,8 +23,8 @@
       "url": "https://file.ipaomtk.com/case-chase-clicker-csgo-skins/Case-Chase-Clicker-IPAOMTK.COM.ipa"
     }
   ],
-  "date": "2026-12-09T01:34:54.142174+00:00",
-  "inputApps": 4963,
+  "date": "2026-12-09T08:02:35.982821+00:00",
+  "inputApps": 4965,
   "outputApps": 4965,
   "preservedApps": 52,
   "recoveredPublishedSource": false,
@@ -41,7 +42,7 @@
       },
       {
         "source": "https://ipa.cypwn.xyz/cypwn.json",
-        "apps": 209,
+        "apps": 210,
         "error": null
       },
       {
@@ -195,7 +196,7 @@
         "error": null
       }
     ],
-    "inputRecords": 25381,
+    "inputRecords": 25382,
     "outputApps": 5809,
     "rejectedRecords": 209
   },
