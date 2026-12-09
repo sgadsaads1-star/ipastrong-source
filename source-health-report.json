@@ -1,8 +1,9 @@
 {
   "checked": 400,
   "outcomes": {
-    "ok": 397,
-    "restricted": 3
+    "ok": 390,
+    "restricted": 5,
+    "missing": 5
   },
   "repaired": [],
   "unresolved": [
@@ -15,17 +16,29 @@
       "url": "https://file.ipaomtk.com/last-greentower-defense/last-greentower-defense-IPAOMTK.COM.ipa"
     },
     {
+      "name": "Soul Launcher Tower Defense",
+      "url": "https://file.ipaomtk.com/soul-launcher-tower-defense/soul-launcher-tower-defense.ipa"
+    },
+    {
+      "name": "Pawn to Don Mafia Crime Story",
+      "url": "https://file.ipaomtk.com/pawn-to-don-mafia-crime-story/Pawn-to-Don-Mafia-Crime-Story-IPAOMTK.COM.ipa"
+    },
+    {
       "name": "Guardian Hunter",
       "url": "https://file.ipaomtk.com/guardian-hunter/Guardian-Hunter-IPAOMTK.COM.ipa"
+    },
+    {
+      "name": "Sofa",
+      "url": "https://file.ipaomtk.com/sofa-downtime-organizer/Sofa_Downtime_Organizer-IPAOMTK.com.ipa"
     },
     {
       "name": "CaseChase CS:GO",
       "url": "https://file.ipaomtk.com/case-chase-clicker-csgo-skins/Case-Chase-Clicker-IPAOMTK.COM.ipa"
     }
   ],
-  "date": "2026-12-09T13:54:58.601841+00:00",
-  "inputApps": 4965,
-  "outputApps": 4965,
+  "date": "2026-12-09T19:18:43.300720+00:00",
+  "inputApps": 4966,
+  "outputApps": 4966,
   "preservedApps": 52,
   "recoveredPublishedSource": false,
   "removedApps": 111,
@@ -196,8 +209,8 @@
         "error": null
       }
     ],
-    "inputRecords": 25382,
-    "outputApps": 5809,
+    "inputRecords": 25383,
+    "outputApps": 5810,
     "rejectedRecords": 209
   },
   "deduplication": {
