@@ -1529,6 +1529,118 @@
       "keys": [
         "b7e52e22e9191797"
       ]
+    },
+    {
+      "urls": [
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/hitman/Hitman.Absolution.-.1.3.1.ipa"
+      ],
+      "patch": {
+        "bundleIdentifier": "com.feralinteractive.hitmanabsolution-ios",
+        "developerName": "IPA Strong",
+        "version": "1.3.1",
+        "versionDate": "2026-12-09T19:20:39.674914+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/hitman/Hitman.Absolution.-.1.3.1.ipa",
+        "size": 1475028946,
+        "versions": [
+          {
+            "version": "1.3.1",
+            "date": "2026-12-09T19:20:39.674914+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/hitman/Hitman.Absolution.-.1.3.1.ipa",
+            "size": 1475028946,
+            "sha256": "aa796ad6b721c00dc07e768969089a547854e0671e336bb116641c04fc9f720d",
+            "buildVersion": "468470.98488.61331",
+            "minOSVersion": "18.0"
+          }
+        ],
+        "sha256": "aa796ad6b721c00dc07e768969089a547854e0671e336bb116641c04fc9f720d",
+        "minOSVersion": "18.0",
+        "name": "Hitman Absolution",
+        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/77/46/9a7746fb-395c-be75-2440-b844e2451f0e/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+        "localizedDescription": "لعبه مدفوعه في ابل ستور",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "screenshotURLs": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1d/53/e0/1d53e029-4b53-f654-7bf3-a481a8a33686/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_1_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/70/a5/3870a542-9e41-8711-6935-bf19129b15df/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_2_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ce/31/f8/ce31f8a8-3748-ab53-cce0-5d1b3937631e/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_3_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/ea/cb/7eeacbb9-72c1-6c5d-05bd-16ec39c47e0f/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_4_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/52/9b/fd529b65-0803-9471-c8c6-ae56a2b17c7a/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_5_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/eb/5c/fa/eb5cfaa9-9adf-da8e-7dd6-644ecada5305/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_6_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/af/2d/2baf2d18-ab31-bc43-a168-44b58b0dc240/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_7_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/15/4e/67154e2f-044f-a27c-d7f2-5c5de6889e94/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_8_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/64/c1/1464c1ef-f5a6-3a46-3137-d39b5bf1db7b/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_9_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8b/f5/5d/8bf55da2-32ef-bda5-e6ad-cafc7533a649/02fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_10_EN.png/320x480bb.jpg"
+        ],
+        "screenshots": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1d/53/e0/1d53e029-4b53-f654-7bf3-a481a8a33686/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_1_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/70/a5/3870a542-9e41-8711-6935-bf19129b15df/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_2_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ce/31/f8/ce31f8a8-3748-ab53-cce0-5d1b3937631e/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_3_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/ea/cb/7eeacbb9-72c1-6c5d-05bd-16ec39c47e0f/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_4_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/52/9b/fd529b65-0803-9471-c8c6-ae56a2b17c7a/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_5_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/eb/5c/fa/eb5cfaa9-9adf-da8e-7dd6-644ecada5305/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_6_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/af/2d/2baf2d18-ab31-bc43-a168-44b58b0dc240/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_7_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/15/4e/67154e2f-044f-a27c-d7f2-5c5de6889e94/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_8_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/64/c1/1464c1ef-f5a6-3a46-3137-d39b5bf1db7b/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_9_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8b/f5/5d/8bf55da2-32ef-bda5-e6ad-cafc7533a649/02fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_10_EN.png/320x480bb.jpg"
+        ],
+        "category": "games",
+        "_category": "Games"
+      },
+      "seed": {
+        "bundleIdentifier": "com.feralinteractive.hitmanabsolution-ios",
+        "developerName": "IPA Strong",
+        "version": "1.3.1",
+        "versionDate": "2026-12-09T19:20:39.674914+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/hitman/Hitman.Absolution.-.1.3.1.ipa",
+        "size": 1475028946,
+        "versions": [
+          {
+            "version": "1.3.1",
+            "date": "2026-12-09T19:20:39.674914+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/hitman/Hitman.Absolution.-.1.3.1.ipa",
+            "size": 1475028946,
+            "sha256": "aa796ad6b721c00dc07e768969089a547854e0671e336bb116641c04fc9f720d",
+            "buildVersion": "468470.98488.61331",
+            "minOSVersion": "18.0"
+          }
+        ],
+        "sha256": "aa796ad6b721c00dc07e768969089a547854e0671e336bb116641c04fc9f720d",
+        "minOSVersion": "18.0",
+        "name": "Hitman Absolution",
+        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/77/46/9a7746fb-395c-be75-2440-b844e2451f0e/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+        "localizedDescription": "لعبه مدفوعه في ابل ستور",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "screenshotURLs": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1d/53/e0/1d53e029-4b53-f654-7bf3-a481a8a33686/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_1_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/70/a5/3870a542-9e41-8711-6935-bf19129b15df/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_2_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ce/31/f8/ce31f8a8-3748-ab53-cce0-5d1b3937631e/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_3_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/ea/cb/7eeacbb9-72c1-6c5d-05bd-16ec39c47e0f/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_4_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/52/9b/fd529b65-0803-9471-c8c6-ae56a2b17c7a/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_5_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/eb/5c/fa/eb5cfaa9-9adf-da8e-7dd6-644ecada5305/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_6_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/af/2d/2baf2d18-ab31-bc43-a168-44b58b0dc240/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_7_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/15/4e/67154e2f-044f-a27c-d7f2-5c5de6889e94/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_8_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/64/c1/1464c1ef-f5a6-3a46-3137-d39b5bf1db7b/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_9_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8b/f5/5d/8bf55da2-32ef-bda5-e6ad-cafc7533a649/02fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_10_EN.png/320x480bb.jpg"
+        ],
+        "screenshots": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1d/53/e0/1d53e029-4b53-f654-7bf3-a481a8a33686/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_1_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/70/a5/3870a542-9e41-8711-6935-bf19129b15df/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_2_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ce/31/f8/ce31f8a8-3748-ab53-cce0-5d1b3937631e/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_3_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/ea/cb/7eeacbb9-72c1-6c5d-05bd-16ec39c47e0f/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_4_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/52/9b/fd529b65-0803-9471-c8c6-ae56a2b17c7a/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_5_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/eb/5c/fa/eb5cfaa9-9adf-da8e-7dd6-644ecada5305/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_6_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/af/2d/2baf2d18-ab31-bc43-a168-44b58b0dc240/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_7_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/15/4e/67154e2f-044f-a27c-d7f2-5c5de6889e94/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_8_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/64/c1/1464c1ef-f5a6-3a46-3137-d39b5bf1db7b/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_9_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8b/f5/5d/8bf55da2-32ef-bda5-e6ad-cafc7533a649/02fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_10_EN.png/320x480bb.jpg"
+        ],
+        "category": "games",
+        "_category": "Games"
+      },
+      "keys": [
+        "26ab0ff8b7ff9efc"
+      ]
     }
   ]
 }
