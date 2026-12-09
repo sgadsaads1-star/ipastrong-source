@@ -1417,6 +1417,118 @@
       "keys": [
         "77233b9612cf19ab"
       ]
+    },
+    {
+      "urls": [
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/stickwar/Stick.War.Saga.-.2026.5.8105.ipa"
+      ],
+      "patch": {
+        "bundleIdentifier": "com.maxgames.stickwar3",
+        "developerName": "IPA Strong",
+        "version": "2026.5.8105",
+        "versionDate": "2026-12-09T19:19:54.965916+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/stickwar/Stick.War.Saga.-.2026.5.8105.ipa",
+        "size": 260269753,
+        "versions": [
+          {
+            "version": "2026.5.8105",
+            "date": "2026-12-09T19:19:54.965916+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/stickwar/Stick.War.Saga.-.2026.5.8105.ipa",
+            "size": 260269753,
+            "sha256": "93d498466ccd621b1df999c179ecd9002cedd760fd2e038f64ee87d19a37d323",
+            "buildVersion": "15",
+            "minOSVersion": "10.0"
+          }
+        ],
+        "sha256": "93d498466ccd621b1df999c179ecd9002cedd760fd2e038f64ee87d19a37d323",
+        "minOSVersion": "10.0",
+        "name": "Stick War: Saga ",
+        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/43/0f/78430f36-f313-538d-9068-b4ece695013a/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
+        "localizedDescription": "Real-Time Multiplayer Strategy\nPVP Matches.\n• Take control of any unit at any time!\n• No “Pay for Power”!\n\nTeam up with friends!\n• 2v2 Matches\n• Add your friends and battle it out!\n\nSingle Player Modes:\n• Huge ever expanding campaign!\n• Practice your strategies vs AI’s\n\nCustom Armies\nBuild your own Battle Decks\n• Collect and unlock from a growing selection of Army types.\n• Add Upgrades to your deck and research powerful army bonuses.\n• Enhancements such as the “Rune of Reanimation”:  will cause any poisoned enemy units to respawn as Zombies! Or as you will know them “Deads!”.\n• Choose from spells such as a giant bubble that blocks incoming projectiles, or “Snow Squall” to freeze entire legions!\n• Generals of each of the major nations are now available to add.  Play as “Prince Atreyos” leader of the Speartons or “Princess Kytchu” bowmaster of the Archidons.\n\nCustomize your Battlefield\n• Custom your troops with unique Skins!\n• Custom Statues! Shiny Gold!\n• Custom voice-lines and Emotes.\n\nLive Replays\n• Watch and share games.\n• Pause, rewind, fast forward replays.\n• Watch games from any of the players' views.\n\nMassive Growing Campaign *In Development for release early 2022*\n• An expansive campaign with multiple chapters being developed\n• Fully animated comic book,  music video style cut scenes.\n\nHuge Storylines and in-depth world:\n• The Order Empire led by King Zarek and brother, Zilaros the Royal Hand,  have finally defeated the Chaos Empire. Together you discover Medusa has…",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "screenshotURLs": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/3d/e2/82/3de282e4-b5c6-b237-14df-2c9fed94a50e/08cfc7d2-60b2-4707-b5df-cd3a3078e88f_0_APP_IPHONE_55_0.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/44/48/5f/44485f37-39ef-99d3-21fb-91474191af23/c16693c5-e8e0-42f5-8151-4d46e4db9381_2208x1242bb-2.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/c4/7b/72/c47b7260-36bb-bad0-60a3-d27bfbc3ab4a/4065495b-3eaf-49c4-8408-500d93dd899f_Army-Preview-1.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/cc/fc/9d/ccfc9d11-1a55-5af7-8bf8-73b4f3b5b3f8/f36b9d20-e087-41c4-b302-97bf95a79881_IMG_5437.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/2d/4a/92/2d4a924b-931f-619d-877a-b1e8620160db/5277a64e-524b-4983-93be-2524c33b240d_Woods-2.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/aa/89/e9/aa89e9ab-c3da-0bb0-a90c-6908031796a0/528447f3-fb32-40d1-a44c-1206da93efc3_Woods-Explosion-1.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/5f/39/7f/5f397f24-28d8-541d-c39d-42437b2ffc87/b0299f40-ed98-4d25-a85a-73635103fede_grass-hills-2.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/a0/bb/82/a0bb8282-1408-f4b8-f648-23bf9c527825/6161241e-0be7-404e-bfc2-3674ea1c8911_grass-hills.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/c9/7a/72/c97a724f-260d-e1bf-fa8a-6dcc77d00216/5a525dc1-c8c2-4897-840a-095010998af6_ice-hills.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/28/6b/69/286b6926-d2f3-646b-77e9-e2f92a7e8110/31752a67-9974-4f14-b5be-5b1494154846_kytchu-1.png/406x228bb.png"
+        ],
+        "screenshots": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/3d/e2/82/3de282e4-b5c6-b237-14df-2c9fed94a50e/08cfc7d2-60b2-4707-b5df-cd3a3078e88f_0_APP_IPHONE_55_0.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/44/48/5f/44485f37-39ef-99d3-21fb-91474191af23/c16693c5-e8e0-42f5-8151-4d46e4db9381_2208x1242bb-2.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/c4/7b/72/c47b7260-36bb-bad0-60a3-d27bfbc3ab4a/4065495b-3eaf-49c4-8408-500d93dd899f_Army-Preview-1.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/cc/fc/9d/ccfc9d11-1a55-5af7-8bf8-73b4f3b5b3f8/f36b9d20-e087-41c4-b302-97bf95a79881_IMG_5437.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/2d/4a/92/2d4a924b-931f-619d-877a-b1e8620160db/5277a64e-524b-4983-93be-2524c33b240d_Woods-2.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/aa/89/e9/aa89e9ab-c3da-0bb0-a90c-6908031796a0/528447f3-fb32-40d1-a44c-1206da93efc3_Woods-Explosion-1.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/5f/39/7f/5f397f24-28d8-541d-c39d-42437b2ffc87/b0299f40-ed98-4d25-a85a-73635103fede_grass-hills-2.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/a0/bb/82/a0bb8282-1408-f4b8-f648-23bf9c527825/6161241e-0be7-404e-bfc2-3674ea1c8911_grass-hills.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/c9/7a/72/c97a724f-260d-e1bf-fa8a-6dcc77d00216/5a525dc1-c8c2-4897-840a-095010998af6_ice-hills.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/28/6b/69/286b6926-d2f3-646b-77e9-e2f92a7e8110/31752a67-9974-4f14-b5be-5b1494154846_kytchu-1.png/406x228bb.png"
+        ],
+        "category": "games",
+        "_category": "Games"
+      },
+      "seed": {
+        "bundleIdentifier": "com.maxgames.stickwar3",
+        "developerName": "IPA Strong",
+        "version": "2026.5.8105",
+        "versionDate": "2026-12-09T19:19:54.965916+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/stickwar/Stick.War.Saga.-.2026.5.8105.ipa",
+        "size": 260269753,
+        "versions": [
+          {
+            "version": "2026.5.8105",
+            "date": "2026-12-09T19:19:54.965916+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/stickwar/Stick.War.Saga.-.2026.5.8105.ipa",
+            "size": 260269753,
+            "sha256": "93d498466ccd621b1df999c179ecd9002cedd760fd2e038f64ee87d19a37d323",
+            "buildVersion": "15",
+            "minOSVersion": "10.0"
+          }
+        ],
+        "sha256": "93d498466ccd621b1df999c179ecd9002cedd760fd2e038f64ee87d19a37d323",
+        "minOSVersion": "10.0",
+        "name": "Stick War: Saga ",
+        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/43/0f/78430f36-f313-538d-9068-b4ece695013a/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
+        "localizedDescription": "Real-Time Multiplayer Strategy\nPVP Matches.\n• Take control of any unit at any time!\n• No “Pay for Power”!\n\nTeam up with friends!\n• 2v2 Matches\n• Add your friends and battle it out!\n\nSingle Player Modes:\n• Huge ever expanding campaign!\n• Practice your strategies vs AI’s\n\nCustom Armies\nBuild your own Battle Decks\n• Collect and unlock from a growing selection of Army types.\n• Add Upgrades to your deck and research powerful army bonuses.\n• Enhancements such as the “Rune of Reanimation”:  will cause any poisoned enemy units to respawn as Zombies! Or as you will know them “Deads!”.\n• Choose from spells such as a giant bubble that blocks incoming projectiles, or “Snow Squall” to freeze entire legions!\n• Generals of each of the major nations are now available to add.  Play as “Prince Atreyos” leader of the Speartons or “Princess Kytchu” bowmaster of the Archidons.\n\nCustomize your Battlefield\n• Custom your troops with unique Skins!\n• Custom Statues! Shiny Gold!\n• Custom voice-lines and Emotes.\n\nLive Replays\n• Watch and share games.\n• Pause, rewind, fast forward replays.\n• Watch games from any of the players' views.\n\nMassive Growing Campaign *In Development for release early 2022*\n• An expansive campaign with multiple chapters being developed\n• Fully animated comic book,  music video style cut scenes.\n\nHuge Storylines and in-depth world:\n• The Order Empire led by King Zarek and brother, Zilaros the Royal Hand,  have finally defeated the Chaos Empire. Together you discover Medusa has…",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "screenshotURLs": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/3d/e2/82/3de282e4-b5c6-b237-14df-2c9fed94a50e/08cfc7d2-60b2-4707-b5df-cd3a3078e88f_0_APP_IPHONE_55_0.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/44/48/5f/44485f37-39ef-99d3-21fb-91474191af23/c16693c5-e8e0-42f5-8151-4d46e4db9381_2208x1242bb-2.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/c4/7b/72/c47b7260-36bb-bad0-60a3-d27bfbc3ab4a/4065495b-3eaf-49c4-8408-500d93dd899f_Army-Preview-1.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/cc/fc/9d/ccfc9d11-1a55-5af7-8bf8-73b4f3b5b3f8/f36b9d20-e087-41c4-b302-97bf95a79881_IMG_5437.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/2d/4a/92/2d4a924b-931f-619d-877a-b1e8620160db/5277a64e-524b-4983-93be-2524c33b240d_Woods-2.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/aa/89/e9/aa89e9ab-c3da-0bb0-a90c-6908031796a0/528447f3-fb32-40d1-a44c-1206da93efc3_Woods-Explosion-1.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/5f/39/7f/5f397f24-28d8-541d-c39d-42437b2ffc87/b0299f40-ed98-4d25-a85a-73635103fede_grass-hills-2.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/a0/bb/82/a0bb8282-1408-f4b8-f648-23bf9c527825/6161241e-0be7-404e-bfc2-3674ea1c8911_grass-hills.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/c9/7a/72/c97a724f-260d-e1bf-fa8a-6dcc77d00216/5a525dc1-c8c2-4897-840a-095010998af6_ice-hills.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/28/6b/69/286b6926-d2f3-646b-77e9-e2f92a7e8110/31752a67-9974-4f14-b5be-5b1494154846_kytchu-1.png/406x228bb.png"
+        ],
+        "screenshots": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/3d/e2/82/3de282e4-b5c6-b237-14df-2c9fed94a50e/08cfc7d2-60b2-4707-b5df-cd3a3078e88f_0_APP_IPHONE_55_0.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/44/48/5f/44485f37-39ef-99d3-21fb-91474191af23/c16693c5-e8e0-42f5-8151-4d46e4db9381_2208x1242bb-2.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/c4/7b/72/c47b7260-36bb-bad0-60a3-d27bfbc3ab4a/4065495b-3eaf-49c4-8408-500d93dd899f_Army-Preview-1.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/cc/fc/9d/ccfc9d11-1a55-5af7-8bf8-73b4f3b5b3f8/f36b9d20-e087-41c4-b302-97bf95a79881_IMG_5437.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/2d/4a/92/2d4a924b-931f-619d-877a-b1e8620160db/5277a64e-524b-4983-93be-2524c33b240d_Woods-2.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/aa/89/e9/aa89e9ab-c3da-0bb0-a90c-6908031796a0/528447f3-fb32-40d1-a44c-1206da93efc3_Woods-Explosion-1.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/5f/39/7f/5f397f24-28d8-541d-c39d-42437b2ffc87/b0299f40-ed98-4d25-a85a-73635103fede_grass-hills-2.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/a0/bb/82/a0bb8282-1408-f4b8-f648-23bf9c527825/6161241e-0be7-404e-bfc2-3674ea1c8911_grass-hills.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/c9/7a/72/c97a724f-260d-e1bf-fa8a-6dcc77d00216/5a525dc1-c8c2-4897-840a-095010998af6_ice-hills.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/28/6b/69/286b6926-d2f3-646b-77e9-e2f92a7e8110/31752a67-9974-4f14-b5be-5b1494154846_kytchu-1.png/406x228bb.png"
+        ],
+        "category": "games",
+        "_category": "Games"
+      },
+      "keys": [
+        "b7e52e22e9191797"
+      ]
     }
   ]
 }
