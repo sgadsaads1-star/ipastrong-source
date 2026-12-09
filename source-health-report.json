@@ -1,8 +1,8 @@
 {
   "checked": 400,
   "outcomes": {
-    "ok": 399,
-    "temporary": 1
+    "ok": 397,
+    "restricted": 3
   },
   "repaired": [],
   "unresolved": [
@@ -23,7 +23,7 @@
       "url": "https://file.ipaomtk.com/case-chase-clicker-csgo-skins/Case-Chase-Clicker-IPAOMTK.COM.ipa"
     }
   ],
-  "date": "2026-12-09T08:02:35.982821+00:00",
+  "date": "2026-12-09T13:54:58.601841+00:00",
   "inputApps": 4965,
   "outputApps": 4965,
   "preservedApps": 52,
