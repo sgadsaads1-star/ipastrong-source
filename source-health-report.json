@@ -1,10 +1,7 @@
 {
   "checked": 400,
   "outcomes": {
-    "ok": 396,
-    "restricted": 2,
-    "temporary": 1,
-    "missing": 1
+    "ok": 400
   },
   "repaired": [],
   "unresolved": [
@@ -25,26 +22,26 @@
       "url": "https://file.ipaomtk.com/case-chase-clicker-csgo-skins/Case-Chase-Clicker-IPAOMTK.COM.ipa"
     }
   ],
-  "date": "2026-12-08T19:21:39.363726+00:00",
-  "inputApps": 4960,
-  "outputApps": 4960,
-  "preservedApps": 48,
+  "date": "2026-12-09T01:34:54.142174+00:00",
+  "inputApps": 4963,
+  "outputApps": 4965,
+  "preservedApps": 52,
   "recoveredPublishedSource": false,
-  "removedApps": 108,
+  "removedApps": 111,
   "catalogPolicy": {
-    "removedApps": 108,
+    "removedApps": 111,
     "removedVersions": 9
   },
   "upstream": {
     "sources": [
       {
         "source": "https://repository.apptesters.org",
-        "apps": 10714,
+        "apps": 10722,
         "error": null
       },
       {
         "source": "https://ipa.cypwn.xyz/cypwn.json",
-        "apps": 210,
+        "apps": 209,
         "error": null
       },
       {
@@ -84,8 +81,8 @@
       },
       {
         "source": "https://ipa.thuthuatjb.com/repo",
-        "apps": 0,
-        "error": "IncompleteRead(7438336 bytes read)"
+        "apps": 10495,
+        "error": null
       },
       {
         "source": "https://repo.ethsign.fyi",
@@ -198,9 +195,9 @@
         "error": null
       }
     ],
-    "inputRecords": 15037,
-    "outputApps": 5092,
-    "rejectedRecords": 190
+    "inputRecords": 25381,
+    "outputApps": 5809,
+    "rejectedRecords": 209
   },
   "deduplication": {
     "removedApps": 42,
@@ -501,11 +498,11 @@
       }
     ],
     "mirrors": {
-      "removedMirrors": 1
+      "removedMirrors": 711
     }
   },
   "blockedFamilies": {
-    "removedApps": 33,
+    "removedApps": 36,
     "strippedCredits": 0
   },
   "catalogLimit": {
