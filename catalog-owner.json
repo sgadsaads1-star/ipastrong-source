@@ -1641,6 +1641,110 @@
       "keys": [
         "26ab0ff8b7ff9efc"
       ]
+    },
+    {
+      "urls": [
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/gardenspace/Gardenscapes.-.10.1.0.ipa"
+      ],
+      "patch": {
+        "bundleIdentifier": "com.playrix.gardenscapes-m3-ios",
+        "developerName": "IPA Strong",
+        "version": "10.1.0",
+        "versionDate": "2026-12-09T19:22:25.164517+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/gardenspace/Gardenscapes.-.10.1.0.ipa",
+        "size": 196753249,
+        "versions": [
+          {
+            "version": "10.1.0",
+            "date": "2026-12-09T19:22:25.164517+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/gardenspace/Gardenscapes.-.10.1.0.ipa",
+            "size": 196753249,
+            "sha256": "87292e0b653dbb907ba59794be19129468e25bb7efc7946e5d2e72464a11ddba",
+            "buildVersion": "10.1.0",
+            "minOSVersion": "10.0"
+          }
+        ],
+        "sha256": "87292e0b653dbb907ba59794be19129468e25bb7efc7946e5d2e72464a11ddba",
+        "minOSVersion": "10.0",
+        "name": "Gardenscapes ",
+        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/d2/72/bcd272aa-ed0c-40fc-db04-83064a4fb8bf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+        "localizedDescription": "Welcome to Gardenscapes, the first game from the Playrix Scapes™ series! Make match-3 combinations and bring coziness and beauty to every corner of your garden.\n\nSolve fun puzzles, restore and explore new areas of the garden, and meet new friends in every chapter of the exciting storyline. Austin the butler is ready to welcome you to a world of incredible adventures!\n\nGame Features:\n● Gameplay loved by millions of players! Make match-3 combinations and decorate your garden while enjoying an entertaining story!\n● Over 16,000 captivating levels with explosive power-ups, useful boosters, and cool elements.\n● Exciting events! Embark on fascinating Expeditions, compete against other players in different challenges, and win awesome prizes!\n● One-of-a-kind garden areas with unique layouts, from fountain ensembles to island landscapes.\n● Loads of fun characters: meet Austin's friends and neighbors!\n● Adorable pets that will become your faithful companions!\n\nPlay with your Facebook and Game Center friends, or make new friends in the game community!\n\nGardenscapes is free to play, but some in-game elements (including randomized items) can be purchased for real money. If you don't want to take advantage of this option, simply turn it off in your device's Restrictions menu.\n\nA Wi-Fi or internet connection is not required to play.\n *An internet connection is required to access competitions and additional features.\n\nDo you like Gardenscapes? Follow us!\nFacebook:…",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "screenshotURLs": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/97/8a/da978ade-81de-4498-d677-83e3055df51b/1284x2778_gs_aso_screenshot134_en_v1_p1_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/0c/80/d30c808a-2c7b-c22b-68ca-a9aeb147bd51/1284x2778_gs_aso_screenshot134_en_v1_p2_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/61/52/c061525d-a61f-1c1d-b2ab-a738930a48a7/1284x2778_gs_aso_screenshot134_en_v1_p3_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/97/f7/5697f7d3-ac74-46ab-f352-8d089794aa07/1284x2778_gs_aso_screenshot134_en_v1_p4_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d7/29/c7/d729c7e0-f39f-f1a2-3ee9-b35adf27d843/1284x2778_gs_aso_screenshot134_en_v1_p5_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2d/6c/ba/2d6cbac5-a98c-a7ff-eb41-8be50ce2db5e/1284x2778_gs_aso_screenshot134_en_v1_p6_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a0/a5/58/a0a55805-7652-a64c-6ae9-f25e82685cd0/1284x2778_gs_aso_screenshot134_en_v1_p7_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/96/fa/6c96fa8b-b834-4afd-50e1-0b3a2033d1ef/1284x2778_gs_aso_screenshot134_en_v1_p8_as.png/320x480bb.jpg"
+        ],
+        "screenshots": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/97/8a/da978ade-81de-4498-d677-83e3055df51b/1284x2778_gs_aso_screenshot134_en_v1_p1_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/0c/80/d30c808a-2c7b-c22b-68ca-a9aeb147bd51/1284x2778_gs_aso_screenshot134_en_v1_p2_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/61/52/c061525d-a61f-1c1d-b2ab-a738930a48a7/1284x2778_gs_aso_screenshot134_en_v1_p3_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/97/f7/5697f7d3-ac74-46ab-f352-8d089794aa07/1284x2778_gs_aso_screenshot134_en_v1_p4_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d7/29/c7/d729c7e0-f39f-f1a2-3ee9-b35adf27d843/1284x2778_gs_aso_screenshot134_en_v1_p5_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2d/6c/ba/2d6cbac5-a98c-a7ff-eb41-8be50ce2db5e/1284x2778_gs_aso_screenshot134_en_v1_p6_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a0/a5/58/a0a55805-7652-a64c-6ae9-f25e82685cd0/1284x2778_gs_aso_screenshot134_en_v1_p7_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/96/fa/6c96fa8b-b834-4afd-50e1-0b3a2033d1ef/1284x2778_gs_aso_screenshot134_en_v1_p8_as.png/320x480bb.jpg"
+        ],
+        "category": "games",
+        "_category": "Games"
+      },
+      "seed": {
+        "bundleIdentifier": "com.playrix.gardenscapes-m3-ios",
+        "developerName": "IPA Strong",
+        "version": "10.1.0",
+        "versionDate": "2026-12-09T19:22:25.164517+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/gardenspace/Gardenscapes.-.10.1.0.ipa",
+        "size": 196753249,
+        "versions": [
+          {
+            "version": "10.1.0",
+            "date": "2026-12-09T19:22:25.164517+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/gardenspace/Gardenscapes.-.10.1.0.ipa",
+            "size": 196753249,
+            "sha256": "87292e0b653dbb907ba59794be19129468e25bb7efc7946e5d2e72464a11ddba",
+            "buildVersion": "10.1.0",
+            "minOSVersion": "10.0"
+          }
+        ],
+        "sha256": "87292e0b653dbb907ba59794be19129468e25bb7efc7946e5d2e72464a11ddba",
+        "minOSVersion": "10.0",
+        "name": "Gardenscapes ",
+        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/d2/72/bcd272aa-ed0c-40fc-db04-83064a4fb8bf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+        "localizedDescription": "Welcome to Gardenscapes, the first game from the Playrix Scapes™ series! Make match-3 combinations and bring coziness and beauty to every corner of your garden.\n\nSolve fun puzzles, restore and explore new areas of the garden, and meet new friends in every chapter of the exciting storyline. Austin the butler is ready to welcome you to a world of incredible adventures!\n\nGame Features:\n● Gameplay loved by millions of players! Make match-3 combinations and decorate your garden while enjoying an entertaining story!\n● Over 16,000 captivating levels with explosive power-ups, useful boosters, and cool elements.\n● Exciting events! Embark on fascinating Expeditions, compete against other players in different challenges, and win awesome prizes!\n● One-of-a-kind garden areas with unique layouts, from fountain ensembles to island landscapes.\n● Loads of fun characters: meet Austin's friends and neighbors!\n● Adorable pets that will become your faithful companions!\n\nPlay with your Facebook and Game Center friends, or make new friends in the game community!\n\nGardenscapes is free to play, but some in-game elements (including randomized items) can be purchased for real money. If you don't want to take advantage of this option, simply turn it off in your device's Restrictions menu.\n\nA Wi-Fi or internet connection is not required to play.\n *An internet connection is required to access competitions and additional features.\n\nDo you like Gardenscapes? Follow us!\nFacebook:…",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "screenshotURLs": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/97/8a/da978ade-81de-4498-d677-83e3055df51b/1284x2778_gs_aso_screenshot134_en_v1_p1_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/0c/80/d30c808a-2c7b-c22b-68ca-a9aeb147bd51/1284x2778_gs_aso_screenshot134_en_v1_p2_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/61/52/c061525d-a61f-1c1d-b2ab-a738930a48a7/1284x2778_gs_aso_screenshot134_en_v1_p3_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/97/f7/5697f7d3-ac74-46ab-f352-8d089794aa07/1284x2778_gs_aso_screenshot134_en_v1_p4_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d7/29/c7/d729c7e0-f39f-f1a2-3ee9-b35adf27d843/1284x2778_gs_aso_screenshot134_en_v1_p5_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2d/6c/ba/2d6cbac5-a98c-a7ff-eb41-8be50ce2db5e/1284x2778_gs_aso_screenshot134_en_v1_p6_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a0/a5/58/a0a55805-7652-a64c-6ae9-f25e82685cd0/1284x2778_gs_aso_screenshot134_en_v1_p7_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/96/fa/6c96fa8b-b834-4afd-50e1-0b3a2033d1ef/1284x2778_gs_aso_screenshot134_en_v1_p8_as.png/320x480bb.jpg"
+        ],
+        "screenshots": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/97/8a/da978ade-81de-4498-d677-83e3055df51b/1284x2778_gs_aso_screenshot134_en_v1_p1_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/0c/80/d30c808a-2c7b-c22b-68ca-a9aeb147bd51/1284x2778_gs_aso_screenshot134_en_v1_p2_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/61/52/c061525d-a61f-1c1d-b2ab-a738930a48a7/1284x2778_gs_aso_screenshot134_en_v1_p3_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/97/f7/5697f7d3-ac74-46ab-f352-8d089794aa07/1284x2778_gs_aso_screenshot134_en_v1_p4_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d7/29/c7/d729c7e0-f39f-f1a2-3ee9-b35adf27d843/1284x2778_gs_aso_screenshot134_en_v1_p5_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2d/6c/ba/2d6cbac5-a98c-a7ff-eb41-8be50ce2db5e/1284x2778_gs_aso_screenshot134_en_v1_p6_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a0/a5/58/a0a55805-7652-a64c-6ae9-f25e82685cd0/1284x2778_gs_aso_screenshot134_en_v1_p7_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/96/fa/6c96fa8b-b834-4afd-50e1-0b3a2033d1ef/1284x2778_gs_aso_screenshot134_en_v1_p8_as.png/320x480bb.jpg"
+        ],
+        "category": "games",
+        "_category": "Games"
+      },
+      "keys": [
+        "a6f71985aa7f0fb4"
+      ]
     }
   ]
 }
