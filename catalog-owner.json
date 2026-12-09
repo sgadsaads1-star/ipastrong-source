@@ -1168,90 +1168,6 @@
     },
     {
       "urls": [
-        "https://github.com/sgadsaads1-star/ipa-link/releases/download/gta4/Theft4-0.3.2-Arabic.ipa"
-      ],
-      "patch": {
-        "bundleIdentifier": "com.lukebrosious.theft4",
-        "developerName": "IPA Strong",
-        "version": "0.3.2",
-        "versionDate": "2026-12-08T22:25:46.932008+00:00",
-        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/gta4/Theft4-0.3.2-Arabic.ipa",
-        "size": 51696841,
-        "versions": [
-          {
-            "version": "0.3.2",
-            "date": "2026-12-08T22:25:46.932008+00:00",
-            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/gta4/Theft4-0.3.2-Arabic.ipa",
-            "size": 51696841,
-            "sha256": "920414a08d7e5302bde7d3a031a40b9db880390e88e409ccdb5a6d683e3add1c",
-            "buildVersion": "144",
-            "minOSVersion": "26.0"
-          }
-        ],
-        "sha256": "920414a08d7e5302bde7d3a031a40b9db880390e88e409ccdb5a6d683e3add1c",
-        "minOSVersion": "26.0",
-        "name": "GTA IV عربي",
-        "iconURL": "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/gta4-theft4/icon.png",
-        "localizedDescription": "GTA IV على الآيفون والآيباد بواجهة عربية كاملة 🇮🇶\n\nبورت أصلي (ARM64) مو محاكي، مبني على مشروع Theft4 المفتوح المصدر.\n\n✅ المشغّل والإعدادات والمودات وشاشات التجهيز كلها بالعربي\n✅ مودات: وضع الخلود، ذخيرة لا نهائية، نسبة عرض كاملة للشاشة، دورة وقت مخصصة\n✅ إعدادات رسوميات: الدقة، FSR، الظلال، مسافة الرسم، الانعكاسات\n✅ يدعم أزرار اللمس ويد التحكم\n\n⚠️ مهم: التطبيق ما بيه ملفات اللعبة. تحتاج نسختك الأصلية من GTA IV للـ Xbox 360 (مفكوكة) مع ملف التحديث TU8.\n\n📥 طريقة التشغيل:\n1- ثبّت التطبيق وافتحه مرة\n2- انسخ محتويات اللعبة إلى: الملفات ← على الـ iPhone ← Theft4 ← game\n3- افتح التطبيق، اضغط فحص، وبعدين اختار ملف التحديث TU8\n4- بأول مرة ممكن يجهّز الخامات (ياخذ وقت ومساحة ~2.4 غيغا)\n5- العب\n\n📱 يحتاج iOS 26 أو أحدث، وينصح بجهاز A16 / M1 فما فوق\n\nالبورت: KoreanSeats1/Theft4 (GPL-3.0)\nالتعريب: IPA Strong",
-        "_sourceURL": "local",
-        "_addedFromLink": true,
-        "subtitle": "واجهة عربية • تحتاج نسختك الأصلية",
-        "screenshotURLs": [
-          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/gta4-theft4/s1.jpg",
-          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/gta4-theft4/s2.jpg",
-          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/gta4-theft4/s3.jpg"
-        ],
-        "screenshots": [
-          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/gta4-theft4/s1.jpg",
-          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/gta4-theft4/s2.jpg",
-          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/gta4-theft4/s3.jpg"
-        ],
-        "category": "games"
-      },
-      "seed": {
-        "bundleIdentifier": "com.lukebrosious.theft4",
-        "developerName": "IPA Strong",
-        "version": "0.3.2",
-        "versionDate": "2026-12-08T22:25:46.932008+00:00",
-        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/gta4/Theft4-0.3.2-Arabic.ipa",
-        "size": 51696841,
-        "versions": [
-          {
-            "version": "0.3.2",
-            "date": "2026-12-08T22:25:46.932008+00:00",
-            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/gta4/Theft4-0.3.2-Arabic.ipa",
-            "size": 51696841,
-            "sha256": "920414a08d7e5302bde7d3a031a40b9db880390e88e409ccdb5a6d683e3add1c",
-            "buildVersion": "144",
-            "minOSVersion": "26.0"
-          }
-        ],
-        "sha256": "920414a08d7e5302bde7d3a031a40b9db880390e88e409ccdb5a6d683e3add1c",
-        "minOSVersion": "26.0",
-        "name": "GTA IV عربي",
-        "iconURL": "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/gta4-theft4/icon.png",
-        "localizedDescription": "GTA IV على الآيفون والآيباد بواجهة عربية كاملة 🇮🇶\n\nبورت أصلي (ARM64) مو محاكي، مبني على مشروع Theft4 المفتوح المصدر.\n\n✅ المشغّل والإعدادات والمودات وشاشات التجهيز كلها بالعربي\n✅ مودات: وضع الخلود، ذخيرة لا نهائية، نسبة عرض كاملة للشاشة، دورة وقت مخصصة\n✅ إعدادات رسوميات: الدقة، FSR، الظلال، مسافة الرسم، الانعكاسات\n✅ يدعم أزرار اللمس ويد التحكم\n\n⚠️ مهم: التطبيق ما بيه ملفات اللعبة. تحتاج نسختك الأصلية من GTA IV للـ Xbox 360 (مفكوكة) مع ملف التحديث TU8.\n\n📥 طريقة التشغيل:\n1- ثبّت التطبيق وافتحه مرة\n2- انسخ محتويات اللعبة إلى: الملفات ← على الـ iPhone ← Theft4 ← game\n3- افتح التطبيق، اضغط فحص، وبعدين اختار ملف التحديث TU8\n4- بأول مرة ممكن يجهّز الخامات (ياخذ وقت ومساحة ~2.4 غيغا)\n5- العب\n\n📱 يحتاج iOS 26 أو أحدث، وينصح بجهاز A16 / M1 فما فوق\n\nالبورت: KoreanSeats1/Theft4 (GPL-3.0)\nالتعريب: IPA Strong",
-        "_sourceURL": "local",
-        "_addedFromLink": true,
-        "subtitle": "واجهة عربية • تحتاج نسختك الأصلية",
-        "screenshotURLs": [
-          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/gta4-theft4/s1.jpg",
-          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/gta4-theft4/s2.jpg",
-          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/gta4-theft4/s3.jpg"
-        ],
-        "screenshots": [
-          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/gta4-theft4/s1.jpg",
-          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/gta4-theft4/s2.jpg",
-          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/gta4-theft4/s3.jpg"
-        ],
-        "category": "games"
-      },
-      "keys": [
-        "3485bbef35ef55e3"
-      ]
-    },
-    {
-      "urls": [
         "https://github.com/sgadsaads1-star/ipa-link/releases/download/mafia/MafiaII-Arabic.ipa",
         "https://github.com/sgadsaads1-star/ipa-link/releases/download/mafia/MafiaII-Arabic-v3.ipa",
         "https://github.com/sgadsaads1-star/ipa-link/releases/download/mafia/MafiaII-Arabic-v4.ipa",
@@ -1348,6 +1264,53 @@
         "db33218be76e1840",
         "ae83fc0b1e06d212"
       ]
+    },
+    {
+      "keys": [
+        "3485bbef35ef55e3"
+      ],
+      "urls": [
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/gta4/Theft4-0.3.2-Arabic.ipa"
+      ],
+      "deleted": true,
+      "seed": {
+        "bundleIdentifier": "com.lukebrosious.theft4",
+        "developerName": "IPA Strong",
+        "version": "0.3.2",
+        "versionDate": "2026-12-08T22:25:46.932008+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/gta4/Theft4-0.3.2-Arabic.ipa",
+        "size": 51696841,
+        "versions": [
+          {
+            "version": "0.3.2",
+            "date": "2026-12-08T22:25:46.932008+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/gta4/Theft4-0.3.2-Arabic.ipa",
+            "size": 51696841,
+            "sha256": "920414a08d7e5302bde7d3a031a40b9db880390e88e409ccdb5a6d683e3add1c",
+            "buildVersion": "144",
+            "minOSVersion": "26.0"
+          }
+        ],
+        "sha256": "920414a08d7e5302bde7d3a031a40b9db880390e88e409ccdb5a6d683e3add1c",
+        "minOSVersion": "26.0",
+        "name": "GTA IV عربي",
+        "iconURL": "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/gta4-theft4/icon.png",
+        "localizedDescription": "GTA IV على الآيفون والآيباد بواجهة عربية كاملة 🇮🇶\n\nبورت أصلي (ARM64) مو محاكي، مبني على مشروع Theft4 المفتوح المصدر.\n\n✅ المشغّل والإعدادات والمودات وشاشات التجهيز كلها بالعربي\n✅ مودات: وضع الخلود، ذخيرة لا نهائية، نسبة عرض كاملة للشاشة، دورة وقت مخصصة\n✅ إعدادات رسوميات: الدقة، FSR، الظلال، مسافة الرسم، الانعكاسات\n✅ يدعم أزرار اللمس ويد التحكم\n\n⚠️ مهم: التطبيق ما بيه ملفات اللعبة. تحتاج نسختك الأصلية من GTA IV للـ Xbox 360 (مفكوكة) مع ملف التحديث TU8.\n\n📥 طريقة التشغيل:\n1- ثبّت التطبيق وافتحه مرة\n2- انسخ محتويات اللعبة إلى: الملفات ← على الـ iPhone ← Theft4 ← game\n3- افتح التطبيق، اضغط فحص، وبعدين اختار ملف التحديث TU8\n4- بأول مرة ممكن يجهّز الخامات (ياخذ وقت ومساحة ~2.4 غيغا)\n5- العب\n\n📱 يحتاج iOS 26 أو أحدث، وينصح بجهاز A16 / M1 فما فوق\n\nالبورت: KoreanSeats1/Theft4 (GPL-3.0)\nالتعريب: IPA Strong",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "subtitle": "واجهة عربية • تحتاج نسختك الأصلية",
+        "screenshotURLs": [
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/gta4-theft4/s1.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/gta4-theft4/s2.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/gta4-theft4/s3.jpg"
+        ],
+        "screenshots": [
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/gta4-theft4/s1.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/gta4-theft4/s2.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/gta4-theft4/s3.jpg"
+        ],
+        "category": "games"
+      }
     }
   ]
 }
