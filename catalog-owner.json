@@ -1256,27 +1256,28 @@
         "https://github.com/sgadsaads1-star/ipa-link/releases/download/mafia/MafiaII-Arabic-v3.ipa",
         "https://github.com/sgadsaads1-star/ipa-link/releases/download/mafia/MafiaII-Arabic-v4.ipa",
         "https://github.com/sgadsaads1-star/ipa-link/releases/download/mafia/MafiaII-Arabic-v5.ipa",
-        "https://github.com/sgadsaads1-star/ipa-link/releases/download/mafia/MafiaII-Arabic-v6.ipa"
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/mafia/MafiaII-Arabic-v6.ipa",
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/mafia/MafiaII-Arabic-v7.ipa"
       ],
       "patch": {
         "bundleIdentifier": "com.dedsec.mafia2",
         "developerName": "IPA Strong",
         "version": "1.2.16",
-        "versionDate": "2026-12-08T23:12:55.789915+00:00",
-        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/mafia/MafiaII-Arabic-v6.ipa",
-        "size": 51323190,
+        "versionDate": "2026-12-09T00:36:03.581748+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/mafia/MafiaII-Arabic-v7.ipa",
+        "size": 51323647,
         "versions": [
           {
             "version": "1.2.16",
-            "date": "2026-12-08T23:12:55.789915+00:00",
-            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/mafia/MafiaII-Arabic-v6.ipa",
-            "size": 51323190,
-            "sha256": "9e11362ad31da660e8e5aacd3157c01fc14b8c4ebe7449f252ee1d37f6a2a985",
+            "date": "2026-12-09T00:36:03.581748+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/mafia/MafiaII-Arabic-v7.ipa",
+            "size": 51323647,
+            "sha256": "decbf3f9f20a8d2938129c48b7b938b5eda5de8240c2dd8af747cdfb1e1f59a8",
             "buildVersion": "136",
             "minOSVersion": "17.0"
           }
         ],
-        "sha256": "9e11362ad31da660e8e5aacd3157c01fc14b8c4ebe7449f252ee1d37f6a2a985",
+        "sha256": "decbf3f9f20a8d2938129c48b7b938b5eda5de8240c2dd8af747cdfb1e1f59a8",
         "minOSVersion": "17.0",
         "name": "Mafia II عربي",
         "iconURL": "https://raw.githubusercontent.com/sgadsaads1-star/ipastrong-source/claude/cool-edison-b7cx6m/assets/apps/mafia-ii/icon.png",
@@ -1344,7 +1345,8 @@
         "8a670d232a61e4cc",
         "13230091dc716927",
         "e02fe4547c5a7070",
-        "db33218be76e1840"
+        "db33218be76e1840",
+        "ae83fc0b1e06d212"
       ]
     }
   ]
