@@ -11,10 +11,12 @@ static NSString *const kTitle        = @"أهلاً وسهلاً بك 👋";
 static NSString *const kMessage      = @"هذا التطبيق مقدّم لك من IPA Strong.\nانضم لقناتنا حتى يوصلك كل جديد من التطبيقات والتحديثات.";
 static NSString *const kHideKey      = @"com.ipastrong.welcome.hide";
 static NSTimeInterval const kDelay   = 1.2;
+static NSTimeInterval const kAutoClose = 15.0;  // تختفي وحدها بعد هالمدة حتى لو محد ضغط
 
 static UIWindow *gWindow;
 static UIWindow *gPreviousKey;
 static BOOL gShown;
+static BOOL gClosing;   // يمنع الإغلاق المزدوج (ضغط + مؤقّت)
 
 static UIColor *IPSColor(uint32_t hex, CGFloat a) {
     return [UIColor colorWithRed:((hex >> 16) & 0xFF) / 255.0 green:((hex >> 8) & 0xFF) / 255.0 blue:(hex & 0xFF) / 255.0 alpha:a];
@@ -294,6 +296,12 @@ static UIView *IPSAvatar(UIImage *image, NSString *letter, CGFloat size) {
         self.card.alpha = 1;
         self.card.transform = CGAffineTransformIdentity;
     } completion:nil];
+
+    // إغلاق تلقائي بعد kAutoClose حتى لو المستخدم ما ضغط شي (مثلاً الأزرار ما تستجيب بلعبة معيّنة).
+    __weak typeof(self) weakSelf = self;
+    dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(kAutoClose * NSEC_PER_SEC)), dispatch_get_main_queue(), ^{
+        if (weakSelf && gWindow && !gClosing) [weakSelf closeTapped];
+    });
 }
 
 - (UIStatusBarStyle)preferredStatusBarStyle { return UIStatusBarStyleLightContent; }
@@ -303,6 +311,8 @@ static UIView *IPSAvatar(UIImage *image, NSString *letter, CGFloat size) {
 - (void)joinTapped { IPSOpenTelegram(kChannelUser); }
 
 - (void)closeTapped {
+    if (gClosing) return;
+    gClosing = YES;
     if (self.hideSwitch.isOn) {
         [NSUserDefaults.standardUserDefaults setBool:YES forKey:kHideKey];
         [NSUserDefaults.standardUserDefaults synchronize];
@@ -336,6 +346,7 @@ static UIWindowScene *IPSActiveScene(void) API_AVAILABLE(ios(13.0)) {
 static void IPSShowWelcome(void) {
     if (gShown || gWindow) return;
     if ([NSUserDefaults.standardUserDefaults boolForKey:kHideKey]) { gShown = YES; return; }
+    gClosing = NO;
 
     UIWindow *window = nil;
     if (@available(iOS 13.0, *)) {
