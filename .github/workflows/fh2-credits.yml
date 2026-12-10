@@ -14,6 +14,10 @@ on:
         description: "تاق الريليس اللي ينرفع له الناتج (فاضي = بس artifact)"
         required: false
         default: "FH2-IPAStrong"
+      source_ref:
+        description: "الفرع اللي فيه كود الحقوق (المصدر)"
+        required: true
+        default: "claude/dazzling-gauss-sa1su2"
 
 permissions:
   contents: write
@@ -23,6 +27,8 @@ jobs:
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.inputs.source_ref }}
       - name: بناء IPAStrongCredits.dylib
         run: |
           chmod +x tweaks/credits/build.sh
@@ -39,6 +45,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.inputs.source_ref }}
       - uses: actions/download-artifact@v4
         with:
           name: IPAStrongCredits-dylib
