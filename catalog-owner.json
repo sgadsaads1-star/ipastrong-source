@@ -1637,6 +1637,94 @@
       "keys": [
         "3d9312ce36cdb8f8"
       ]
+    },
+    {
+      "urls": [
+        "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/cod4/COD4iOS-1.0.5-build18-unsigned.ipa"
+      ],
+      "patch": {
+        "bundleIdentifier": "com.devz.cod4ios",
+        "developerName": "IPA Strong",
+        "version": "1.0.5",
+        "versionDate": "2026-12-10T23:11:12.259016+00:00",
+        "downloadURL": "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/cod4/COD4iOS-1.0.5-build18-unsigned.ipa",
+        "size": 9771116,
+        "versions": [
+          {
+            "version": "1.0.5",
+            "date": "2026-12-10T23:11:12.259016+00:00",
+            "downloadURL": "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/cod4/COD4iOS-1.0.5-build18-unsigned.ipa",
+            "size": 9771116,
+            "sha256": "7ebed5f5cbfcc4869c699bf3a4ff53c3dedbcb7ef82e3756ca5b3071069f2429",
+            "buildVersion": "18",
+            "minOSVersion": "17.0"
+          }
+        ],
+        "sha256": "7ebed5f5cbfcc4869c699bf3a4ff53c3dedbcb7ef82e3756ca5b3071069f2429",
+        "minOSVersion": "17.0",
+        "name": "كول أوف ديوتي 4",
+        "iconURL": "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/cod4/icon.png",
+        "localizedDescription": "كول أوف ديوتي 4: مودرن وورفير — بورت آيفون مبني على محرّك Kisak مفتوح المصدر. تلعب الحملة كاملة بجرافيك وتحكّم على الآيفون، مع دعم ذراع التحكم. يتطلّب ملفات لعبتك الأصلية اللي تملكها قانونياً.",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "subtitle": "مودرن وورفير — بورت آيفون",
+        "screenshotURLs": [
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/cod4/shots/shot1.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/cod4/shots/shot2.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/cod4/shots/shot3.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/cod4/shots/shot4.jpg"
+        ],
+        "screenshots": [
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/cod4/shots/shot1.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/cod4/shots/shot2.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/cod4/shots/shot3.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/cod4/shots/shot4.jpg"
+        ],
+        "category": "games"
+      },
+      "seed": {
+        "bundleIdentifier": "com.devz.cod4ios",
+        "developerName": "IPA Strong",
+        "version": "1.0.5",
+        "versionDate": "2026-12-10T23:11:12.259016+00:00",
+        "downloadURL": "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/cod4/COD4iOS-1.0.5-build18-unsigned.ipa",
+        "size": 9771116,
+        "versions": [
+          {
+            "version": "1.0.5",
+            "date": "2026-12-10T23:11:12.259016+00:00",
+            "downloadURL": "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/cod4/COD4iOS-1.0.5-build18-unsigned.ipa",
+            "size": 9771116,
+            "sha256": "7ebed5f5cbfcc4869c699bf3a4ff53c3dedbcb7ef82e3756ca5b3071069f2429",
+            "buildVersion": "18",
+            "minOSVersion": "17.0"
+          }
+        ],
+        "sha256": "7ebed5f5cbfcc4869c699bf3a4ff53c3dedbcb7ef82e3756ca5b3071069f2429",
+        "minOSVersion": "17.0",
+        "name": "كول أوف ديوتي 4",
+        "iconURL": "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/cod4/icon.png",
+        "localizedDescription": "كول أوف ديوتي 4: مودرن وورفير — بورت آيفون مبني على محرّك Kisak مفتوح المصدر. تلعب الحملة كاملة بجرافيك وتحكّم على الآيفون، مع دعم ذراع التحكم. يتطلّب ملفات لعبتك الأصلية اللي تملكها قانونياً.",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "subtitle": "مودرن وورفير — بورت آيفون",
+        "screenshotURLs": [
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/cod4/shots/shot1.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/cod4/shots/shot2.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/cod4/shots/shot3.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/cod4/shots/shot4.jpg"
+        ],
+        "screenshots": [
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/cod4/shots/shot1.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/cod4/shots/shot2.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/cod4/shots/shot3.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/cod4/shots/shot4.jpg"
+        ],
+        "category": "games"
+      },
+      "keys": [
+        "ad8ff4a2aba35b3b"
+      ]
     }
   ]
 }
