@@ -88,21 +88,25 @@ def patch_plist(info: dict) -> dict:
     return info
 
 
-def build(ipa_in, dylib, ipa_out):
+def build(ipa_in, dylib, ipa_out, inject_dylib=True):
     text = {k: v for k, v in IDENTITY.items()}
     credits = CREDITS_TEXT.format(**text).encode("utf-8")
     toml_hdr = TOML_HEADER.format(**text).encode("utf-8")
 
     # (5)+(4) حقن المكتبة غير-weak، واسم المكتبة يحمل الهوية فينكتب داخل الملف التنفيذي.
     #         (مسار التحميل = @executable_path/Frameworks/IPAStrongCredits.dylib)
-    tmp = ipa_out + ".inj"
-    r = II.inject(ipa_in, dylib, tmp, DYLIB_NAME, weak=False)
-    if r.get("alreadyInjected"):
-        # نحقن بنفس الملف ما يعيد أمر التحميل؛ نكمل التعديلات على الناتج.
-        pass
+    # وضع no-dylib: ما نحقن شي، بس نكتب الحقوق داخل الملفات (plist + CREDITS + toml).
+    if inject_dylib:
+        tmp = ipa_out + ".inj"
+        r = II.inject(ipa_in, dylib, tmp, DYLIB_NAME, weak=False)
+        src = tmp
+    else:
+        tmp = None
+        r = {"app": None, "loadPath": None, "alreadyInjected": None}
+        src = ipa_in
 
-    # الآن نعدّل Info.plist و toml و نضيف CREDITS داخل IPA المحقون، بإعادة بناء الـ zip.
-    with open(tmp, "rb") as f:
+    # نعدّل Info.plist و toml و نضيف CREDITS، بإعادة بناء الـ zip.
+    with open(src, "rb") as f:
         entries, _ = II.read_central(f)
         app_dir, exe_entry, info = II.find_app(entries, f)
 
@@ -154,12 +158,15 @@ def build(ipa_in, dylib, ipa_out):
             else:
                 out.write(II.struct.pack('<4sHHHHIIH', b'PK\x05\x06', 0, 0, n, n, cd_size, cd_off, 0))
         os.replace(out_tmp, ipa_out)
-    os.remove(tmp)
+    if tmp:
+        os.remove(tmp)
 
     r.update({
+        "mode": "dylib" if inject_dylib else "credits-only (no dylib)",
         "size": os.path.getsize(ipa_out),
         "sha256": II.sha256_file(ipa_out),
-        "hardLinked": True,
+        "dylibInjected": inject_dylib,
+        "hardLinked": inject_dylib,
         "plistCopyright": info["NSHumanReadableCopyright"],
         "creditsFiles": credits_names,
         "tomlHeader": new_toml is not None,
@@ -170,11 +177,15 @@ def build(ipa_in, dylib, ipa_out):
 def main(argv=None):
     ap = argparse.ArgumentParser(description="حزمة حقوق IPA Strong لملف IPA")
     ap.add_argument("--ipa", required=True)
-    ap.add_argument("--dylib", required=True)
+    ap.add_argument("--dylib", help="مطلوب إلا مع --no-dylib")
     ap.add_argument("--out", required=True)
+    ap.add_argument("--no-dylib", action="store_true",
+                    help="بدون أي حقن: بس الحقوق داخل الملفات (Info.plist + CREDITS + toml)")
     a = ap.parse_args(argv)
+    if not a.no_dylib and not a.dylib:
+        ap.error("--dylib مطلوب (أو استخدم --no-dylib)")
     try:
-        r = build(a.ipa, a.dylib, a.out)
+        r = build(a.ipa, a.dylib, a.out, inject_dylib=not a.no_dylib)
     except II.InjectError as e:
         print("فشل:", e, file=sys.stderr)
         return 2
