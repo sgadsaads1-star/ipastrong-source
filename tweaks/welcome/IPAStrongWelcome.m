@@ -22,6 +22,16 @@ static UIColor *IPSColor(uint32_t hex, CGFloat a) {
     return [UIColor colorWithRed:((hex >> 16) & 0xFF) / 255.0 green:((hex >> 8) & 0xFF) / 255.0 blue:(hex & 0xFF) / 255.0 alpha:a];
 }
 
+// أرقام عربية للعدّاد التنازلي
+static NSString *IPSArabicNum(NSInteger n) {
+    static NSString *const d[10] = {@"٠",@"١",@"٢",@"٣",@"٤",@"٥",@"٦",@"٧",@"٨",@"٩"};
+    if (n < 0) n = 0;
+    NSString *s = [NSString stringWithFormat:@"%ld", (long)n];
+    NSMutableString *o = [NSMutableString string];
+    for (NSUInteger i = 0; i < s.length; i++) { unichar c = [s characterAtIndex:i]; [o appendString:d[c - '0']]; }
+    return o;
+}
+
 static UIImage *IPSChannelImage(void) {
     static UIImage *img;
     static dispatch_once_t once;
@@ -127,6 +137,10 @@ static UIView *IPSAvatar(UIImage *image, NSString *letter, CGFloat size) {
 @property (nonatomic, strong) UIView *card;
 @property (nonatomic, strong) UIView *dim;
 @property (nonatomic, strong) UISwitch *hideSwitch;
+@property (nonatomic, strong) UIButton *closeButton;   // زر "متابعة" المقفّل
+@property (nonatomic, strong) NSTimer *countdownTimer;  // عدّاد الإغلاق التلقائي
+@property (nonatomic, assign) NSInteger remaining;      // الثواني المتبقية
+@property (nonatomic, assign) BOOL joined;              // صار انضمام للقناة؟
 @end
 
 @implementation IPSWelcomeController
@@ -244,15 +258,19 @@ static UIView *IPSAvatar(UIImage *image, NSString *letter, CGFloat size) {
     hideRow.spacing = 8;
     hideRow.semanticContentAttribute = UISemanticContentAttributeForceRightToLeft;
 
-    // متابعة
+    // متابعة — تبقى مقفّلة لين ينضمّ للقناة، وتعرض العدّاد التنازلي
     UIButton *close = [UIButton buttonWithType:UIButtonTypeSystem];
-    [close setTitle:@"متابعة للتطبيق" forState:UIControlStateNormal];
     [close setTitleColor:UIColor.whiteColor forState:UIControlStateNormal];
     close.titleLabel.font = [UIFont systemFontOfSize:16 weight:UIFontWeightSemibold];
     close.backgroundColor = [UIColor colorWithWhite:1 alpha:0.1];
     close.layer.cornerRadius = 16;
     [close.heightAnchor constraintEqualToConstant:48].active = YES;
     [close addTarget:self action:@selector(closeTapped) forControlEvents:UIControlEventTouchUpInside];
+    close.enabled = NO;          // مقفّل بالبداية (إجباري ينضم أول)
+    close.alpha = 0.55;
+    self.closeButton = close;
+    self.remaining = (NSInteger)kAutoClose;
+    [self refreshClose];
 
     UIStackView *stack = [[UIStackView alloc] initWithArrangedSubviews:@[ringHolder, brand, title, message, rows, join, hideRow, close]];
     stack.axis = UILayoutConstraintAxisVertical;
@@ -266,22 +284,41 @@ static UIView *IPSAvatar(UIImage *image, NSString *letter, CGFloat size) {
     [stack setCustomSpacing:16 afterView:rows];
     [stack setCustomSpacing:6 afterView:join];
     [stack setCustomSpacing:6 afterView:hideRow];
-    [card addSubview:stack];
+
+    // سكرول داخل البطاقة: بالوضع الأفقي (وضع الألعاب) المحتوى يصير أطول من الشاشة،
+    // فيسكرول بدل ما يتقصّ وتختفي الأزرار.
+    UIScrollView *scroll = [UIScrollView new];
+    scroll.translatesAutoresizingMaskIntoConstraints = NO;
+    scroll.showsVerticalScrollIndicator = YES;
+    scroll.alwaysBounceVertical = NO;
+    scroll.keyboardDismissMode = UIScrollViewKeyboardDismissModeNone;
+    if (@available(iOS 11.0, *)) scroll.contentInsetAdjustmentBehavior = UIScrollViewContentInsetAdjustmentNever;
+    [card addSubview:scroll];
+    [scroll addSubview:stack];
 
     UILayoutGuide *safe = self.view.safeAreaLayoutGuide;
     NSLayoutConstraint *sides = [card.leadingAnchor constraintEqualToAnchor:safe.leadingAnchor constant:20];
     sides.priority = UILayoutPriorityDefaultHigh;
+    // لا تتجاوز البطاقة ارتفاع الشاشة الآمن — والباقي يسكرول.
+    NSLayoutConstraint *maxH = [card.heightAnchor constraintLessThanOrEqualToAnchor:safe.heightAnchor constant:-24];
     [NSLayoutConstraint activateConstraints:@[
         [card.centerXAnchor constraintEqualToAnchor:safe.centerXAnchor],
         [card.centerYAnchor constraintEqualToAnchor:safe.centerYAnchor],
         [card.leadingAnchor constraintGreaterThanOrEqualToAnchor:safe.leadingAnchor constant:20],
         [card.topAnchor constraintGreaterThanOrEqualToAnchor:safe.topAnchor constant:12],
         [card.widthAnchor constraintLessThanOrEqualToConstant:390],
-        sides,
-        [stack.topAnchor constraintEqualToAnchor:card.topAnchor constant:26],
-        [stack.bottomAnchor constraintEqualToAnchor:card.bottomAnchor constant:-18],
-        [stack.leadingAnchor constraintEqualToAnchor:card.leadingAnchor constant:18],
-        [stack.trailingAnchor constraintEqualToAnchor:card.trailingAnchor constant:-18],
+        sides, maxH,
+        // السكرول يملأ البطاقة
+        [scroll.topAnchor constraintEqualToAnchor:card.topAnchor],
+        [scroll.bottomAnchor constraintEqualToAnchor:card.bottomAnchor],
+        [scroll.leadingAnchor constraintEqualToAnchor:card.leadingAnchor],
+        [scroll.trailingAnchor constraintEqualToAnchor:card.trailingAnchor],
+        // المحتوى داخل السكرول
+        [stack.topAnchor constraintEqualToAnchor:scroll.contentLayoutGuide.topAnchor constant:26],
+        [stack.bottomAnchor constraintEqualToAnchor:scroll.contentLayoutGuide.bottomAnchor constant:-18],
+        [stack.leadingAnchor constraintEqualToAnchor:scroll.contentLayoutGuide.leadingAnchor constant:18],
+        [stack.trailingAnchor constraintEqualToAnchor:scroll.contentLayoutGuide.trailingAnchor constant:-18],
+        [stack.widthAnchor constraintEqualToAnchor:scroll.frameLayoutGuide.widthAnchor constant:-36],
     ]];
 
     dim.alpha = 0;
@@ -297,22 +334,57 @@ static UIView *IPSAvatar(UIImage *image, NSString *letter, CGFloat size) {
         self.card.transform = CGAffineTransformIdentity;
     } completion:nil];
 
-    // إغلاق تلقائي بعد kAutoClose حتى لو المستخدم ما ضغط شي (مثلاً الأزرار ما تستجيب بلعبة معيّنة).
+    // عدّاد تنازلي ظاهر: يبيّن كم باقي لين يغلق الدايلب وحده، وحتى لو الأزرار
+    // ما تستجيب بلعبة معيّنة ما يبقى المستخدم عالق.
+    [self.countdownTimer invalidate];
     __weak typeof(self) weakSelf = self;
-    dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(kAutoClose * NSEC_PER_SEC)), dispatch_get_main_queue(), ^{
-        if (weakSelf && gWindow && !gClosing) [weakSelf closeTapped];
-    });
+    self.countdownTimer = [NSTimer scheduledTimerWithTimeInterval:1.0 repeats:YES block:^(NSTimer *t) {
+        typeof(self) s = weakSelf;
+        if (!s) { [t invalidate]; return; }
+        if (s.joined) { [t invalidate]; return; }   // انضمّ → وقف العدّاد، يكمل بنفسه
+        s.remaining--;
+        if (s.remaining <= 0) {
+            [t invalidate];
+            if (gWindow && !gClosing) [s closeTapped];
+        } else {
+            [s refreshClose];
+        }
+    }];
+}
+
+// يحدّث زر "متابعة": مقفّل مع العدّاد قبل الانضمام، ومفتوح أخضر بعده.
+- (void)refreshClose {
+    if (self.joined) {
+        self.closeButton.enabled = YES;
+        self.closeButton.alpha = 1;
+        self.closeButton.backgroundColor = IPSColor(0x2AABEE, 1);
+        [self.closeButton setTitle:@"متابعة للتطبيق ✓" forState:UIControlStateNormal];
+    } else {
+        self.closeButton.enabled = NO;
+        self.closeButton.alpha = 0.55;
+        self.closeButton.backgroundColor = [UIColor colorWithWhite:1 alpha:0.1];
+        [self.closeButton setTitle:[NSString stringWithFormat:@"🔒 انضم للقناة أو انتظر %@", IPSArabicNum(self.remaining)]
+                          forState:UIControlStateNormal];
+    }
 }
 
 - (UIStatusBarStyle)preferredStatusBarStyle { return UIStatusBarStyleLightContent; }
 
 - (void)toggleHide { [self.hideSwitch setOn:!self.hideSwitch.isOn animated:YES]; }
 
-- (void)joinTapped { IPSOpenTelegram(kChannelUser); }
+- (void)joinTapped {
+    self.joined = YES;                 // انضمّ → يفتح زر المتابعة
+    [self.countdownTimer invalidate];  // وقف الإغلاق التلقائي، يكمّل بنفسه
+    self.countdownTimer = nil;
+    [self refreshClose];
+    IPSOpenTelegram(kChannelUser);
+}
 
 - (void)closeTapped {
     if (gClosing) return;
     gClosing = YES;
+    [self.countdownTimer invalidate];
+    self.countdownTimer = nil;
     if (self.hideSwitch.isOn) {
         [NSUserDefaults.standardUserDefaults setBool:YES forKey:kHideKey];
         [NSUserDefaults.standardUserDefaults synchronize];
