@@ -1481,6 +1481,68 @@
       "keys": [
         "884e8e56dd037a33"
       ]
+    },
+    {
+      "urls": [
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/Fh2/FH2-iOS-v0.78.ipa"
+      ],
+      "patch": {
+        "bundleIdentifier": "com.justinishere.fh2",
+        "developerName": "IPA Strong",
+        "version": "0.78",
+        "versionDate": "2026-12-10T15:30:15.496915+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/Fh2/FH2-iOS-v0.78.ipa",
+        "size": 70774504,
+        "versions": [
+          {
+            "version": "0.78",
+            "date": "2026-12-10T15:30:15.496915+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/Fh2/FH2-iOS-v0.78.ipa",
+            "size": 70774504,
+            "sha256": "4b6313e9484029a34e638c006e32025e7952a77b921c4f03b5c9a80bd01b1d83",
+            "buildVersion": "0.78",
+            "minOSVersion": "18.0"
+          }
+        ],
+        "sha256": "4b6313e9484029a34e638c006e32025e7952a77b921c4f03b5c9a80bd01b1d83",
+        "minOSVersion": "18.0",
+        "name": "فورزا هورايزون تو",
+        "iconURL": "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/forza2/icon.png",
+        "localizedDescription": "بورت iOS للعبة Forza Horizon 2 بواسطة قناة ipastrong (ReXGlue).\nالملف لا يحتوي على ملفات اللعبة — تحتاج ملفات نسختك الأصلية من قرص/باكس Xbox 360.\nيدعم يد التحكم. يفضّل جهاز حديث (iOS 18+).\nForza Horizon 2 © Microsoft / Playground Games.",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "category": "games"
+      },
+      "seed": {
+        "bundleIdentifier": "com.justinishere.fh2",
+        "developerName": "IPA Strong",
+        "version": "0.78",
+        "versionDate": "2026-12-10T15:30:15.496915+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/Fh2/FH2-iOS-v0.78.ipa",
+        "size": 70774504,
+        "versions": [
+          {
+            "version": "0.78",
+            "date": "2026-12-10T15:30:15.496915+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/Fh2/FH2-iOS-v0.78.ipa",
+            "size": 70774504,
+            "sha256": "4b6313e9484029a34e638c006e32025e7952a77b921c4f03b5c9a80bd01b1d83",
+            "buildVersion": "0.78",
+            "minOSVersion": "18.0"
+          }
+        ],
+        "sha256": "4b6313e9484029a34e638c006e32025e7952a77b921c4f03b5c9a80bd01b1d83",
+        "minOSVersion": "18.0",
+        "name": "فورزا هورايزون تو",
+        "iconURL": "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/forza2/icon.png",
+        "localizedDescription": "بورت iOS للعبة Forza Horizon 2 بواسطة قناة ipastrong (ReXGlue).\nالملف لا يحتوي على ملفات اللعبة — تحتاج ملفات نسختك الأصلية من قرص/باكس Xbox 360.\nيدعم يد التحكم. يفضّل جهاز حديث (iOS 18+).\nForza Horizon 2 © Microsoft / Playground Games.",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "category": "games"
+      },
+      "keys": [
+        "929403fd264232fb"
+      ]
     }
   ]
 }
