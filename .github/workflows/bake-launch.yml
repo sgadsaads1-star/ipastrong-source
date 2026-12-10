@@ -20,7 +20,7 @@ permissions:
 
 jobs:
   compile:
-    runs-on: macos-latest
+    runs-on: macos-13
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
