@@ -301,7 +301,12 @@ static UIView *IPSAvatar(UIImage *image, NSString *letter, CGFloat size) {
     sides.priority = UILayoutPriorityDefaultHigh;
     // لا تتجاوز البطاقة ارتفاع الشاشة الآمن — والباقي يسكرول.
     NSLayoutConstraint *maxH = [card.heightAnchor constraintLessThanOrEqualToAnchor:safe.heightAnchor constant:-24];
+    maxH.priority = UILayoutPriorityRequired;
+    // البطاقة تاخذ ارتفاع المحتوى (لأن السكرول ما يعطي ارتفاع تلقائي)، وتنحبس بالسقف أعلاه.
+    NSLayoutConstraint *hugH = [card.heightAnchor constraintEqualToAnchor:stack.heightAnchor constant:26 + 18];
+    hugH.priority = 999;
     [NSLayoutConstraint activateConstraints:@[
+        hugH,
         [card.centerXAnchor constraintEqualToAnchor:safe.centerXAnchor],
         [card.centerYAnchor constraintEqualToAnchor:safe.centerYAnchor],
         [card.leadingAnchor constraintGreaterThanOrEqualToAnchor:safe.leadingAnchor constant:20],
