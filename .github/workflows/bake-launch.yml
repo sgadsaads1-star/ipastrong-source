@@ -1,0 +1,45 @@
+name: 🚀 Compile LaunchScreen storyboard (IPASTRONG)
+
+# يكمبايل tweaks/launch/LaunchScreen.storyboard بـ ibtool (يحتاج ماك) ويرفع
+# الناتج LaunchScreen.storyboardc كـ artifact. بعدها يُحقن بالـ IPA محلياً
+# عبر tools/launch/bake_launch.py — بدون أي دايلب.
+on:
+  workflow_dispatch:
+    inputs:
+      storyboard:
+        description: 'مسار ملف الـ storyboard'
+        type: string
+        default: tweaks/launch/LaunchScreen.storyboard
+      min_ios:
+        description: 'أدنى إصدار iOS'
+        type: string
+        default: '17.0'
+
+permissions:
+  contents: read
+
+jobs:
+  compile:
+    runs-on: macos-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile with ibtool
+        run: |
+          mkdir -p out/LaunchScreen.storyboardc
+          xcrun ibtool \
+            --errors --warnings --notices \
+            --target-device iphone --target-device ipad \
+            --minimum-deployment-target "${{ inputs.min_ios }}" \
+            --output-format human-readable-text \
+            --compile out/LaunchScreen.storyboardc \
+            "${{ inputs.storyboard }}"
+          echo "=== produced ==="
+          find out/LaunchScreen.storyboardc -type f -print
+      - name: Upload storyboardc
+        uses: actions/upload-artifact@v4
+        with:
+          name: LaunchScreen-storyboardc
+          path: out/LaunchScreen.storyboardc
+          if-no-files-found: error
+          retention-days: 7
