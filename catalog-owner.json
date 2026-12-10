@@ -1511,7 +1511,19 @@
         "localizedDescription": "بورت iOS للعبة Forza Horizon 2 بواسطة قناة ipastrong (ReXGlue).\nالملف لا يحتوي على ملفات اللعبة — تحتاج ملفات نسختك الأصلية من قرص/باكس Xbox 360.\nيدعم يد التحكم. يفضّل جهاز حديث (iOS 18+).\nForza Horizon 2 © Microsoft / Playground Games.",
         "_sourceURL": "local",
         "_addedFromLink": true,
-        "category": "games"
+        "category": "games",
+        "screenshotURLs": [
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/forza2/shots/shot1.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/forza2/shots/shot2.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/forza2/shots/shot3.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/forza2/shots/shot4.jpg"
+        ],
+        "screenshots": [
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/forza2/shots/shot1.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/forza2/shots/shot2.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/forza2/shots/shot3.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/forza2/shots/shot4.jpg"
+        ]
       },
       "seed": {
         "bundleIdentifier": "com.justinishere.fh2",
