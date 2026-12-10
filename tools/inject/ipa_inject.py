@@ -22,6 +22,7 @@ import time
 import zlib
 
 LC_SEGMENT, LC_SEGMENT_64 = 0x1, 0x19
+LC_LOAD_DYLIB = 0xC
 LC_LOAD_WEAK_DYLIB = 0x80000018
 DYLIB_CMDS = {0xC, 0x80000018, 0x8000001F, 0x20, 0x80000023}
 LC_ENCRYPTION_INFO, LC_ENCRYPTION_INFO_64 = 0x21, 0x2C
@@ -35,7 +36,7 @@ class InjectError(Exception):
 
 # ---------------------------------------------------------------- Mach-O
 
-def _patch_slice(buf, off, end, load_path):
+def _patch_slice(buf, off, end, load_path, weak=True):
     magic = struct.unpack_from('<I', buf, off)[0]
     if magic == 0xFEEDFACF:
         is64, hdr = True, 32
@@ -85,13 +86,14 @@ def _patch_slice(buf, off, end, load_path):
         raise InjectError('ما اكو مساحة كافية بالملف التنفيذي لإضافة الـ dylib')
     if any(buf[start:start + cmdsize]):
         raise InjectError('المساحة بعد أوامر التحميل غير فارغة')
-    struct.pack_into('<IIIIII', buf, start, LC_LOAD_WEAK_DYLIB, cmdsize, 24, 2, 0x10000, 0x10000)
+    cmd = LC_LOAD_WEAK_DYLIB if weak else LC_LOAD_DYLIB
+    struct.pack_into('<IIIIII', buf, start, cmd, cmdsize, 24, 2, 0x10000, 0x10000)
     buf[start + 24:start + 24 + len(name)] = name
     struct.pack_into('<II', buf, off + 16, ncmds + 1, sizeofcmds + cmdsize)
     return True
 
 
-def patch_macho(data, load_path):
+def patch_macho(data, load_path, weak=True):
     """يرجع (bytes جديدة، هل تغيّر شي). يدعم thin و fat (32/64)."""
     buf = bytearray(data)
     if len(buf) < 32:
@@ -109,9 +111,9 @@ def patch_macho(data, load_path):
                 off, size = struct.unpack_from('>QQ', buf, 8 + i * 32 + 8)
             if off + size > len(buf):
                 raise InjectError('ملف fat تالف')
-            changed |= _patch_slice(buf, off, off + size, load_path)
+            changed |= _patch_slice(buf, off, off + size, load_path, weak)
         return bytes(buf), changed
-    changed = _patch_slice(buf, 0, len(buf), load_path)
+    changed = _patch_slice(buf, 0, len(buf), load_path, weak)
     return bytes(buf), changed
 
 
@@ -280,7 +282,7 @@ def find_app(entries, f):
     return app_dir, by_name[f'{app_dir}/{exe}'], info
 
 
-def inject(ipa_in, dylib_path, ipa_out, dylib_name=None):
+def inject(ipa_in, dylib_path, ipa_out, dylib_name=None, weak=True):
     dylib_name = dylib_name or os.path.basename(dylib_path)
     if not re.fullmatch(r'[A-Za-z0-9._+-]{1,100}\.dylib', dylib_name):
         raise InjectError('اسم الـ dylib لازم ينتهي بـ .dylib وبدون رموز غريبة')
@@ -292,7 +294,7 @@ def inject(ipa_in, dylib_path, ipa_out, dylib_name=None):
     with open(ipa_in, 'rb') as f:
         entries, _ = read_central(f)
         app_dir, exe_entry, info = find_app(entries, f)
-        new_exe, changed = patch_macho(read_entry(f, exe_entry), load_path)
+        new_exe, changed = patch_macho(read_entry(f, exe_entry), load_path, weak)
         dylib_entry_name = f'{app_dir}/Frameworks/{dylib_name}'
         new_e, new_data = _new_entry(exe_entry.name, new_exe, exe_entry.eattr, like=exe_entry)
         dy_e, dy_data = _new_entry(dylib_entry_name, dylib, (0o100755 << 16))
@@ -340,9 +342,10 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description='حقن dylib داخل IPA')
     ap.add_argument('ipa'); ap.add_argument('dylib'); ap.add_argument('out')
     ap.add_argument('--name', help='اسم الـ dylib داخل التطبيق (افتراضياً نفس اسم الملف)')
+    ap.add_argument('--hard', action='store_true', help='حقن غير-weak: إذا انشالت المكتبة التطبيق ما يفتح (حماية ضد الحذف)')
     a = ap.parse_args(argv)
     try:
-        r = inject(a.ipa, a.dylib, a.out, a.name)
+        r = inject(a.ipa, a.dylib, a.out, a.name, weak=not a.hard)
     except InjectError as e:
         print('فشل الحقن:', e, file=sys.stderr)
         return 2

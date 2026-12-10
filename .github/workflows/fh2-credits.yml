@@ -1,0 +1,84 @@
+name: FH2 — حزمة حقوق IPA Strong
+
+# يبني مكتبة الحقوق على macOS ثم يحقنها بالـ IPA ويطلّع نسخة جاهزة (غير موقّعة).
+# شغّله يدوياً من تبويب Actions (Run workflow).
+
+on:
+  workflow_dispatch:
+    inputs:
+      ipa_url:
+        description: "رابط الـ IPA الأصلي"
+        required: true
+        default: "https://github.com/sgadsaads1-star/ipa-link/releases/download/Fh2/FH2-iOS-v0.78.ipa"
+      release_tag:
+        description: "تاق الريليس اللي ينرفع له الناتج (فاضي = بس artifact)"
+        required: false
+        default: "FH2-IPAStrong"
+
+permissions:
+  contents: write
+
+jobs:
+  build-dylib:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: بناء IPAStrongCredits.dylib
+        run: |
+          chmod +x tweaks/credits/build.sh
+          tweaks/credits/build.sh
+          lipo -info tweaks/credits/build/IPAStrongCredits.dylib
+      - uses: actions/upload-artifact@v4
+        with:
+          name: IPAStrongCredits-dylib
+          path: tweaks/credits/build/IPAStrongCredits.dylib
+          if-no-files-found: error
+
+  package:
+    needs: build-dylib
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: IPAStrongCredits-dylib
+          path: dylib
+      - name: تنزيل الـ IPA الأصلي
+        run: |
+          curl -fSL "${{ github.event.inputs.ipa_url }}" -o original.ipa
+          ls -lh original.ipa
+      - name: حقن الحقوق + تعديل الملفات
+        run: |
+          python3 tools/credits/fh2_credits.py \
+            --ipa original.ipa \
+            --dylib dylib/IPAStrongCredits.dylib \
+            --out FH2-IPAStrong.ipa | tee package-report.json
+      - name: تحقّق سريع من الناتج
+        run: |
+          python3 - <<'PY'
+          import zipfile, plistlib
+          z = zipfile.ZipFile("FH2-IPAStrong.ipa")
+          names = z.namelist()
+          app = next(n for n in names if n.endswith("Info.plist")).rsplit("/",1)[0]
+          info = plistlib.loads(z.read(app + "/Info.plist"))
+          assert "IPAStrongCredits" in info, "مفتاح الحقوق مفقود بالـ plist"
+          assert any(n.endswith("/CREDITS") for n in names), "ملف CREDITS مفقود"
+          assert any("Frameworks/IPAStrongCredits.dylib" in n for n in names), "المكتبة مو محقونة"
+          print("OK:", info["NSHumanReadableCopyright"])
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: FH2-IPAStrong-ipa
+          path: |
+            FH2-IPAStrong.ipa
+            package-report.json
+          if-no-files-found: error
+      - name: رفع للريليس (اختياري)
+        if: ${{ github.event.inputs.release_tag != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="${{ github.event.inputs.release_tag }}"
+          gh release view "$TAG" >/dev/null 2>&1 || \
+            gh release create "$TAG" --title "$TAG" --notes "FH2 بحقوق IPA Strong (غير موقّع — وقّعه بـ ESign/Feather/zsign)."
+          gh release upload "$TAG" FH2-IPAStrong.ipa --clobber
