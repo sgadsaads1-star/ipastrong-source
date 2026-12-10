@@ -1,0 +1,73 @@
+name: FH2 — رفع حقوق IPA Strong (مكتبة مبنية مسبقاً)
+
+# يحقن المكتبة المبنية مسبقاً (tweaks/credits/prebuilt/IPAStrongCredits.dylib)
+# بالـ IPA ويرفع الناتج لريليس — بدون ماك، يشتغل فوراً على ubuntu.
+
+on:
+  workflow_dispatch:
+    inputs:
+      ipa_url:
+        description: "رابط الـ IPA الأصلي"
+        required: true
+        default: "https://github.com/sgadsaads1-star/ipa-link/releases/download/Fh2/FH2-iOS-v0.78.ipa"
+      release_tag:
+        description: "تاق الريليس"
+        required: true
+        default: "FH2-IPAStrong"
+      source_ref:
+        description: "الفرع اللي فيه الكود + المكتبة المبنية"
+        required: true
+        default: "claude/dazzling-gauss-sa1su2"
+
+permissions:
+  contents: write
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.inputs.source_ref }}
+      - name: تنزيل الـ IPA الأصلي
+        run: |
+          curl -fSL "${{ github.event.inputs.ipa_url }}" -o original.ipa
+          ls -lh original.ipa
+      - name: حقن الحقوق + تعديل الملفات
+        run: |
+          test -f tweaks/credits/prebuilt/IPAStrongCredits.dylib
+          python3 tools/credits/fh2_credits.py \
+            --ipa original.ipa \
+            --dylib tweaks/credits/prebuilt/IPAStrongCredits.dylib \
+            --out FH2-IPAStrong.ipa | tee package-report.json
+      - name: تحقّق سريع
+        run: |
+          python3 - <<'PY'
+          import zipfile, plistlib
+          z = zipfile.ZipFile("FH2-IPAStrong.ipa")
+          names = z.namelist()
+          app = next(n for n in names if n.endswith("Info.plist")).rsplit("/",1)[0]
+          info = plistlib.loads(z.read(app + "/Info.plist"))
+          assert "IPAStrongCredits" in info
+          assert any(n.endswith("/CREDITS") for n in names)
+          assert any("Frameworks/IPAStrongCredits.dylib" in n for n in names)
+          print("OK:", info["NSHumanReadableCopyright"])
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: FH2-IPAStrong-ipa
+          path: |
+            FH2-IPAStrong.ipa
+            package-report.json
+          if-no-files-found: error
+      - name: رفع للريليس
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="${{ github.event.inputs.release_tag }}"
+          gh release view "$TAG" >/dev/null 2>&1 || \
+            gh release create "$TAG" --target "${{ github.event.inputs.source_ref }}" \
+              --title "$TAG" \
+              --notes "FH2 بحقوق IPA Strong (arm64، غير موقّع — وقّعه بـ ESign/Feather/zsign)."
+          gh release upload "$TAG" FH2-IPAStrong.ipa --clobber
+          echo "رُفع لـ release: $TAG"
