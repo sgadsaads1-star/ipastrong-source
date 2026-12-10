@@ -1,8 +1,8 @@
 {
   "checked": 400,
   "outcomes": {
-    "ok": 392,
-    "missing": 7,
+    "ok": 389,
+    "missing": 10,
     "temporary": 1
   },
   "repaired": [],
@@ -12,8 +12,16 @@
       "url": "https://dl.ikiraplus.workers.dev/dl/pubg-mobile-hack-v4.6.0"
     },
     {
+      "name": "Nature Board Game",
+      "url": "https://file.ipaomtk.com/nature-board-game/Nature-Board-Game-IPAOMTK.COM.ipa"
+    },
+    {
       "name": "Tower War - Tactical Conquest",
       "url": "https://file.ipaomtk.com/tower-war-tactical-conquest/tower-war-tactical-conquest-IPAOMTK.COM.ipa"
+    },
+    {
+      "name": "Chef & Friends: Cooking Game",
+      "url": "https://file.ipaomtk.com/chef-and-friends-cooking-game-ipa/Chef-Friends-IPAOMTK.COM.ipa"
     },
     {
       "name": "바르디안: Vardian",
@@ -28,8 +36,20 @@
       "url": "https://file.ipaomtk.com/last-greentower-defense/last-greentower-defense-IPAOMTK.COM.ipa"
     },
     {
+      "name": "The Real Juggle: Soccer 2026",
+      "url": "https://file.ipaomtk.com/the-real-juggle-soccer-2026/The_Real_Juggle-IPAOMTK.COM.ipa"
+    },
+    {
       "name": "Star2 Random Defense(S2RD)",
       "url": "https://file.ipaomtk.com/star2-random-defense-s2rd/star2-random-defense-s2rd-IPAOMTK.COM.ipa"
+    },
+    {
+      "name": "Hoosegow: Prison Survival",
+      "url": "https://file.ipaomtk.com/hoosegow-prison-survival/Hoosegow.ipa"
+    },
+    {
+      "name": "Idle Business Empire Tycoon!",
+      "url": "https://file.ipaomtk.com/idle-business-empire-tycoon/idle-business-empire-tycoon-IPAOMTK.COM.ipa"
     },
     {
       "name": "Zombie Idle Defense",
@@ -60,9 +80,9 @@
       "url": "https://file.ipaomtk.com/case-chase-clicker-csgo-skins/Case-Chase-Clicker-IPAOMTK.COM.ipa"
     }
   ],
-  "date": "2026-12-10T01:54:18.254019+00:00",
+  "date": "2026-12-10T08:10:05.997031+00:00",
   "inputApps": 4966,
-  "outputApps": 4966,
+  "outputApps": 4971,
   "preservedApps": 52,
   "recoveredPublishedSource": false,
   "removedApps": 111,
@@ -74,7 +94,7 @@
     "sources": [
       {
         "source": "https://repository.apptesters.org",
-        "apps": 10722,
+        "apps": 10756,
         "error": null
       },
       {
@@ -233,8 +253,8 @@
         "error": null
       }
     ],
-    "inputRecords": 25382,
-    "outputApps": 5810,
+    "inputRecords": 25416,
+    "outputApps": 5811,
     "rejectedRecords": 209
   },
   "deduplication": {
@@ -536,7 +556,7 @@
       }
     ],
     "mirrors": {
-      "removedMirrors": 711
+      "removedMirrors": 707
     }
   },
   "blockedFamilies": {
