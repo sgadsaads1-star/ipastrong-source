@@ -70,8 +70,7 @@ static void IPSOpenTelegram(NSString *user) {
 
 // ------------------------------------------------------------ بطاقة الحقوق (الشاشة)
 
-static UIWindow *gCardWindow;
-static UIWindow *gPrevKey;
+static BOOL gCardUp;
 
 @interface IPSCreditsController : UIViewController
 @property (nonatomic, strong) UIView *card;
@@ -234,9 +233,8 @@ static UIWindow *gPrevKey;
         self.dim.alpha = 0; self.card.alpha = 0;
         self.card.transform = CGAffineTransformMakeScale(0.94, 0.94);
     } completion:^(BOOL f) {
-        gCardWindow.hidden = YES; gCardWindow.rootViewController = nil; gCardWindow = nil;
-        if (gPrevKey && !gPrevKey.hidden) [gPrevKey makeKeyWindow];
-        gPrevKey = nil;
+        gCardUp = NO;
+        [self dismissViewControllerAnimated:NO completion:nil];
     }];
 }
 @end
@@ -258,22 +256,33 @@ static UIWindowScene *IPSActiveScene(void) API_AVAILABLE(ios(13.0)) {
     return fallback;
 }
 
-static void IPSShowCard(void) {
-    if (gCardWindow) return;
-    UIWindow *window = nil;
+static UIWindow *gMarkWindow;   // (مُعرّف لاحقاً أيضاً) نحتاجه قبل IPSShowCard
+
+// نلقى الـ view controller الأعلى بنافذة اللعبة المفتاحية (اللي لمساتها تشتغل).
+static UIViewController *IPSTopVC(void) {
+    UIWindow *key = nil;
     if (@available(iOS 13.0, *)) {
         UIWindowScene *scene = IPSActiveScene();
-        if (scene) {
-            window = [[UIWindow alloc] initWithWindowScene:scene];
-            for (UIWindow *w in scene.windows) if (w.isKeyWindow) { gPrevKey = w; break; }
-        }
+        for (UIWindow *w in scene.windows) if (w.isKeyWindow) { key = w; break; }
+        if (!key) key = scene.windows.firstObject;
     }
-    if (!window) return;
-    window.windowLevel = UIWindowLevelAlert + 200;
-    window.backgroundColor = UIColor.clearColor;
-    window.rootViewController = [IPSCreditsController new];
-    gCardWindow = window;
-    [window makeKeyAndVisible];
+    UIViewController *vc = key.rootViewController;
+    while (vc.presentedViewController && !vc.presentedViewController.isBeingDismissed)
+        vc = vc.presentedViewController;
+    return vc;
+}
+
+static void IPSShowCard(void) {
+    if (gCardUp) return;
+    UIViewController *top = IPSTopVC();
+    if (!top) return;
+    gCardUp = YES;
+    gMarkWindow.hidden = YES;   // لا تطفو العلامة فوق البطاقة
+    // تُعرض داخل نافذة اللعبة نفسها (over-full-screen) حتى توصلها اللمسات مثل اللعبة بالضبط.
+    IPSCreditsController *card = [IPSCreditsController new];
+    card.modalPresentationStyle = UIModalPresentationOverFullScreen;
+    card.modalTransitionStyle = UIModalTransitionStyleCrossDissolve;
+    [top presentViewController:card animated:NO completion:nil];
 }
 
 // ------------------------------------------------------------ علامة الزاوية (2) ترجع إذا انشالت
@@ -282,15 +291,27 @@ static UIWindow *gMarkWindow;
 static NSTimer   *gMarkTimer;
 static BOOL       gSplashShown;
 
+// view تمرير: اللمس على الفراغ يعدّي للعبة، بس الحبّة تلتقطه.
+@interface IPSPassView : UIView
+@end
+@implementation IPSPassView
+- (UIView *)hitTest:(CGPoint)point withEvent:(UIEvent *)event {
+    UIView *v = [super hitTest:point withEvent:event];
+    return (v == self) ? nil : v;   // فراغ النافذة = nil → اللمسة تنزل للعبة
+}
+@end
+
 static UIWindow *IPSBuildMark(UIWindowScene *scene) API_AVAILABLE(ios(13.0)) {
     UIWindow *w = scene ? [[UIWindow alloc] initWithWindowScene:scene]
                         : [[UIWindow alloc] initWithFrame:UIScreen.mainScreen.bounds];
-    w.windowLevel = UIWindowLevelStatusBar + 1000;   // فوق كل شي حتى نافذة اللعبة
+    w.windowLevel = UIWindowLevelStatusBar + 1000;   // فوق نافذة اللعبة
     w.backgroundColor = UIColor.clearColor;
     w.userInteractionEnabled = YES;
 
     UIViewController *vc = [UIViewController new];
-    vc.view.backgroundColor = UIColor.clearColor;
+    IPSPassView *root = [IPSPassView new];
+    root.backgroundColor = UIColor.clearColor;
+    vc.view = root;   // الجذر تمرير: ما يبلع لمسات اللعب
     w.rootViewController = vc;
 
     UIControl *pill = [UIControl new];
@@ -331,13 +352,14 @@ static UIWindow *IPSBuildMark(UIWindowScene *scene) API_AVAILABLE(ios(13.0)) {
 @end
 
 static void IPSEnsureMark(void) {
-    // ترجع إذا انشالت أو انخفت أو نزل مستواها
-    if (gMarkWindow && !gMarkWindow.hidden) {
-        gMarkWindow.windowLevel = UIWindowLevelStatusBar + 1000;  // أعد تثبيت المستوى
+    if (gCardUp) return;                      // البطاقة مفتوحة، لا تطلّع العلامة فوقها
+    if (gMarkWindow) {                         // موجودة: أعد إظهارها وتثبيت مستواها
+        gMarkWindow.hidden = NO;
+        gMarkWindow.windowLevel = UIWindowLevelStatusBar + 1000;
         gMarkWindow.alpha = 1;
         return;
     }
-    if (@available(iOS 13.0, *)) {
+    if (@available(iOS 13.0, *)) {             // أول مرة: ابنِها
         gMarkWindow = IPSBuildMark(IPSActiveScene());
         gMarkWindow.hidden = NO;
     }
