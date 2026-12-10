@@ -1,9 +1,9 @@
 {
   "checked": 400,
   "outcomes": {
-    "ok": 389,
-    "missing": 10,
-    "temporary": 1
+    "ok": 384,
+    "missing": 13,
+    "temporary": 3
   },
   "repaired": [],
   "unresolved": [
@@ -20,6 +20,10 @@
       "url": "https://file.ipaomtk.com/tower-war-tactical-conquest/tower-war-tactical-conquest-IPAOMTK.COM.ipa"
     },
     {
+      "name": "English Mastery - TOEIC, IELTS",
+      "url": "https://file.ipaomtk.com/english-mastery-toeic-ielts/english-mastery-toeic-ielts-IPAOMTK.COM.ipa"
+    },
+    {
       "name": "Chef & Friends: Cooking Game",
       "url": "https://file.ipaomtk.com/chef-and-friends-cooking-game-ipa/Chef-Friends-IPAOMTK.COM.ipa"
     },
@@ -32,6 +36,10 @@
       "url": "https://file.ipaomtk.com/transcender-idle-rpg/Transcender-IPAOMTK.COM.ipa"
     },
     {
+      "name": "Fashion Show: Dress Up, Makeup",
+      "url": "https://file.ipaomtk.com/fashion-show-dress-up-makeup/fashion-show-dress-up-makeup-IPAOMTK.COM.ipa"
+    },
+    {
       "name": "Last Green:Tower Defense",
       "url": "https://file.ipaomtk.com/last-greentower-defense/last-greentower-defense-IPAOMTK.COM.ipa"
     },
@@ -40,8 +48,20 @@
       "url": "https://file.ipaomtk.com/the-real-juggle-soccer-2026/The_Real_Juggle-IPAOMTK.COM.ipa"
     },
     {
+      "name": "Titan Soul: Action RPG Offline",
+      "url": "https://file.ipaomtk.com/titan-soul-action-rpg-offline/Titan-Soul-Action-RPG-Offline-IPAOMTK.COM.ipa"
+    },
+    {
       "name": "Star2 Random Defense(S2RD)",
       "url": "https://file.ipaomtk.com/star2-random-defense-s2rd/star2-random-defense-s2rd-IPAOMTK.COM.ipa"
+    },
+    {
+      "name": "Police Simulator Cop Car Games",
+      "url": "https://file.ipaomtk.com/police-simulator-cop-car-games-ipa/Police-Car.ipa"
+    },
+    {
+      "name": "Fortunes of Battle",
+      "url": "https://file.ipaomtk.com/fortunes-of-battle/Fortunes-of-Battle-IPAOMTK.COM.ipa"
     },
     {
       "name": "Hoosegow: Prison Survival",
@@ -50,6 +70,26 @@
     {
       "name": "Idle Business Empire Tycoon!",
       "url": "https://file.ipaomtk.com/idle-business-empire-tycoon/idle-business-empire-tycoon-IPAOMTK.COM.ipa"
+    },
+    {
+      "name": "Ammo Fever: Tower Gun Defense",
+      "url": "https://file.ipaomtk.com/ammo-fever-tower-gun-defense/Ammo_Fever-IPAOMTK.COM.ipa"
+    },
+    {
+      "name": "Brave Merge - Battle & Defense",
+      "url": "https://file.ipaomtk.com/brave-merge-battle-defense/brave-merge-battle-defense-IPAOMTK.COM.ipa"
+    },
+    {
+      "name": "Car Mechanic Shop Simulator 3D",
+      "url": "https://file.ipaomtk.com/car-mechanic-shop-simulator-3d/Car-Mechanic-Shop-Simulator-ipaomtk.com.ipa"
+    },
+    {
+      "name": "Rumble Legion Pocket Heroes",
+      "url": "https://file.ipaomtk.com/rumble-legion-pocket-heroes/Rumble-Legion.ipa"
+    },
+    {
+      "name": "War Regions - Tactical Game",
+      "url": "https://file.ipaomtk.com/war-regions-tactical-game/War_Regions_ipaomtk.com.ipa"
     },
     {
       "name": "Zombie Idle Defense",
@@ -62,6 +102,10 @@
     {
       "name": "Soul Launcher Tower Defense",
       "url": "https://file.ipaomtk.com/soul-launcher-tower-defense/soul-launcher-tower-defense.ipa"
+    },
+    {
+      "name": "Tiny Quest Idle RPG Game",
+      "url": "https://file.ipaomtk.com/tiny-quest-idle-rpg-game/TinyQuest.ipa"
     },
     {
       "name": "Pawn to Don Mafia Crime Story",
@@ -78,11 +122,15 @@
     {
       "name": "CaseChase CS:GO",
       "url": "https://file.ipaomtk.com/case-chase-clicker-csgo-skins/Case-Chase-Clicker-IPAOMTK.COM.ipa"
+    },
+    {
+      "name": "YouTube Plus (iOS16+)",
+      "url": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0+21.32.4.ipa"
     }
   ],
-  "date": "2026-12-10T08:10:05.997031+00:00",
-  "inputApps": 4966,
-  "outputApps": 4971,
+  "date": "2026-12-10T14:01:19.669964+00:00",
+  "inputApps": 4972,
+  "outputApps": 4972,
   "preservedApps": 52,
   "recoveredPublishedSource": false,
   "removedApps": 111,
@@ -94,7 +142,7 @@
     "sources": [
       {
         "source": "https://repository.apptesters.org",
-        "apps": 10756,
+        "apps": 10761,
         "error": null
       },
       {
@@ -253,8 +301,8 @@
         "error": null
       }
     ],
-    "inputRecords": 25416,
-    "outputApps": 5811,
+    "inputRecords": 25422,
+    "outputApps": 5812,
     "rejectedRecords": 209
   },
   "deduplication": {
