@@ -1555,6 +1555,88 @@
       "keys": [
         "929403fd264232fb"
       ]
+    },
+    {
+      "urls": [
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/Five-city/five-city-2.40.304-BETA.ipa"
+      ],
+      "patch": {
+        "bundleIdentifier": "lum.five.city.beta",
+        "developerName": "IPA Strong",
+        "version": "2.40.304-BETA",
+        "versionDate": "2026-12-10T17:54:16.844720+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/Five-city/five-city-2.40.304-BETA.ipa",
+        "size": 33050525,
+        "versions": [
+          {
+            "version": "2.40.304-BETA",
+            "date": "2026-12-10T17:54:16.844720+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/Five-city/five-city-2.40.304-BETA.ipa",
+            "size": 33050525,
+            "sha256": "736ede128b252fe2cf47f70d2b447854c7944030bc7027cb5eb5ee8ea778befe",
+            "buildVersion": "2",
+            "minOSVersion": "15.0"
+          }
+        ],
+        "sha256": "736ede128b252fe2cf47f70d2b447854c7944030bc7027cb5eb5ee8ea778befe",
+        "minOSVersion": "15.0",
+        "name": "فايف سيتي",
+        "iconURL": "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/fivecity/icon.png",
+        "localizedDescription": "لعبة عالم مفتوح أونلاين تقمّص أدوار للجوال: مدينة كبيرة، عصابات، وظائف، سيارات، مهمّات، فعاليات، ولعب مع الأصحاب. نزّل اللعبة واحصل على باقة بداية للمبتدئين.",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "screenshotURLs": [
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/fivecity/shots/shot1.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/fivecity/shots/shot2.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/fivecity/shots/shot3.jpg"
+        ],
+        "screenshots": [
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/fivecity/shots/shot1.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/fivecity/shots/shot2.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/fivecity/shots/shot3.jpg"
+        ],
+        "category": "games"
+      },
+      "seed": {
+        "bundleIdentifier": "lum.five.city.beta",
+        "developerName": "IPA Strong",
+        "version": "2.40.304-BETA",
+        "versionDate": "2026-12-10T17:54:16.844720+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/Five-city/five-city-2.40.304-BETA.ipa",
+        "size": 33050525,
+        "versions": [
+          {
+            "version": "2.40.304-BETA",
+            "date": "2026-12-10T17:54:16.844720+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/Five-city/five-city-2.40.304-BETA.ipa",
+            "size": 33050525,
+            "sha256": "736ede128b252fe2cf47f70d2b447854c7944030bc7027cb5eb5ee8ea778befe",
+            "buildVersion": "2",
+            "minOSVersion": "15.0"
+          }
+        ],
+        "sha256": "736ede128b252fe2cf47f70d2b447854c7944030bc7027cb5eb5ee8ea778befe",
+        "minOSVersion": "15.0",
+        "name": "فايف سيتي",
+        "iconURL": "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/fivecity/icon.png",
+        "localizedDescription": "لعبة عالم مفتوح أونلاين تقمّص أدوار للجوال: مدينة كبيرة، عصابات، وظائف، سيارات، مهمّات، فعاليات، ولعب مع الأصحاب. نزّل اللعبة واحصل على باقة بداية للمبتدئين.",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "screenshotURLs": [
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/fivecity/shots/shot1.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/fivecity/shots/shot2.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/fivecity/shots/shot3.jpg"
+        ],
+        "screenshots": [
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/fivecity/shots/shot1.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/fivecity/shots/shot2.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/fivecity/shots/shot3.jpg"
+        ],
+        "category": "games"
+      },
+      "keys": [
+        "3d9312ce36cdb8f8"
+      ]
     }
   ]
 }
