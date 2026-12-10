@@ -74,23 +74,37 @@ def _read_entry_by_name(f, entries, name):
     return None, None
 
 
-def patch_plist(info: dict) -> dict:
+def _port_by(port_by):
+    # افتراضياً اسم العلامة بالأحرف الكبيرة بدون مسافات (IPA Strong -> IPASTRONG)
+    return port_by or IDENTITY["brand"].upper().replace(" ", "")
+
+
+def patch_plist(info: dict, port_by=None, game=None) -> dict:
     ident = {k: v.format(**IDENTITY) if isinstance(v, str) else v for k, v in IDENTITY.items()}
     info["NSHumanReadableCopyright"] = IDENTITY["copyright"]
-    info["IPAStrongCredits"] = {
+    credits = {
         "brand": IDENTITY["brand"],
         "developer": "@" + IDENTITY["dev"],
         "channel": "@" + IDENTITY["channel"],
         "channelURL": "https://t.me/" + IDENTITY["channel"],
         "rights": IDENTITY["rights_ar"],
         "copyright": IDENTITY["copyright"],
+        "portBy": "iOS Port by " + _port_by(port_by),
     }
+    if game:
+        credits["game"] = game   # إسناد اللعبة لأصحابها (مثل سطر أسفل الصورة)
+    info["IPAStrongCredits"] = credits
     return info
 
 
-def build(ipa_in, dylib, ipa_out, inject_dylib=True):
+def build(ipa_in, dylib, ipa_out, inject_dylib=True, port_by=None, game=None):
     text = {k: v for k, v in IDENTITY.items()}
-    credits = CREDITS_TEXT.format(**text).encode("utf-8")
+    credits_body = CREDITS_TEXT.format(**text)
+    # أسطر البورت واللعبة (مثل الصورة: "iOS PORT BY IPASTRONG" + حقوق اللعبة)
+    credits_body += "\niOS Port by {}\n".format(_port_by(port_by))
+    if game:
+        credits_body += game.rstrip() + "\n"
+    credits = credits_body.encode("utf-8")
     toml_hdr = TOML_HEADER.format(**text).encode("utf-8")
 
     # (5)+(4) حقن المكتبة غير-weak، واسم المكتبة يحمل الهوية فينكتب داخل الملف التنفيذي.
@@ -110,7 +124,7 @@ def build(ipa_in, dylib, ipa_out, inject_dylib=True):
         entries, _ = II.read_central(f)
         app_dir, exe_entry, info = II.find_app(entries, f)
 
-        info = patch_plist(info)
+        info = patch_plist(info, port_by=port_by, game=game)
         new_info = plistlib.dumps(info)
 
         # toml: أضف الترويسة فوقه إذا موجود
@@ -181,11 +195,16 @@ def main(argv=None):
     ap.add_argument("--out", required=True)
     ap.add_argument("--no-dylib", action="store_true",
                     help="بدون أي حقن: بس الحقوق داخل الملفات (Info.plist + CREDITS + toml)")
+    ap.add_argument("--port-by", default=None,
+                    help="اسم ناشر البورت (افتراضي: IPASTRONG) — يظهر كـ 'iOS Port by ...'")
+    ap.add_argument("--game", default=None,
+                    help="سطر إسناد اللعبة لأصحابها، مثل: 'Call of Duty 4 © Activision. Requires your own legally owned game files.'")
     a = ap.parse_args(argv)
     if not a.no_dylib and not a.dylib:
         ap.error("--dylib مطلوب (أو استخدم --no-dylib)")
     try:
-        r = build(a.ipa, a.dylib, a.out, inject_dylib=not a.no_dylib)
+        r = build(a.ipa, a.dylib, a.out, inject_dylib=not a.no_dylib,
+                  port_by=a.port_by, game=a.game)
     except II.InjectError as e:
         print("فشل:", e, file=sys.stderr)
         return 2
