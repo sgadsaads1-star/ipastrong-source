@@ -1,9 +1,10 @@
 {
   "checked": 400,
   "outcomes": {
-    "ok": 384,
-    "missing": 13,
-    "temporary": 3
+    "ok": 377,
+    "temporary": 1,
+    "missing": 21,
+    "restricted": 1
   },
   "repaired": [],
   "unresolved": [
@@ -12,16 +13,36 @@
       "url": "https://dl.ikiraplus.workers.dev/dl/pubg-mobile-hack-v4.6.0"
     },
     {
+      "name": "Watusi (Business Duplicate)",
+      "url": "https://fouadraheb.com/dl/storage/ipa/1792478430259-at6vj/com.fouadraheb.watusiSMB_26.41.74_watusi3_1.3.27_sl.ipa"
+    },
+    {
       "name": "Nature Board Game",
       "url": "https://file.ipaomtk.com/nature-board-game/Nature-Board-Game-IPAOMTK.COM.ipa"
+    },
+    {
+      "name": "Jelly Clicker: Idle Game",
+      "url": "https://file.ipaomtk.com/jelly-clicker-idle-game/jelly-clicker-idle-game-IPAOMTK.COM.ipa"
     },
     {
       "name": "Tower War - Tactical Conquest",
       "url": "https://file.ipaomtk.com/tower-war-tactical-conquest/tower-war-tactical-conquest-IPAOMTK.COM.ipa"
     },
     {
+      "name": "Slideshow Maker Video & Photo",
+      "url": "https://file.ipaomtk.com/slideshow-maker-video-photo/Slide-Show-ipaomtk.com-1.30.0.ipa"
+    },
+    {
+      "name": "Blur-Video",
+      "url": "https://file.ipaomtk.com/blur-video/BlurVideo-ipaomtk.com.ipa"
+    },
+    {
       "name": "English Mastery - TOEIC, IELTS",
       "url": "https://file.ipaomtk.com/english-mastery-toeic-ielts/english-mastery-toeic-ielts-IPAOMTK.COM.ipa"
+    },
+    {
+      "name": "Powerlust - Action RPG offline",
+      "url": "https://file.ipaomtk.com/powerlust-action-rpg-offline/Powerlust-Action-RPG-IPAOMTK.COM.ipa"
     },
     {
       "name": "Chef & Friends: Cooking Game",
@@ -52,8 +73,16 @@
       "url": "https://file.ipaomtk.com/titan-soul-action-rpg-offline/Titan-Soul-Action-RPG-Offline-IPAOMTK.COM.ipa"
     },
     {
+      "name": "Idle Planet Miner",
+      "url": "https://file.ipaomtk.com/idle-planet-miner/Idle-Planet-Miner-IPAOMTK.COM.ipa"
+    },
+    {
       "name": "Star2 Random Defense(S2RD)",
       "url": "https://file.ipaomtk.com/star2-random-defense-s2rd/star2-random-defense-s2rd-IPAOMTK.COM.ipa"
+    },
+    {
+      "name": "Idle Egg Factory 3D",
+      "url": "https://file.ipaomtk.com/idle-egg-factory-3d/idle-egg-factory-3d-IPAOMTK.COM.ipa"
     },
     {
       "name": "Police Simulator Cop Car Games",
@@ -88,6 +117,14 @@
       "url": "https://file.ipaomtk.com/rumble-legion-pocket-heroes/Rumble-Legion.ipa"
     },
     {
+      "name": "Solitaire Cruise Tripeaks Game",
+      "url": "https://file.ipaomtk.com/solitaire-cruise-tripeaks-game/solitaire-cruise-tripeaks-game-IPAOMTK.COM.ipa"
+    },
+    {
+      "name": "Trash Tycoon Idle business",
+      "url": "https://file.ipaomtk.com/trash-tycoon-idle-empire/trash-tycoon-idle-empire-IPAOMTK.COM.ipa"
+    },
+    {
       "name": "War Regions - Tactical Game",
       "url": "https://file.ipaomtk.com/war-regions-tactical-game/War_Regions_ipaomtk.com.ipa"
     },
@@ -96,8 +133,16 @@
       "url": "https://file.ipaomtk.com/zombie-idle-defense-ipa/Zombie-Idle-Defense.ipa"
     },
     {
+      "name": "Drift Max World – Racing Game",
+      "url": "https://file.ipaomtk.com/drift-max-world-racing-game/Drift-Max-World.ipa"
+    },
+    {
       "name": "Idle Cinema Empire Idle Games",
       "url": "https://file.ipaomtk.com/idle-cinema-empire/Idle-Cinema-Empire.ipa"
+    },
+    {
+      "name": "Pixel Heroes Idle",
+      "url": "https://file.ipaomtk.com/pixel-heroes-idle/pixel-heroes-idle.ipa"
     },
     {
       "name": "Soul Launcher Tower Defense",
@@ -108,12 +153,20 @@
       "url": "https://file.ipaomtk.com/tiny-quest-idle-rpg-game/TinyQuest.ipa"
     },
     {
+      "name": "Granny",
+      "url": "https://dl.iosvizor.net/granny/granny-v1.8.4-iosvizor.ipa"
+    },
+    {
       "name": "Pawn to Don Mafia Crime Story",
       "url": "https://file.ipaomtk.com/pawn-to-don-mafia-crime-story/Pawn-to-Don-Mafia-Crime-Story-IPAOMTK.COM.ipa"
     },
     {
       "name": "Guardian Hunter",
       "url": "https://file.ipaomtk.com/guardian-hunter/Guardian-Hunter-IPAOMTK.COM.ipa"
+    },
+    {
+      "name": "Wiggle Defender",
+      "url": "https://file.ipaomtk.com/wiggle-defender-strategy-td/Wiggle-Defender-Strategy-TD-IPAOMTK.COM.ipa"
     },
     {
       "name": "Sofa",
@@ -124,13 +177,21 @@
       "url": "https://file.ipaomtk.com/case-chase-clicker-csgo-skins/Case-Chase-Clicker-IPAOMTK.COM.ipa"
     },
     {
+      "name": "YouTube Plus (iOS14+)",
+      "url": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0+19.20.2.ipa"
+    },
+    {
+      "name": "YouTube Plus (iOS15+)",
+      "url": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0+20.21.6.ipa"
+    },
+    {
       "name": "YouTube Plus (iOS16+)",
       "url": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0+21.32.4.ipa"
     }
   ],
-  "date": "2026-12-10T14:01:19.669964+00:00",
-  "inputApps": 4972,
-  "outputApps": 4972,
+  "date": "2026-12-10T19:42:19.885650+00:00",
+  "inputApps": 4974,
+  "outputApps": 4975,
   "preservedApps": 52,
   "recoveredPublishedSource": false,
   "removedApps": 111,
@@ -142,12 +203,12 @@
     "sources": [
       {
         "source": "https://repository.apptesters.org",
-        "apps": 10761,
+        "apps": 10765,
         "error": null
       },
       {
         "source": "https://ipa.cypwn.xyz/cypwn.json",
-        "apps": 209,
+        "apps": 210,
         "error": null
       },
       {
@@ -301,8 +362,8 @@
         "error": null
       }
     ],
-    "inputRecords": 25422,
-    "outputApps": 5812,
+    "inputRecords": 25429,
+    "outputApps": 5814,
     "rejectedRecords": 209
   },
   "deduplication": {
@@ -604,7 +665,7 @@
       }
     ],
     "mirrors": {
-      "removedMirrors": 707
+      "removedMirrors": 706
     }
   },
   "blockedFamilies": {
