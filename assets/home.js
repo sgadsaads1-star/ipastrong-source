@@ -147,14 +147,8 @@ function buildPanelCard(a) {
   cName.onclick = async () => { try { await copyText(a.name); cName.classList.add('done'); cName.lastChild.textContent = 'تم النسخ'; toast('تم نسخ اسم التطبيق', 'ok'); setTimeout(() => { cName.classList.remove('done'); cName.lastChild.textContent = 'نسخ الاسم'; }, 1800); } catch { toast('تعذّر النسخ. انسخ الاسم يدويًا.', 'err'); } };
   const share = make('button', 'btn soft'); share.type = 'button'; share.append(icon('link'), make('span', '', 'رابط التطبيق'));
   share.onclick = async () => { const u = location.origin + location.pathname + '#q=' + encodeURIComponent(a.name); try { if (navigator.share && matchMedia('(pointer:coarse)').matches) await navigator.share({ title: a.name, url: u }); else { await copyText(u); toast('تم نسخ رابط التطبيق', 'ok'); } } catch { } };
+  /* الموقع للعرض فقط: لا تنزيل ولا نسخ رابط IPA ولا توقيع. التثبيت عبر المتجر فقط. */
   act.append(req, cName, share);
-  if (a.downloadURL) {
-    const cl = make('button', 'btn soft'); cl.type = 'button'; cl.append(icon('copy'), make('span', '', 'نسخ رابط IPA'));
-    cl.onclick = async () => { try { await copyText(a.downloadURL); toast('تم نسخ رابط IPA المباشر', 'ok'); } catch { toast('تعذّر النسخ. أعد المحاولة.', 'err'); } };
-    const dl = make('a', 'btn soft'); dl.href = a.downloadURL; dl.target = '_blank'; dl.rel = 'noopener'; dl.append(icon('down'), make('span', '', 'تنزيل IPA'));
-    const sg = make('a', 'btn soft'); sg.href = './signer.html?' + new URLSearchParams({ bundleId: a.bundleIdentifier || '', version: a.version || '1.0', title: a.name || '', ipaUrl: a.downloadURL, icon: a.icon.startsWith('http') ? a.icon : '' }); sg.append(icon('shield'), make('span', '', 'وقّع بشهادتك'));
-    act.append(cl, dl, sg);
-  }
   pi.append(act, make('p', 'pnote', 'يفتح طلب التثبيت قناة المتجر على تيليجرام.'));
   card.append(pv, pi);
   return card;
