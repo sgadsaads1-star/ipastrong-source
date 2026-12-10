@@ -42,8 +42,9 @@ static NSString *IPSReveal(const unsigned char *a, const unsigned char *b, unsig
         NSData *pb = IPSXor(b, len, IPS_KEY_B);
         if (IPSMatch(pb, sha)) return [[NSString alloc] initWithData:pb encoding:NSUTF8StringEncoding];
     }
+    // ما نرجّع أبداً نص صريح مكتوب بالكود (عشان ما ينلقى بـ strings): نفك A كأفضل محاولة.
     NSString *s = [[NSString alloc] initWithData:pa encoding:NSUTF8StringEncoding];
-    return s ?: @"IPA Strong";
+    return s ?: @"";
 }
 
 static NSString *IPSBrand(void)   { return IPSReveal(IPS_BRAND_A, IPS_BRAND_B, IPS_BRAND_LEN, IPS_BRAND_SHA); }
