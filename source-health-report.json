@@ -1,9 +1,9 @@
 {
   "checked": 400,
   "outcomes": {
-    "ok": 390,
-    "restricted": 5,
-    "missing": 5
+    "ok": 392,
+    "missing": 7,
+    "temporary": 1
   },
   "repaired": [],
   "unresolved": [
@@ -12,8 +12,32 @@
       "url": "https://dl.ikiraplus.workers.dev/dl/pubg-mobile-hack-v4.6.0"
     },
     {
+      "name": "Tower War - Tactical Conquest",
+      "url": "https://file.ipaomtk.com/tower-war-tactical-conquest/tower-war-tactical-conquest-IPAOMTK.COM.ipa"
+    },
+    {
+      "name": "바르디안: Vardian",
+      "url": "https://file.ipaomtk.com/%EB%B0%94%EB%A5%B4%EB%94%94%EC%95%88-vardian/Vardian-IPAOMTK.COM.ipa"
+    },
+    {
+      "name": "Transcender : Idle RPG",
+      "url": "https://file.ipaomtk.com/transcender-idle-rpg/Transcender-IPAOMTK.COM.ipa"
+    },
+    {
       "name": "Last Green:Tower Defense",
       "url": "https://file.ipaomtk.com/last-greentower-defense/last-greentower-defense-IPAOMTK.COM.ipa"
+    },
+    {
+      "name": "Star2 Random Defense(S2RD)",
+      "url": "https://file.ipaomtk.com/star2-random-defense-s2rd/star2-random-defense-s2rd-IPAOMTK.COM.ipa"
+    },
+    {
+      "name": "Zombie Idle Defense",
+      "url": "https://file.ipaomtk.com/zombie-idle-defense-ipa/Zombie-Idle-Defense.ipa"
+    },
+    {
+      "name": "Idle Cinema Empire Idle Games",
+      "url": "https://file.ipaomtk.com/idle-cinema-empire/Idle-Cinema-Empire.ipa"
     },
     {
       "name": "Soul Launcher Tower Defense",
@@ -36,7 +60,7 @@
       "url": "https://file.ipaomtk.com/case-chase-clicker-csgo-skins/Case-Chase-Clicker-IPAOMTK.COM.ipa"
     }
   ],
-  "date": "2026-12-09T19:18:43.300720+00:00",
+  "date": "2026-12-10T01:54:18.254019+00:00",
   "inputApps": 4966,
   "outputApps": 4966,
   "preservedApps": 52,
@@ -55,7 +79,7 @@
       },
       {
         "source": "https://ipa.cypwn.xyz/cypwn.json",
-        "apps": 210,
+        "apps": 209,
         "error": null
       },
       {
@@ -209,7 +233,7 @@
         "error": null
       }
     ],
-    "inputRecords": 25383,
+    "inputRecords": 25382,
     "outputApps": 5810,
     "rejectedRecords": 209
   },
