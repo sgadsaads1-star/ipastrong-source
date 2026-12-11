@@ -1,10 +1,8 @@
 {
   "checked": 400,
   "outcomes": {
-    "ok": 377,
-    "temporary": 1,
-    "missing": 21,
-    "restricted": 1
+    "ok": 389,
+    "missing": 11
   },
   "repaired": [],
   "unresolved": [
@@ -15,6 +13,10 @@
     {
       "name": "Watusi (Business Duplicate)",
       "url": "https://fouadraheb.com/dl/storage/ipa/1792478430259-at6vj/com.fouadraheb.watusiSMB_26.41.74_watusi3_1.3.27_sl.ipa"
+    },
+    {
+      "name": "Watusi (Business)",
+      "url": "https://fouadraheb.com/dl/storage/ipa/1792478430259-1xo13/net.whatsapp.WhatsAppSMB_26.41.74_watusi3_1.3.27_sl.ipa"
     },
     {
       "name": "Nature Board Game",
@@ -49,6 +51,10 @@
       "url": "https://file.ipaomtk.com/chef-and-friends-cooking-game-ipa/Chef-Friends-IPAOMTK.COM.ipa"
     },
     {
+      "name": "Word Trip - Word Puzzles Games",
+      "url": "https://file.ipaomtk.com/word-trip-word-puzzles-games/Word-Trip-Word-Puzzles-IPAOMTK.COM.ipa"
+    },
+    {
       "name": "바르디안: Vardian",
       "url": "https://file.ipaomtk.com/%EB%B0%94%EB%A5%B4%EB%94%94%EC%95%88-vardian/Vardian-IPAOMTK.COM.ipa"
     },
@@ -81,8 +87,16 @@
       "url": "https://file.ipaomtk.com/star2-random-defense-s2rd/star2-random-defense-s2rd-IPAOMTK.COM.ipa"
     },
     {
+      "name": "Survival RPG: Open World Craft",
+      "url": "https://file.ipaomtk.com/survival-rpg-open-world-craft/survival-rpg-open-world-craft-IPAOMTK.COM.ipa"
+    },
+    {
       "name": "Idle Egg Factory 3D",
       "url": "https://file.ipaomtk.com/idle-egg-factory-3d/idle-egg-factory-3d-IPAOMTK.COM.ipa"
+    },
+    {
+      "name": "Dungeon Village 2",
+      "url": "https://file.ipaomtk.com/dungeon-village-2/Dungeon_Village_2_ipaomtk.com.ipa"
     },
     {
       "name": "Police Simulator Cop Car Games",
@@ -99,6 +113,10 @@
     {
       "name": "Idle Business Empire Tycoon!",
       "url": "https://file.ipaomtk.com/idle-business-empire-tycoon/idle-business-empire-tycoon-IPAOMTK.COM.ipa"
+    },
+    {
+      "name": "Universal Truck Simulator",
+      "url": "https://file.ipaomtk.com/universal-truck-simulator/Universal_Truck_Simulator-v1.15.0-ipaomtk.com.ipa"
     },
     {
       "name": "Ammo Fever: Tower Gun Defense",
@@ -121,6 +139,10 @@
       "url": "https://file.ipaomtk.com/solitaire-cruise-tripeaks-game/solitaire-cruise-tripeaks-game-IPAOMTK.COM.ipa"
     },
     {
+      "name": "Super Tank Battle R - Type X",
+      "url": "https://file.ipaomtk.com/super-tank-battle-r-type-x/Super_Tank_Battle_R_-_Type_X-v7.02_2024-10-16_19-52-10-ipaomtk.com.ipa"
+    },
+    {
       "name": "Trash Tycoon Idle business",
       "url": "https://file.ipaomtk.com/trash-tycoon-idle-empire/trash-tycoon-idle-empire-IPAOMTK.COM.ipa"
     },
@@ -131,6 +153,10 @@
     {
       "name": "Zombie Idle Defense",
       "url": "https://file.ipaomtk.com/zombie-idle-defense-ipa/Zombie-Idle-Defense.ipa"
+    },
+    {
+      "name": "Clash of Destiny Good vs Evil",
+      "url": "https://file.ipaomtk.com/clash-of-destiny-good-vs-evil/Clash-of-Destiny-ipaomtk.com.ipa"
     },
     {
       "name": "Drift Max World – Racing Game",
@@ -189,9 +215,9 @@
       "url": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0+21.32.4.ipa"
     }
   ],
-  "date": "2026-12-10T19:42:19.885650+00:00",
-  "inputApps": 4974,
-  "outputApps": 4975,
+  "date": "2026-12-11T01:54:10.705329+00:00",
+  "inputApps": 4976,
+  "outputApps": 4976,
   "preservedApps": 52,
   "recoveredPublishedSource": false,
   "removedApps": 111,
@@ -203,7 +229,7 @@
     "sources": [
       {
         "source": "https://repository.apptesters.org",
-        "apps": 10765,
+        "apps": 10767,
         "error": null
       },
       {
@@ -362,8 +388,8 @@
         "error": null
       }
     ],
-    "inputRecords": 25429,
-    "outputApps": 5814,
+    "inputRecords": 25432,
+    "outputApps": 5815,
     "rejectedRecords": 209
   },
   "deduplication": {
