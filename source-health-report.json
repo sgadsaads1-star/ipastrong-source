@@ -1,10 +1,9 @@
 {
   "checked": 400,
   "outcomes": {
-    "ok": 389,
-    "missing": 1,
-    "restricted": 3,
-    "temporary": 7
+    "ok": 394,
+    "restricted": 1,
+    "missing": 5
   },
   "repaired": [],
   "unresolved": [
@@ -173,6 +172,14 @@
       "url": "https://file.ipaomtk.com/pixel-heroes-idle/pixel-heroes-idle.ipa"
     },
     {
+      "name": "President Simulator",
+      "url": "https://file.ipaomtk.com/president-simulator/President-Simulator.ipa"
+    },
+    {
+      "name": "Ramp Racing 3D Extreme Race",
+      "url": "https://file.ipaomtk.com/ramp-racing-3d-extreme-race-ipa/Ramp-Racing3D.ipa"
+    },
+    {
       "name": "Soul Launcher Tower Defense",
       "url": "https://file.ipaomtk.com/soul-launcher-tower-defense/soul-launcher-tower-defense.ipa"
     },
@@ -195,6 +202,10 @@
     {
       "name": "Wiggle Defender",
       "url": "https://file.ipaomtk.com/wiggle-defender-strategy-td/Wiggle-Defender-Strategy-TD-IPAOMTK.COM.ipa"
+    },
+    {
+      "name": "Voloco",
+      "url": "https://file.ipaomtk.com/voloco-vocal-recording-studio/Voloco-Vocal-Recording-Studio-IPAOMTK.com.ipa"
     },
     {
       "name": "Sofa",
@@ -221,14 +232,14 @@
       "url": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0+21.32.4.ipa"
     }
   ],
-  "date": "2026-12-11T13:22:24.823692+00:00",
-  "inputApps": 4979,
+  "date": "2026-12-11T13:25:21.485934+00:00",
+  "inputApps": 4980,
   "outputApps": 4980,
-  "preservedApps": 48,
+  "preservedApps": 51,
   "recoveredPublishedSource": false,
-  "removedApps": 111,
+  "removedApps": 109,
   "catalogPolicy": {
-    "removedApps": 111,
+    "removedApps": 109,
     "removedVersions": 8
   },
   "upstream": {
@@ -290,8 +301,8 @@
       },
       {
         "source": "https://source.ryuksign.com/",
-        "apps": 0,
-        "error": "<urlopen error timed out>"
+        "apps": 9,
+        "error": null
       },
       {
         "source": "https://pokemmo.eu/altstore/",
@@ -395,7 +406,7 @@
       }
     ],
     "inputRecords": 25440,
-    "outputApps": 5797,
+    "outputApps": 5816,
     "rejectedRecords": 209
   },
   "deduplication": {
@@ -701,7 +712,7 @@
     }
   },
   "blockedFamilies": {
-    "removedApps": 12,
+    "removedApps": 36,
     "strippedCredits": 0
   },
   "catalogLimit": {
