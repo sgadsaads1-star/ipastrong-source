@@ -2723,6 +2723,66 @@
       "keys": [
         "f7cacc9624fa3961"
       ]
+    },
+    {
+      "urls": [
+        "https://ts.buzzheavier.com/d/rp4m1pv6iwyr?v=4M6pMl3jhluOeofuEt9KjuuaSOammYQQylhaiCkPP1pH2TlreD85CO6y6nBVrZS3-pX3WcO2nv-ZlLxC9gkaBGUMK5bm227V1gCsoOLAxHLe25_sCeQHYAQG5NDhGCpCUn47BjqJ596bQeXPkFkTeiga-hJ1Tw2Ndlggw-6cK3ctBP7Z27AttA8ExJsdvRM6fld-L9WZB0s"
+      ],
+      "patch": {
+        "bundleIdentifier": "org.nxnativewindows.01008cf01baac000",
+        "developerName": "IPA Strong",
+        "version": "1.0.0",
+        "versionDate": "2026-12-11T22:40:26.154133+00:00",
+        "downloadURL": "https://ts.buzzheavier.com/d/rp4m1pv6iwyr?v=4M6pMl3jhluOeofuEt9KjuuaSOammYQQylhaiCkPP1pH2TlreD85CO6y6nBVrZS3-pX3WcO2nv-ZlLxC9gkaBGUMK5bm227V1gCsoOLAxHLe25_sCeQHYAQG5NDhGCpCUn47BjqJ596bQeXPkFkTeiga-hJ1Tw2Ndlggw-6cK3ctBP7Z27AttA8ExJsdvRM6fld-L9WZB0s",
+        "size": 5545709069,
+        "versions": [
+          {
+            "version": "1.0.0",
+            "date": "2026-12-11T22:40:26.154133+00:00",
+            "downloadURL": "https://ts.buzzheavier.com/d/rp4m1pv6iwyr?v=4M6pMl3jhluOeofuEt9KjuuaSOammYQQylhaiCkPP1pH2TlreD85CO6y6nBVrZS3-pX3WcO2nv-ZlLxC9gkaBGUMK5bm227V1gCsoOLAxHLe25_sCeQHYAQG5NDhGCpCUn47BjqJ596bQeXPkFkTeiga-hJ1Tw2Ndlggw-6cK3ctBP7Z27AttA8ExJsdvRM6fld-L9WZB0s",
+            "size": 5545709069,
+            "sha256": "746b98c2c042b913526c5c08a059b7b5957713627bca4e5c65f523bb840b4ea4",
+            "buildVersion": "1.0.0",
+            "minOSVersion": "26.0"
+          }
+        ],
+        "sha256": "746b98c2c042b913526c5c08a059b7b5957713627bca4e5c65f523bb840b4ea4",
+        "minOSVersion": "26.0",
+        "name": "The Legend of Zelda",
+        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/746b98c2c042b913526c5c08.png",
+        "localizedDescription": "",
+        "_sourceURL": "local",
+        "_addedFromLink": true
+      },
+      "seed": {
+        "bundleIdentifier": "org.nxnativewindows.01008cf01baac000",
+        "developerName": "IPA Strong",
+        "version": "1.0.0",
+        "versionDate": "2026-12-11T22:40:26.154133+00:00",
+        "downloadURL": "https://ts.buzzheavier.com/d/rp4m1pv6iwyr?v=4M6pMl3jhluOeofuEt9KjuuaSOammYQQylhaiCkPP1pH2TlreD85CO6y6nBVrZS3-pX3WcO2nv-ZlLxC9gkaBGUMK5bm227V1gCsoOLAxHLe25_sCeQHYAQG5NDhGCpCUn47BjqJ596bQeXPkFkTeiga-hJ1Tw2Ndlggw-6cK3ctBP7Z27AttA8ExJsdvRM6fld-L9WZB0s",
+        "size": 5545709069,
+        "versions": [
+          {
+            "version": "1.0.0",
+            "date": "2026-12-11T22:40:26.154133+00:00",
+            "downloadURL": "https://ts.buzzheavier.com/d/rp4m1pv6iwyr?v=4M6pMl3jhluOeofuEt9KjuuaSOammYQQylhaiCkPP1pH2TlreD85CO6y6nBVrZS3-pX3WcO2nv-ZlLxC9gkaBGUMK5bm227V1gCsoOLAxHLe25_sCeQHYAQG5NDhGCpCUn47BjqJ596bQeXPkFkTeiga-hJ1Tw2Ndlggw-6cK3ctBP7Z27AttA8ExJsdvRM6fld-L9WZB0s",
+            "size": 5545709069,
+            "sha256": "746b98c2c042b913526c5c08a059b7b5957713627bca4e5c65f523bb840b4ea4",
+            "buildVersion": "1.0.0",
+            "minOSVersion": "26.0"
+          }
+        ],
+        "sha256": "746b98c2c042b913526c5c08a059b7b5957713627bca4e5c65f523bb840b4ea4",
+        "minOSVersion": "26.0",
+        "name": "The Legend of Zelda",
+        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/746b98c2c042b913526c5c08.png",
+        "localizedDescription": "",
+        "_sourceURL": "local",
+        "_addedFromLink": true
+      },
+      "keys": [
+        "193fcecb31242632"
+      ]
     }
   ]
 }
