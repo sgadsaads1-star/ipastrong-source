@@ -628,126 +628,6 @@
     },
     {
       "urls": [
-        "https://github.com/sgadsaads1-star/ipa-link/releases/download/gtavport/GTA5Port-ipastrong-online.ipa"
-      ],
-      "patch": {
-        "bundleIdentifier": "io.github.playgta5ios.app",
-        "developerName": "IPA Strong",
-        "version": "2.0.0",
-        "versionDate": "2026-12-07T19:55:42.058205+00:00",
-        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/gtavport/GTA5Port-ipastrong-online.ipa",
-        "size": 152687112,
-        "versions": [
-          {
-            "version": "2.0.0",
-            "date": "2026-12-07T19:55:42.058205+00:00",
-            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/gtavport/GTA5Port-ipastrong-online.ipa",
-            "size": 152687112,
-            "sha256": "bce20c82cfa17eb9979f5196293c02e52dfafa6ba13dc50b7d4752bb7b8c43dd",
-            "buildVersion": "45",
-            "minOSVersion": "16.0"
-          }
-        ],
-        "sha256": "bce20c82cfa17eb9979f5196293c02e52dfafa6ba13dc50b7d4752bb7b8c43dd",
-        "minOSVersion": "16.0",
-        "name": "GTA5 Port",
-        "iconURL": "",
-        "localizedDescription": "",
-        "_sourceURL": "local",
-        "_addedFromLink": true
-      },
-      "seed": {
-        "bundleIdentifier": "io.github.playgta5ios.app",
-        "developerName": "IPA Strong",
-        "version": "2.0.0",
-        "versionDate": "2026-12-07T19:55:42.058205+00:00",
-        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/gtavport/GTA5Port-ipastrong-online.ipa",
-        "size": 152687112,
-        "versions": [
-          {
-            "version": "2.0.0",
-            "date": "2026-12-07T19:55:42.058205+00:00",
-            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/gtavport/GTA5Port-ipastrong-online.ipa",
-            "size": 152687112,
-            "sha256": "bce20c82cfa17eb9979f5196293c02e52dfafa6ba13dc50b7d4752bb7b8c43dd",
-            "buildVersion": "45",
-            "minOSVersion": "16.0"
-          }
-        ],
-        "sha256": "bce20c82cfa17eb9979f5196293c02e52dfafa6ba13dc50b7d4752bb7b8c43dd",
-        "minOSVersion": "16.0",
-        "name": "GTA5 Port",
-        "iconURL": "",
-        "localizedDescription": "",
-        "_sourceURL": "local",
-        "_addedFromLink": true
-      },
-      "keys": [
-        "81ec232f5d101fc8"
-      ]
-    },
-    {
-      "urls": [
-        "https://github.com/sgadsaads1-star/ipa-link/releases/download/hajwala/uhd-hajwala-drift-simulator-v1.2.69-IPAOMTK.COM.ipa"
-      ],
-      "patch": {
-        "bundleIdentifier": "io.madhook.uhddrifter",
-        "developerName": "IPA Strong",
-        "version": "1.2.69",
-        "versionDate": "2026-12-07T19:55:49.601994+00:00",
-        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/hajwala/uhd-hajwala-drift-simulator-v1.2.69-IPAOMTK.COM.ipa",
-        "size": 650145232,
-        "versions": [
-          {
-            "version": "1.2.69",
-            "date": "2026-12-07T19:55:49.601994+00:00",
-            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/hajwala/uhd-hajwala-drift-simulator-v1.2.69-IPAOMTK.COM.ipa",
-            "size": 650145232,
-            "sha256": "576192102107da213ee1cd545e97687c3a12698ee2bc43c1dad2fa40efee7cc6",
-            "buildVersion": "1",
-            "minOSVersion": "10.0"
-          }
-        ],
-        "sha256": "576192102107da213ee1cd545e97687c3a12698ee2bc43c1dad2fa40efee7cc6",
-        "minOSVersion": "10.0",
-        "name": "Hajwala Drift Simulator",
-        "iconURL": "",
-        "localizedDescription": "",
-        "_sourceURL": "local",
-        "_addedFromLink": true
-      },
-      "seed": {
-        "bundleIdentifier": "io.madhook.uhddrifter",
-        "developerName": "IPA Strong",
-        "version": "1.2.69",
-        "versionDate": "2026-12-07T19:55:49.601994+00:00",
-        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/hajwala/uhd-hajwala-drift-simulator-v1.2.69-IPAOMTK.COM.ipa",
-        "size": 650145232,
-        "versions": [
-          {
-            "version": "1.2.69",
-            "date": "2026-12-07T19:55:49.601994+00:00",
-            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/hajwala/uhd-hajwala-drift-simulator-v1.2.69-IPAOMTK.COM.ipa",
-            "size": 650145232,
-            "sha256": "576192102107da213ee1cd545e97687c3a12698ee2bc43c1dad2fa40efee7cc6",
-            "buildVersion": "1",
-            "minOSVersion": "10.0"
-          }
-        ],
-        "sha256": "576192102107da213ee1cd545e97687c3a12698ee2bc43c1dad2fa40efee7cc6",
-        "minOSVersion": "10.0",
-        "name": "Hajwala Drift Simulator",
-        "iconURL": "",
-        "localizedDescription": "",
-        "_sourceURL": "local",
-        "_addedFromLink": true
-      },
-      "keys": [
-        "7d834e1c918e8776"
-      ]
-    },
-    {
-      "urls": [
         "https://dl.ikiraplus.workers.dev/dl/garena-delta-force-hack_1.203.37119"
       ],
       "patch": {
@@ -1036,68 +916,6 @@
       },
       "keys": [
         "a7aecc1202ea690c"
-      ]
-    },
-    {
-      "urls": [
-        "https://github.com/sgadsaads1-star/ipa-link/releases/download/Gtavpro/GTA5.PRO.ipa"
-      ],
-      "patch": {
-        "bundleIdentifier": "com.macport.gtav",
-        "developerName": "IPA Strong",
-        "version": "1.0",
-        "versionDate": "2026-12-08T19:39:51.558181+00:00",
-        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/Gtavpro/GTA5.PRO.ipa",
-        "size": 110279952,
-        "versions": [
-          {
-            "version": "1.0",
-            "date": "2026-12-08T19:39:51.558181+00:00",
-            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/Gtavpro/GTA5.PRO.ipa",
-            "size": 110279952,
-            "sha256": "29bf40a614f77e8063431c7052452d0130e96f33965126e2fa5587678900b73b",
-            "buildVersion": "1",
-            "minOSVersion": "10.0"
-          }
-        ],
-        "sha256": "29bf40a614f77e8063431c7052452d0130e96f33965126e2fa5587678900b73b",
-        "minOSVersion": "10.0",
-        "name": "Gta v pro",
-        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/29bf40a614f77e8063431c70.png",
-        "localizedDescription": "الداتا والشرح موجود في قناه ipastrong",
-        "_sourceURL": "local",
-        "_addedFromLink": true,
-        "category": "games"
-      },
-      "seed": {
-        "bundleIdentifier": "com.macport.gtav",
-        "developerName": "IPA Strong",
-        "version": "1.0",
-        "versionDate": "2026-12-08T19:39:51.558181+00:00",
-        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/Gtavpro/GTA5.PRO.ipa",
-        "size": 110279952,
-        "versions": [
-          {
-            "version": "1.0",
-            "date": "2026-12-08T19:39:51.558181+00:00",
-            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/Gtavpro/GTA5.PRO.ipa",
-            "size": 110279952,
-            "sha256": "29bf40a614f77e8063431c7052452d0130e96f33965126e2fa5587678900b73b",
-            "buildVersion": "1",
-            "minOSVersion": "10.0"
-          }
-        ],
-        "sha256": "29bf40a614f77e8063431c7052452d0130e96f33965126e2fa5587678900b73b",
-        "minOSVersion": "10.0",
-        "name": "Gta v pro",
-        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/29bf40a614f77e8063431c70.png",
-        "localizedDescription": "الداتا والشرح موجود في قناه ipastrong",
-        "_sourceURL": "local",
-        "_addedFromLink": true,
-        "category": "games"
-      },
-      "keys": [
-        "8788331aa9bba6b2"
       ]
     },
     {
@@ -1950,118 +1768,6 @@
     },
     {
       "urls": [
-        "https://github.com/sgadsaads1-star/ipa-link/releases/download/hitman/Hitman.Absolution.-.1.3.1.ipa"
-      ],
-      "patch": {
-        "bundleIdentifier": "com.feralinteractive.hitmanabsolution-ios",
-        "developerName": "IPA Strong",
-        "version": "1.3.1",
-        "versionDate": "2026-12-09T19:20:39.674914+00:00",
-        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/hitman/Hitman.Absolution.-.1.3.1.ipa",
-        "size": 1475028946,
-        "versions": [
-          {
-            "version": "1.3.1",
-            "date": "2026-12-09T19:20:39.674914+00:00",
-            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/hitman/Hitman.Absolution.-.1.3.1.ipa",
-            "size": 1475028946,
-            "sha256": "aa796ad6b721c00dc07e768969089a547854e0671e336bb116641c04fc9f720d",
-            "buildVersion": "468470.98488.61331",
-            "minOSVersion": "18.0"
-          }
-        ],
-        "sha256": "aa796ad6b721c00dc07e768969089a547854e0671e336bb116641c04fc9f720d",
-        "minOSVersion": "18.0",
-        "name": "Hitman Absolution",
-        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/77/46/9a7746fb-395c-be75-2440-b844e2451f0e/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
-        "localizedDescription": "لعبه مدفوعه في ابل ستور",
-        "_sourceURL": "local",
-        "_addedFromLink": true,
-        "screenshotURLs": [
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1d/53/e0/1d53e029-4b53-f654-7bf3-a481a8a33686/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_1_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/70/a5/3870a542-9e41-8711-6935-bf19129b15df/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_2_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ce/31/f8/ce31f8a8-3748-ab53-cce0-5d1b3937631e/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_3_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/ea/cb/7eeacbb9-72c1-6c5d-05bd-16ec39c47e0f/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_4_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/52/9b/fd529b65-0803-9471-c8c6-ae56a2b17c7a/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_5_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/eb/5c/fa/eb5cfaa9-9adf-da8e-7dd6-644ecada5305/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_6_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/af/2d/2baf2d18-ab31-bc43-a168-44b58b0dc240/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_7_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/15/4e/67154e2f-044f-a27c-d7f2-5c5de6889e94/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_8_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/64/c1/1464c1ef-f5a6-3a46-3137-d39b5bf1db7b/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_9_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8b/f5/5d/8bf55da2-32ef-bda5-e6ad-cafc7533a649/02fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_10_EN.png/320x480bb.jpg"
-        ],
-        "screenshots": [
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1d/53/e0/1d53e029-4b53-f654-7bf3-a481a8a33686/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_1_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/70/a5/3870a542-9e41-8711-6935-bf19129b15df/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_2_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ce/31/f8/ce31f8a8-3748-ab53-cce0-5d1b3937631e/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_3_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/ea/cb/7eeacbb9-72c1-6c5d-05bd-16ec39c47e0f/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_4_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/52/9b/fd529b65-0803-9471-c8c6-ae56a2b17c7a/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_5_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/eb/5c/fa/eb5cfaa9-9adf-da8e-7dd6-644ecada5305/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_6_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/af/2d/2baf2d18-ab31-bc43-a168-44b58b0dc240/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_7_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/15/4e/67154e2f-044f-a27c-d7f2-5c5de6889e94/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_8_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/64/c1/1464c1ef-f5a6-3a46-3137-d39b5bf1db7b/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_9_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8b/f5/5d/8bf55da2-32ef-bda5-e6ad-cafc7533a649/02fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_10_EN.png/320x480bb.jpg"
-        ],
-        "category": "games",
-        "_category": "Games"
-      },
-      "seed": {
-        "bundleIdentifier": "com.feralinteractive.hitmanabsolution-ios",
-        "developerName": "IPA Strong",
-        "version": "1.3.1",
-        "versionDate": "2026-12-09T19:20:39.674914+00:00",
-        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/hitman/Hitman.Absolution.-.1.3.1.ipa",
-        "size": 1475028946,
-        "versions": [
-          {
-            "version": "1.3.1",
-            "date": "2026-12-09T19:20:39.674914+00:00",
-            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/hitman/Hitman.Absolution.-.1.3.1.ipa",
-            "size": 1475028946,
-            "sha256": "aa796ad6b721c00dc07e768969089a547854e0671e336bb116641c04fc9f720d",
-            "buildVersion": "468470.98488.61331",
-            "minOSVersion": "18.0"
-          }
-        ],
-        "sha256": "aa796ad6b721c00dc07e768969089a547854e0671e336bb116641c04fc9f720d",
-        "minOSVersion": "18.0",
-        "name": "Hitman Absolution",
-        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/77/46/9a7746fb-395c-be75-2440-b844e2451f0e/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
-        "localizedDescription": "لعبه مدفوعه في ابل ستور",
-        "_sourceURL": "local",
-        "_addedFromLink": true,
-        "screenshotURLs": [
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1d/53/e0/1d53e029-4b53-f654-7bf3-a481a8a33686/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_1_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/70/a5/3870a542-9e41-8711-6935-bf19129b15df/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_2_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ce/31/f8/ce31f8a8-3748-ab53-cce0-5d1b3937631e/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_3_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/ea/cb/7eeacbb9-72c1-6c5d-05bd-16ec39c47e0f/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_4_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/52/9b/fd529b65-0803-9471-c8c6-ae56a2b17c7a/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_5_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/eb/5c/fa/eb5cfaa9-9adf-da8e-7dd6-644ecada5305/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_6_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/af/2d/2baf2d18-ab31-bc43-a168-44b58b0dc240/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_7_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/15/4e/67154e2f-044f-a27c-d7f2-5c5de6889e94/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_8_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/64/c1/1464c1ef-f5a6-3a46-3137-d39b5bf1db7b/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_9_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8b/f5/5d/8bf55da2-32ef-bda5-e6ad-cafc7533a649/02fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_10_EN.png/320x480bb.jpg"
-        ],
-        "screenshots": [
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1d/53/e0/1d53e029-4b53-f654-7bf3-a481a8a33686/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_1_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/70/a5/3870a542-9e41-8711-6935-bf19129b15df/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_2_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ce/31/f8/ce31f8a8-3748-ab53-cce0-5d1b3937631e/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_3_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/ea/cb/7eeacbb9-72c1-6c5d-05bd-16ec39c47e0f/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_4_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/52/9b/fd529b65-0803-9471-c8c6-ae56a2b17c7a/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_5_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/eb/5c/fa/eb5cfaa9-9adf-da8e-7dd6-644ecada5305/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_6_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/af/2d/2baf2d18-ab31-bc43-a168-44b58b0dc240/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_7_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/15/4e/67154e2f-044f-a27c-d7f2-5c5de6889e94/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_8_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/64/c1/1464c1ef-f5a6-3a46-3137-d39b5bf1db7b/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_9_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8b/f5/5d/8bf55da2-32ef-bda5-e6ad-cafc7533a649/02fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_10_EN.png/320x480bb.jpg"
-        ],
-        "category": "games",
-        "_category": "Games"
-      },
-      "keys": [
-        "26ab0ff8b7ff9efc"
-      ]
-    },
-    {
-      "urls": [
         "https://github.com/sgadsaads1-star/ipa-link/releases/download/gardenspace/Gardenscapes.-.10.1.0.ipa"
       ],
       "patch": {
@@ -2162,394 +1868,6 @@
       },
       "keys": [
         "a6f71985aa7f0fb4"
-      ]
-    },
-    {
-      "urls": [
-        "https://github.com/sgadsaads1-star/ipa-link/releases/download/medvil/Medieval.II.Total.War.-.1.2.3.ipa"
-      ],
-      "patch": {
-        "bundleIdentifier": "com.feralinteractive.medieval2-ios",
-        "developerName": "IPA Strong",
-        "version": "1.2.3",
-        "versionDate": "2026-12-09T19:30:03.348265+00:00",
-        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/medvil/Medieval.II.Total.War.-.1.2.3.ipa",
-        "size": 1286761835,
-        "versions": [
-          {
-            "version": "1.2.3",
-            "date": "2026-12-09T19:30:03.348265+00:00",
-            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/medvil/Medieval.II.Total.War.-.1.2.3.ipa",
-            "size": 1286761835,
-            "sha256": "481d6b487a4c65a15143fa9234b6534b0061a91bd55e3d0249a6b29cbc3950e8",
-            "buildVersion": "322282.60008.27191",
-            "minOSVersion": "10.0"
-          }
-        ],
-        "sha256": "481d6b487a4c65a15143fa9234b6534b0061a91bd55e3d0249a6b29cbc3950e8",
-        "minOSVersion": "10.0",
-        "name": "Medieval II Total War",
-        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/27/04/ff27048d-864b-03a1-70a9-d558de4c53cf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-        "localizedDescription": "READ BEFORE BUYING: Please expand this description and read the full list of supported devices below to confirm that your device is supported.\n\nMEDIEVAL II brings Total War’s compelling mix of massive real-time battles and intricate turn-based strategy to iPhone and iPad. Set across three continents during the turbulent Middle Ages, spectacular conflicts and scheming rivals line the path to power as the great kingdoms of the medieval world vie for supremacy. Be it through diplomacy or conquest, trade or subterfuge, you must secure the resources and loyalty required to rule an empire from the shores of Western Europe to the sands of Arabia.\n\nTHE STRENGTH OF NATIONS\nUnlock up to 17 playable factions and build them into major world powers through statecraft, subterfuge or all-out war.\n\nTHE KINGDOMS EXPANSION\nAvailable via in-app purchase, this massive expansion includes 24 playable factions across four unique, fully featured campaigns. Wage war from the jungles of the Americas to the deserts of the Holy Land, from the deceptively gentle shores of the British Isles to the frigid Baltic plains.\n\nTHE HOTSEATS & HALBERDS UPDATE\nThis major update adds a host of balance improvements to Pikemen, Zweihanders and other late-era units, and, for owners of the Kingdoms expansion, introduces asynchronous multiplayer campaigns on a single device.\n\nTHE ART OF WAR\nDeploy infantry, archers and cavalry into huge real-time battles, with a full range of medieval weaponry at your command.\n\nTHE…",
-        "_sourceURL": "local",
-        "_addedFromLink": true,
-        "screenshotURLs": [
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/f8/e5/30f8e5b7-2bec-6b77-0e1e-c71c7bcf95a2/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_1_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/11/27/70112765-b573-aff0-f338-4918f44bb408/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_2_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/37/d9/4537d99a-776e-13eb-c493-f9c3bf480222/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_4_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/ae/29/a0ae29ff-f1f1-82b3-00f8-b8a8c4dd9d4b/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_3_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/75/9f/b7/759fb7c1-6838-7bfb-53b7-7afb6261d1a3/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_5_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ed/ab/e5/edabe5d8-68da-38bf-0c40-e563f65c37c0/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_9_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/d7/62/3ed7620a-1f45-35e4-544d-a5ab44b41300/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_6_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/b4/0d/a3b40d31-845a-877d-308d-543da2462d93/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_7_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/e0/4d/6ae04dc4-6a92-b02e-42f0-1aeed67f5023/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_8_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/e5/b7/62e5b7f8-3e63-09c3-9eaf-49de2fd8e356/BobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_10_EN.png/320x480bb.jpg"
-        ],
-        "screenshots": [
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/f8/e5/30f8e5b7-2bec-6b77-0e1e-c71c7bcf95a2/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_1_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/11/27/70112765-b573-aff0-f338-4918f44bb408/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_2_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/37/d9/4537d99a-776e-13eb-c493-f9c3bf480222/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_4_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/ae/29/a0ae29ff-f1f1-82b3-00f8-b8a8c4dd9d4b/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_3_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/75/9f/b7/759fb7c1-6838-7bfb-53b7-7afb6261d1a3/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_5_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ed/ab/e5/edabe5d8-68da-38bf-0c40-e563f65c37c0/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_9_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/d7/62/3ed7620a-1f45-35e4-544d-a5ab44b41300/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_6_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/b4/0d/a3b40d31-845a-877d-308d-543da2462d93/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_7_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/e0/4d/6ae04dc4-6a92-b02e-42f0-1aeed67f5023/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_8_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/e5/b7/62e5b7f8-3e63-09c3-9eaf-49de2fd8e356/BobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_10_EN.png/320x480bb.jpg"
-        ],
-        "category": "games",
-        "_category": "Games"
-      },
-      "seed": {
-        "bundleIdentifier": "com.feralinteractive.medieval2-ios",
-        "developerName": "IPA Strong",
-        "version": "1.2.3",
-        "versionDate": "2026-12-09T19:30:03.348265+00:00",
-        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/medvil/Medieval.II.Total.War.-.1.2.3.ipa",
-        "size": 1286761835,
-        "versions": [
-          {
-            "version": "1.2.3",
-            "date": "2026-12-09T19:30:03.348265+00:00",
-            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/medvil/Medieval.II.Total.War.-.1.2.3.ipa",
-            "size": 1286761835,
-            "sha256": "481d6b487a4c65a15143fa9234b6534b0061a91bd55e3d0249a6b29cbc3950e8",
-            "buildVersion": "322282.60008.27191",
-            "minOSVersion": "10.0"
-          }
-        ],
-        "sha256": "481d6b487a4c65a15143fa9234b6534b0061a91bd55e3d0249a6b29cbc3950e8",
-        "minOSVersion": "10.0",
-        "name": "Medieval II Total War",
-        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/27/04/ff27048d-864b-03a1-70a9-d558de4c53cf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-        "localizedDescription": "READ BEFORE BUYING: Please expand this description and read the full list of supported devices below to confirm that your device is supported.\n\nMEDIEVAL II brings Total War’s compelling mix of massive real-time battles and intricate turn-based strategy to iPhone and iPad. Set across three continents during the turbulent Middle Ages, spectacular conflicts and scheming rivals line the path to power as the great kingdoms of the medieval world vie for supremacy. Be it through diplomacy or conquest, trade or subterfuge, you must secure the resources and loyalty required to rule an empire from the shores of Western Europe to the sands of Arabia.\n\nTHE STRENGTH OF NATIONS\nUnlock up to 17 playable factions and build them into major world powers through statecraft, subterfuge or all-out war.\n\nTHE KINGDOMS EXPANSION\nAvailable via in-app purchase, this massive expansion includes 24 playable factions across four unique, fully featured campaigns. Wage war from the jungles of the Americas to the deserts of the Holy Land, from the deceptively gentle shores of the British Isles to the frigid Baltic plains.\n\nTHE HOTSEATS & HALBERDS UPDATE\nThis major update adds a host of balance improvements to Pikemen, Zweihanders and other late-era units, and, for owners of the Kingdoms expansion, introduces asynchronous multiplayer campaigns on a single device.\n\nTHE ART OF WAR\nDeploy infantry, archers and cavalry into huge real-time battles, with a full range of medieval weaponry at your command.\n\nTHE…",
-        "_sourceURL": "local",
-        "_addedFromLink": true,
-        "screenshotURLs": [
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/f8/e5/30f8e5b7-2bec-6b77-0e1e-c71c7bcf95a2/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_1_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/11/27/70112765-b573-aff0-f338-4918f44bb408/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_2_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/37/d9/4537d99a-776e-13eb-c493-f9c3bf480222/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_4_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/ae/29/a0ae29ff-f1f1-82b3-00f8-b8a8c4dd9d4b/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_3_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/75/9f/b7/759fb7c1-6838-7bfb-53b7-7afb6261d1a3/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_5_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ed/ab/e5/edabe5d8-68da-38bf-0c40-e563f65c37c0/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_9_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/d7/62/3ed7620a-1f45-35e4-544d-a5ab44b41300/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_6_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/b4/0d/a3b40d31-845a-877d-308d-543da2462d93/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_7_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/e0/4d/6ae04dc4-6a92-b02e-42f0-1aeed67f5023/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_8_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/e5/b7/62e5b7f8-3e63-09c3-9eaf-49de2fd8e356/BobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_10_EN.png/320x480bb.jpg"
-        ],
-        "screenshots": [
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/f8/e5/30f8e5b7-2bec-6b77-0e1e-c71c7bcf95a2/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_1_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/11/27/70112765-b573-aff0-f338-4918f44bb408/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_2_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/37/d9/4537d99a-776e-13eb-c493-f9c3bf480222/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_4_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/ae/29/a0ae29ff-f1f1-82b3-00f8-b8a8c4dd9d4b/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_3_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/75/9f/b7/759fb7c1-6838-7bfb-53b7-7afb6261d1a3/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_5_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ed/ab/e5/edabe5d8-68da-38bf-0c40-e563f65c37c0/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_9_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/d7/62/3ed7620a-1f45-35e4-544d-a5ab44b41300/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_6_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/b4/0d/a3b40d31-845a-877d-308d-543da2462d93/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_7_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/e0/4d/6ae04dc4-6a92-b02e-42f0-1aeed67f5023/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_8_EN.png/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/e5/b7/62e5b7f8-3e63-09c3-9eaf-49de2fd8e356/BobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_10_EN.png/320x480bb.jpg"
-        ],
-        "category": "games",
-        "_category": "Games"
-      },
-      "keys": [
-        "2ff1b32cabf39737"
-      ]
-    },
-    {
-      "urls": [
-        "https://github.com/sgadsaads1-star/ipa-link/releases/download/residentevil/Resident.Evil.4.-.1.0.7.ipa"
-      ],
-      "patch": {
-        "bundleIdentifier": "jp.co.capcom.RE4US",
-        "developerName": "IPA Strong",
-        "version": "1.0.7",
-        "versionDate": "2026-12-09T19:30:48.291996+00:00",
-        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/residentevil/Resident.Evil.4.-.1.0.7.ipa",
-        "size": 472507633,
-        "versions": [
-          {
-            "version": "1.0.7",
-            "date": "2026-12-09T19:30:48.291996+00:00",
-            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/residentevil/Resident.Evil.4.-.1.0.7.ipa",
-            "size": 472507633,
-            "sha256": "95c997cc2daa08b6112403069c319912b305b5320fdd9d683aac3b39c3bdbb54",
-            "buildVersion": "26011300.17.0",
-            "minOSVersion": "17.0"
-          }
-        ],
-        "sha256": "95c997cc2daa08b6112403069c319912b305b5320fdd9d683aac3b39c3bdbb54",
-        "minOSVersion": "17.0",
-        "name": "Resident Evil 4",
-        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/c8/c9/24c8c984-811f-2806-f307-1535d0fe84c8/AppIcon-1x_U007epad-0-11-0-85-220-0.png/512x512bb.jpg",
-        "localizedDescription": "Survival is just the beginning.\n\nSix years have passed since the biological disaster in Raccoon City.\nAgent Leon S. Kennedy, one of the survivors of the incident, has been sent to rescue the president's kidnapped daughter.\nHe tracks her to a secluded European village, where there is something terribly wrong with the locals.\nAnd the curtain rises on this story of daring rescue and grueling horror where life and death, terror and catharsis intersect.\n\nFeaturing modernized gameplay, a reimagined storyline, and vividly detailed graphics,\nResident Evil 4 marks the rebirth of an industry juggernaut.\n\nRelive the nightmare that revolutionized survival horror.\n\n------------------------------------------------------------\n■By purchasing, you will be granted a license to use the product.\n■A network connection is required when starting the application.\n\n■About the End User License Agreement\n・This End User License Agreement (this “Agreement”) applies to the user’s use of this game software program (the “Program”). \n・THIS AGREEMENT SHALL COME INTO EFFECT BETWEEN CAPCOM CO., LTD. AND USER(S) UPON INSTALLATION OF THE PROGRAM BY THE USER.\n・Those users between the ages of 13 and 18 (or between 13 and the age of legal majority in your country of residence) or a person with limited capacity shall install the Program only after obtaining approval from its parent or legal guardian who agrees to be bound by these provisions of this Agreement.\n\nPlease confirm the terms above and agree to this…",
-        "_sourceURL": "local",
-        "_addedFromLink": true,
-        "screenshotURLs": [
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/a4/ca/9e/a4ca9ec2-8d23-8ced-14d4-dd8fa03e2ecc/8964ae53-8369-4b03-922c-7229288b2144_01_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/0c/b4/3e/0cb43e22-134f-4950-b6ba-f2dffebb480d/7507c173-fe5e-416e-88e0-3091ce45f793_02_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/71/69/20/71692013-0b37-a744-cdbf-a7a04d773088/d523d64c-2770-41ed-b98b-e95fca79ff6b_03_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/21/9b/0f/219b0f3b-2cc8-a3ff-d30a-3839df3fbcd3/8f9f3791-42cf-4e36-8005-e61a3b9a81ab_04_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/38/5b/f9/385bf959-9837-ae07-8968-1a7be7ab2e41/f9f9999d-fe80-4ff9-830b-ee1a9b11b01e_05_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/11/6a/ba/116aba20-038a-ecb2-43fc-b22492ad3743/ed5df9cf-8c6f-47a4-8878-e1151ad25b08_06_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/9c/85/18/9c851874-ac81-b3ce-1638-776eff651d9e/b7fe0af1-6cbf-4d43-903f-dacf1a983615_07_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/b2/0d/e5/b20de548-7d16-67f2-869d-d000393fef4c/a5c418ee-37eb-494e-ac31-003bf05486fe_08_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/8e/41/a4/8e41a41c-b4e0-1490-9e98-1f9692db7129/af49f157-971c-47b4-893e-74f582ca8e0e_09_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/14/b8/75/14b875b6-d563-71c1-9893-79796263ea1f/b8f1b16a-7219-4f26-a923-c7b940dcb007_iPhone55_10.PNG/406x228bb.png"
-        ],
-        "screenshots": [
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/a4/ca/9e/a4ca9ec2-8d23-8ced-14d4-dd8fa03e2ecc/8964ae53-8369-4b03-922c-7229288b2144_01_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/0c/b4/3e/0cb43e22-134f-4950-b6ba-f2dffebb480d/7507c173-fe5e-416e-88e0-3091ce45f793_02_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/71/69/20/71692013-0b37-a744-cdbf-a7a04d773088/d523d64c-2770-41ed-b98b-e95fca79ff6b_03_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/21/9b/0f/219b0f3b-2cc8-a3ff-d30a-3839df3fbcd3/8f9f3791-42cf-4e36-8005-e61a3b9a81ab_04_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/38/5b/f9/385bf959-9837-ae07-8968-1a7be7ab2e41/f9f9999d-fe80-4ff9-830b-ee1a9b11b01e_05_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/11/6a/ba/116aba20-038a-ecb2-43fc-b22492ad3743/ed5df9cf-8c6f-47a4-8878-e1151ad25b08_06_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/9c/85/18/9c851874-ac81-b3ce-1638-776eff651d9e/b7fe0af1-6cbf-4d43-903f-dacf1a983615_07_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/b2/0d/e5/b20de548-7d16-67f2-869d-d000393fef4c/a5c418ee-37eb-494e-ac31-003bf05486fe_08_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/8e/41/a4/8e41a41c-b4e0-1490-9e98-1f9692db7129/af49f157-971c-47b4-893e-74f582ca8e0e_09_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/14/b8/75/14b875b6-d563-71c1-9893-79796263ea1f/b8f1b16a-7219-4f26-a923-c7b940dcb007_iPhone55_10.PNG/406x228bb.png"
-        ],
-        "category": "games",
-        "_category": "Games"
-      },
-      "seed": {
-        "bundleIdentifier": "jp.co.capcom.RE4US",
-        "developerName": "IPA Strong",
-        "version": "1.0.7",
-        "versionDate": "2026-12-09T19:30:48.291996+00:00",
-        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/residentevil/Resident.Evil.4.-.1.0.7.ipa",
-        "size": 472507633,
-        "versions": [
-          {
-            "version": "1.0.7",
-            "date": "2026-12-09T19:30:48.291996+00:00",
-            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/residentevil/Resident.Evil.4.-.1.0.7.ipa",
-            "size": 472507633,
-            "sha256": "95c997cc2daa08b6112403069c319912b305b5320fdd9d683aac3b39c3bdbb54",
-            "buildVersion": "26011300.17.0",
-            "minOSVersion": "17.0"
-          }
-        ],
-        "sha256": "95c997cc2daa08b6112403069c319912b305b5320fdd9d683aac3b39c3bdbb54",
-        "minOSVersion": "17.0",
-        "name": "Resident Evil 4",
-        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/c8/c9/24c8c984-811f-2806-f307-1535d0fe84c8/AppIcon-1x_U007epad-0-11-0-85-220-0.png/512x512bb.jpg",
-        "localizedDescription": "Survival is just the beginning.\n\nSix years have passed since the biological disaster in Raccoon City.\nAgent Leon S. Kennedy, one of the survivors of the incident, has been sent to rescue the president's kidnapped daughter.\nHe tracks her to a secluded European village, where there is something terribly wrong with the locals.\nAnd the curtain rises on this story of daring rescue and grueling horror where life and death, terror and catharsis intersect.\n\nFeaturing modernized gameplay, a reimagined storyline, and vividly detailed graphics,\nResident Evil 4 marks the rebirth of an industry juggernaut.\n\nRelive the nightmare that revolutionized survival horror.\n\n------------------------------------------------------------\n■By purchasing, you will be granted a license to use the product.\n■A network connection is required when starting the application.\n\n■About the End User License Agreement\n・This End User License Agreement (this “Agreement”) applies to the user’s use of this game software program (the “Program”). \n・THIS AGREEMENT SHALL COME INTO EFFECT BETWEEN CAPCOM CO., LTD. AND USER(S) UPON INSTALLATION OF THE PROGRAM BY THE USER.\n・Those users between the ages of 13 and 18 (or between 13 and the age of legal majority in your country of residence) or a person with limited capacity shall install the Program only after obtaining approval from its parent or legal guardian who agrees to be bound by these provisions of this Agreement.\n\nPlease confirm the terms above and agree to this…",
-        "_sourceURL": "local",
-        "_addedFromLink": true,
-        "screenshotURLs": [
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/a4/ca/9e/a4ca9ec2-8d23-8ced-14d4-dd8fa03e2ecc/8964ae53-8369-4b03-922c-7229288b2144_01_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/0c/b4/3e/0cb43e22-134f-4950-b6ba-f2dffebb480d/7507c173-fe5e-416e-88e0-3091ce45f793_02_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/71/69/20/71692013-0b37-a744-cdbf-a7a04d773088/d523d64c-2770-41ed-b98b-e95fca79ff6b_03_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/21/9b/0f/219b0f3b-2cc8-a3ff-d30a-3839df3fbcd3/8f9f3791-42cf-4e36-8005-e61a3b9a81ab_04_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/38/5b/f9/385bf959-9837-ae07-8968-1a7be7ab2e41/f9f9999d-fe80-4ff9-830b-ee1a9b11b01e_05_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/11/6a/ba/116aba20-038a-ecb2-43fc-b22492ad3743/ed5df9cf-8c6f-47a4-8878-e1151ad25b08_06_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/9c/85/18/9c851874-ac81-b3ce-1638-776eff651d9e/b7fe0af1-6cbf-4d43-903f-dacf1a983615_07_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/b2/0d/e5/b20de548-7d16-67f2-869d-d000393fef4c/a5c418ee-37eb-494e-ac31-003bf05486fe_08_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/8e/41/a4/8e41a41c-b4e0-1490-9e98-1f9692db7129/af49f157-971c-47b4-893e-74f582ca8e0e_09_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/14/b8/75/14b875b6-d563-71c1-9893-79796263ea1f/b8f1b16a-7219-4f26-a923-c7b940dcb007_iPhone55_10.PNG/406x228bb.png"
-        ],
-        "screenshots": [
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/a4/ca/9e/a4ca9ec2-8d23-8ced-14d4-dd8fa03e2ecc/8964ae53-8369-4b03-922c-7229288b2144_01_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/0c/b4/3e/0cb43e22-134f-4950-b6ba-f2dffebb480d/7507c173-fe5e-416e-88e0-3091ce45f793_02_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/71/69/20/71692013-0b37-a744-cdbf-a7a04d773088/d523d64c-2770-41ed-b98b-e95fca79ff6b_03_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/21/9b/0f/219b0f3b-2cc8-a3ff-d30a-3839df3fbcd3/8f9f3791-42cf-4e36-8005-e61a3b9a81ab_04_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/38/5b/f9/385bf959-9837-ae07-8968-1a7be7ab2e41/f9f9999d-fe80-4ff9-830b-ee1a9b11b01e_05_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/11/6a/ba/116aba20-038a-ecb2-43fc-b22492ad3743/ed5df9cf-8c6f-47a4-8878-e1151ad25b08_06_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/9c/85/18/9c851874-ac81-b3ce-1638-776eff651d9e/b7fe0af1-6cbf-4d43-903f-dacf1a983615_07_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/b2/0d/e5/b20de548-7d16-67f2-869d-d000393fef4c/a5c418ee-37eb-494e-ac31-003bf05486fe_08_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/8e/41/a4/8e41a41c-b4e0-1490-9e98-1f9692db7129/af49f157-971c-47b4-893e-74f582ca8e0e_09_iPhone_2208x1242_EN.png/406x228bb.png",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/14/b8/75/14b875b6-d563-71c1-9893-79796263ea1f/b8f1b16a-7219-4f26-a923-c7b940dcb007_iPhone55_10.PNG/406x228bb.png"
-        ],
-        "category": "games",
-        "_category": "Games"
-      },
-      "keys": [
-        "88635b4f4574ce64"
-      ]
-    },
-    {
-      "urls": [
-        "https://github.com/sgadsaads1-star/ipa-link/releases/download/amazing_spaiderman/amazing.spider.man.2.ipa"
-      ],
-      "patch": {
-        "bundleIdentifier": "com.gameloft.AmazingSpiderMan2",
-        "developerName": "IPA Strong",
-        "version": "1.3.1",
-        "versionDate": "2026-12-09T19:31:41.326826+00:00",
-        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/amazing_spaiderman/amazing.spider.man.2.ipa",
-        "size": 805306946,
-        "versions": [
-          {
-            "version": "1.3.1",
-            "date": "2026-12-09T19:31:41.326826+00:00",
-            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/amazing_spaiderman/amazing.spider.man.2.ipa",
-            "size": 805306946,
-            "sha256": "475dc2d01bfdbf3d9b5591196340de4368dc27ca534b19d2ae6b78afc03f3b65",
-            "buildVersion": "1.3.1",
-            "minOSVersion": "10.0"
-          }
-        ],
-        "sha256": "475dc2d01bfdbf3d9b5591196340de4368dc27ca534b19d2ae6b78afc03f3b65",
-        "minOSVersion": "10.0",
-        "name": "AmazingSpiderMan2",
-        "iconURL": "",
-        "localizedDescription": "",
-        "_sourceURL": "local",
-        "_addedFromLink": true
-      },
-      "seed": {
-        "bundleIdentifier": "com.gameloft.AmazingSpiderMan2",
-        "developerName": "IPA Strong",
-        "version": "1.3.1",
-        "versionDate": "2026-12-09T19:31:41.326826+00:00",
-        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/amazing_spaiderman/amazing.spider.man.2.ipa",
-        "size": 805306946,
-        "versions": [
-          {
-            "version": "1.3.1",
-            "date": "2026-12-09T19:31:41.326826+00:00",
-            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/amazing_spaiderman/amazing.spider.man.2.ipa",
-            "size": 805306946,
-            "sha256": "475dc2d01bfdbf3d9b5591196340de4368dc27ca534b19d2ae6b78afc03f3b65",
-            "buildVersion": "1.3.1",
-            "minOSVersion": "10.0"
-          }
-        ],
-        "sha256": "475dc2d01bfdbf3d9b5591196340de4368dc27ca534b19d2ae6b78afc03f3b65",
-        "minOSVersion": "10.0",
-        "name": "AmazingSpiderMan2",
-        "iconURL": "",
-        "localizedDescription": "",
-        "_sourceURL": "local",
-        "_addedFromLink": true
-      },
-      "keys": [
-        "cd1cd66058e6555d"
-      ]
-    },
-    {
-      "urls": [
-        "https://github.com/sgadsaads1-star/ipa-link/releases/download/clash/Clash.of.Clans.ipa"
-      ],
-      "patch": {
-        "bundleIdentifier": "com.supercell.magic",
-        "developerName": "IPA Strong",
-        "version": "18.600.7",
-        "versionDate": "2026-12-11T20:25:29.533118+00:00",
-        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/clash/Clash.of.Clans.ipa",
-        "size": 566510847,
-        "versions": [
-          {
-            "version": "18.600.7",
-            "date": "2026-12-11T20:25:29.533118+00:00",
-            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/clash/Clash.of.Clans.ipa",
-            "size": 566510847,
-            "sha256": "4ab10a791d916b59340835bf7ad80408298960c23f78a1da5861933b796127b3",
-            "buildVersion": "18.600.7",
-            "minOSVersion": "10.0"
-          }
-        ],
-        "sha256": "4ab10a791d916b59340835bf7ad80408298960c23f78a1da5861933b796127b3",
-        "minOSVersion": "10.0",
-        "name": "NC v18.600.7",
-        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/5c/ab/fe5cabe9-9f69-edb7-80e2-ac4cac4c969c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-        "localizedDescription": "Clash of Clans    المميزات : ‏• الذهب و الاكسير و المجوهرات غير محدودة . ‏• موارد غير محدودة . ‏• بدون باند . ‏• تطوير غير محدود . ‏• تطوير غير محدود . ‏• سيرفر خاص .  Features: - Unlimited gold, elixir, and gems. - Unlimited resources. - No bans. - Unlimited upgrades. - Unlimited upgrades. - Private serv",
-        "_sourceURL": "local",
-        "_addedFromLink": true,
-        "screenshotURLs": [
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/72/e5/04/72e504d4-7550-74a7-a493-1e1a05a90e91/COC_enUS_V1_SS1_iOS_6.9_2796x1290.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/eb/93/a2eb93cf-39ec-dc0f-32e4-b4a91971fe6d/COC_enUS_Progression_Update2026V3_SS1_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/41/5a/e5415a53-1236-d21f-e012-3f8138aa666a/COC_enUS_Progression_Update2026V3_SS2_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/08/45/4a084581-0152-c838-69fd-e421626a774f/COC_enUS_Progression_Update2026V3_SS3_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/20/6b/4a206b2d-0d52-f27a-749f-cfc04b627a51/COC_enUS_Progression_Update2026V3_SS4_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/67/d9/ac67d9b1-ba77-9c1f-3964-5839304e58ad/COC_enUS_Progression_Update2026V3_SS6_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/71/23/ea/7123ea8d-3e56-e395-da15-0205a7c099d4/COC_enUS_Progression_Update2026V3_SS5_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d6/3e/37/d63e371d-d2ff-ab05-952b-4cfb4d279212/COC_enUS_Progression_Update2026V3_SS7_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg"
-        ],
-        "screenshots": [
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/72/e5/04/72e504d4-7550-74a7-a493-1e1a05a90e91/COC_enUS_V1_SS1_iOS_6.9_2796x1290.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/eb/93/a2eb93cf-39ec-dc0f-32e4-b4a91971fe6d/COC_enUS_Progression_Update2026V3_SS1_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/41/5a/e5415a53-1236-d21f-e012-3f8138aa666a/COC_enUS_Progression_Update2026V3_SS2_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/08/45/4a084581-0152-c838-69fd-e421626a774f/COC_enUS_Progression_Update2026V3_SS3_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/20/6b/4a206b2d-0d52-f27a-749f-cfc04b627a51/COC_enUS_Progression_Update2026V3_SS4_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/67/d9/ac67d9b1-ba77-9c1f-3964-5839304e58ad/COC_enUS_Progression_Update2026V3_SS6_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/71/23/ea/7123ea8d-3e56-e395-da15-0205a7c099d4/COC_enUS_Progression_Update2026V3_SS5_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d6/3e/37/d63e371d-d2ff-ab05-952b-4cfb4d279212/COC_enUS_Progression_Update2026V3_SS7_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg"
-        ],
-        "category": "games",
-        "_category": "Games"
-      },
-      "seed": {
-        "bundleIdentifier": "com.supercell.magic",
-        "developerName": "IPA Strong",
-        "version": "18.600.7",
-        "versionDate": "2026-12-11T20:25:29.533118+00:00",
-        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/clash/Clash.of.Clans.ipa",
-        "size": 566510847,
-        "versions": [
-          {
-            "version": "18.600.7",
-            "date": "2026-12-11T20:25:29.533118+00:00",
-            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/clash/Clash.of.Clans.ipa",
-            "size": 566510847,
-            "sha256": "4ab10a791d916b59340835bf7ad80408298960c23f78a1da5861933b796127b3",
-            "buildVersion": "18.600.7",
-            "minOSVersion": "10.0"
-          }
-        ],
-        "sha256": "4ab10a791d916b59340835bf7ad80408298960c23f78a1da5861933b796127b3",
-        "minOSVersion": "10.0",
-        "name": "NC v18.600.7",
-        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/5c/ab/fe5cabe9-9f69-edb7-80e2-ac4cac4c969c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-        "localizedDescription": "Clash of Clans    المميزات : ‏• الذهب و الاكسير و المجوهرات غير محدودة . ‏• موارد غير محدودة . ‏• بدون باند . ‏• تطوير غير محدود . ‏• تطوير غير محدود . ‏• سيرفر خاص .  Features: - Unlimited gold, elixir, and gems. - Unlimited resources. - No bans. - Unlimited upgrades. - Unlimited upgrades. - Private serv",
-        "_sourceURL": "local",
-        "_addedFromLink": true,
-        "screenshotURLs": [
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/72/e5/04/72e504d4-7550-74a7-a493-1e1a05a90e91/COC_enUS_V1_SS1_iOS_6.9_2796x1290.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/eb/93/a2eb93cf-39ec-dc0f-32e4-b4a91971fe6d/COC_enUS_Progression_Update2026V3_SS1_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/41/5a/e5415a53-1236-d21f-e012-3f8138aa666a/COC_enUS_Progression_Update2026V3_SS2_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/08/45/4a084581-0152-c838-69fd-e421626a774f/COC_enUS_Progression_Update2026V3_SS3_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/20/6b/4a206b2d-0d52-f27a-749f-cfc04b627a51/COC_enUS_Progression_Update2026V3_SS4_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/67/d9/ac67d9b1-ba77-9c1f-3964-5839304e58ad/COC_enUS_Progression_Update2026V3_SS6_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/71/23/ea/7123ea8d-3e56-e395-da15-0205a7c099d4/COC_enUS_Progression_Update2026V3_SS5_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d6/3e/37/d63e371d-d2ff-ab05-952b-4cfb4d279212/COC_enUS_Progression_Update2026V3_SS7_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg"
-        ],
-        "screenshots": [
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/72/e5/04/72e504d4-7550-74a7-a493-1e1a05a90e91/COC_enUS_V1_SS1_iOS_6.9_2796x1290.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/eb/93/a2eb93cf-39ec-dc0f-32e4-b4a91971fe6d/COC_enUS_Progression_Update2026V3_SS1_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/41/5a/e5415a53-1236-d21f-e012-3f8138aa666a/COC_enUS_Progression_Update2026V3_SS2_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/08/45/4a084581-0152-c838-69fd-e421626a774f/COC_enUS_Progression_Update2026V3_SS3_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/20/6b/4a206b2d-0d52-f27a-749f-cfc04b627a51/COC_enUS_Progression_Update2026V3_SS4_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/67/d9/ac67d9b1-ba77-9c1f-3964-5839304e58ad/COC_enUS_Progression_Update2026V3_SS6_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/71/23/ea/7123ea8d-3e56-e395-da15-0205a7c099d4/COC_enUS_Progression_Update2026V3_SS5_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
-          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d6/3e/37/d63e371d-d2ff-ab05-952b-4cfb4d279212/COC_enUS_Progression_Update2026V3_SS7_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg"
-        ],
-        "category": "games",
-        "_category": "Games"
-      },
-      "keys": [
-        "7ae5700f31b881d3"
       ]
     },
     {
@@ -2666,6 +1984,634 @@
     },
     {
       "urls": [
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/clash/Clash.of.Clans.ipa"
+      ],
+      "patch": {
+        "bundleIdentifier": "com.supercell.magic",
+        "developerName": "IPA Strong",
+        "version": "18.600.7",
+        "versionDate": "2026-12-11T20:25:29.533118+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/clash/Clash.of.Clans.ipa",
+        "size": 566510847,
+        "versions": [
+          {
+            "version": "18.600.7",
+            "date": "2026-12-11T20:25:29.533118+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/clash/Clash.of.Clans.ipa",
+            "size": 566510847,
+            "sha256": "4ab10a791d916b59340835bf7ad80408298960c23f78a1da5861933b796127b3",
+            "buildVersion": "18.600.7",
+            "minOSVersion": "10.0"
+          }
+        ],
+        "sha256": "4ab10a791d916b59340835bf7ad80408298960c23f78a1da5861933b796127b3",
+        "minOSVersion": "10.0",
+        "name": "Clash of Clans",
+        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/5c/ab/fe5cabe9-9f69-edb7-80e2-ac4cac4c969c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+        "localizedDescription": "لعبة استراتيجية أونلاين من Supercell: تبني قريتك وتحميها بالأسوار والدفاعات، وتدرّب جيشك من البرابرة والسحرة والتنانين وتهاجم قرى اللاعبين الثانيين.\nتكدر تنضم لعشيرة وتشارك بحروب العشائر ويا أصدقائك.",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "screenshotURLs": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/72/e5/04/72e504d4-7550-74a7-a493-1e1a05a90e91/COC_enUS_V1_SS1_iOS_6.9_2796x1290.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/eb/93/a2eb93cf-39ec-dc0f-32e4-b4a91971fe6d/COC_enUS_Progression_Update2026V3_SS1_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/41/5a/e5415a53-1236-d21f-e012-3f8138aa666a/COC_enUS_Progression_Update2026V3_SS2_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/08/45/4a084581-0152-c838-69fd-e421626a774f/COC_enUS_Progression_Update2026V3_SS3_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/20/6b/4a206b2d-0d52-f27a-749f-cfc04b627a51/COC_enUS_Progression_Update2026V3_SS4_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/67/d9/ac67d9b1-ba77-9c1f-3964-5839304e58ad/COC_enUS_Progression_Update2026V3_SS6_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/71/23/ea/7123ea8d-3e56-e395-da15-0205a7c099d4/COC_enUS_Progression_Update2026V3_SS5_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d6/3e/37/d63e371d-d2ff-ab05-952b-4cfb4d279212/COC_enUS_Progression_Update2026V3_SS7_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg"
+        ],
+        "screenshots": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/72/e5/04/72e504d4-7550-74a7-a493-1e1a05a90e91/COC_enUS_V1_SS1_iOS_6.9_2796x1290.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/eb/93/a2eb93cf-39ec-dc0f-32e4-b4a91971fe6d/COC_enUS_Progression_Update2026V3_SS1_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/41/5a/e5415a53-1236-d21f-e012-3f8138aa666a/COC_enUS_Progression_Update2026V3_SS2_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/08/45/4a084581-0152-c838-69fd-e421626a774f/COC_enUS_Progression_Update2026V3_SS3_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/20/6b/4a206b2d-0d52-f27a-749f-cfc04b627a51/COC_enUS_Progression_Update2026V3_SS4_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/67/d9/ac67d9b1-ba77-9c1f-3964-5839304e58ad/COC_enUS_Progression_Update2026V3_SS6_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/71/23/ea/7123ea8d-3e56-e395-da15-0205a7c099d4/COC_enUS_Progression_Update2026V3_SS5_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d6/3e/37/d63e371d-d2ff-ab05-952b-4cfb4d279212/COC_enUS_Progression_Update2026V3_SS7_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg"
+        ],
+        "category": "games",
+        "_category": "Games"
+      },
+      "seed": {
+        "bundleIdentifier": "com.supercell.magic",
+        "developerName": "IPA Strong",
+        "version": "18.600.7",
+        "versionDate": "2026-12-11T20:25:29.533118+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/clash/Clash.of.Clans.ipa",
+        "size": 566510847,
+        "versions": [
+          {
+            "version": "18.600.7",
+            "date": "2026-12-11T20:25:29.533118+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/clash/Clash.of.Clans.ipa",
+            "size": 566510847,
+            "sha256": "4ab10a791d916b59340835bf7ad80408298960c23f78a1da5861933b796127b3",
+            "buildVersion": "18.600.7",
+            "minOSVersion": "10.0"
+          }
+        ],
+        "sha256": "4ab10a791d916b59340835bf7ad80408298960c23f78a1da5861933b796127b3",
+        "minOSVersion": "10.0",
+        "name": "NC v18.600.7",
+        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/5c/ab/fe5cabe9-9f69-edb7-80e2-ac4cac4c969c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+        "localizedDescription": "Clash of Clans    المميزات : ‏• الذهب و الاكسير و المجوهرات غير محدودة . ‏• موارد غير محدودة . ‏• بدون باند . ‏• تطوير غير محدود . ‏• تطوير غير محدود . ‏• سيرفر خاص .  Features: - Unlimited gold, elixir, and gems. - Unlimited resources. - No bans. - Unlimited upgrades. - Unlimited upgrades. - Private serv",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "screenshotURLs": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/72/e5/04/72e504d4-7550-74a7-a493-1e1a05a90e91/COC_enUS_V1_SS1_iOS_6.9_2796x1290.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/eb/93/a2eb93cf-39ec-dc0f-32e4-b4a91971fe6d/COC_enUS_Progression_Update2026V3_SS1_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/41/5a/e5415a53-1236-d21f-e012-3f8138aa666a/COC_enUS_Progression_Update2026V3_SS2_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/08/45/4a084581-0152-c838-69fd-e421626a774f/COC_enUS_Progression_Update2026V3_SS3_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/20/6b/4a206b2d-0d52-f27a-749f-cfc04b627a51/COC_enUS_Progression_Update2026V3_SS4_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/67/d9/ac67d9b1-ba77-9c1f-3964-5839304e58ad/COC_enUS_Progression_Update2026V3_SS6_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/71/23/ea/7123ea8d-3e56-e395-da15-0205a7c099d4/COC_enUS_Progression_Update2026V3_SS5_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d6/3e/37/d63e371d-d2ff-ab05-952b-4cfb4d279212/COC_enUS_Progression_Update2026V3_SS7_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg"
+        ],
+        "screenshots": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/72/e5/04/72e504d4-7550-74a7-a493-1e1a05a90e91/COC_enUS_V1_SS1_iOS_6.9_2796x1290.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/eb/93/a2eb93cf-39ec-dc0f-32e4-b4a91971fe6d/COC_enUS_Progression_Update2026V3_SS1_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/41/5a/e5415a53-1236-d21f-e012-3f8138aa666a/COC_enUS_Progression_Update2026V3_SS2_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/08/45/4a084581-0152-c838-69fd-e421626a774f/COC_enUS_Progression_Update2026V3_SS3_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/20/6b/4a206b2d-0d52-f27a-749f-cfc04b627a51/COC_enUS_Progression_Update2026V3_SS4_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/67/d9/ac67d9b1-ba77-9c1f-3964-5839304e58ad/COC_enUS_Progression_Update2026V3_SS6_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/71/23/ea/7123ea8d-3e56-e395-da15-0205a7c099d4/COC_enUS_Progression_Update2026V3_SS5_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d6/3e/37/d63e371d-d2ff-ab05-952b-4cfb4d279212/COC_enUS_Progression_Update2026V3_SS7_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg"
+        ],
+        "category": "games",
+        "_category": "Games"
+      },
+      "keys": [
+        "7ae5700f31b881d3",
+        "7796a0c19db78e76"
+      ]
+    },
+    {
+      "urls": [
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/amazing_spaiderman/amazing.spider.man.2.ipa"
+      ],
+      "patch": {
+        "bundleIdentifier": "com.gameloft.AmazingSpiderMan2",
+        "developerName": "IPA Strong",
+        "version": "1.3.1",
+        "versionDate": "2026-12-09T19:31:41.326826+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/amazing_spaiderman/amazing.spider.man.2.ipa",
+        "size": 805306946,
+        "versions": [
+          {
+            "version": "1.3.1",
+            "date": "2026-12-09T19:31:41.326826+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/amazing_spaiderman/amazing.spider.man.2.ipa",
+            "size": 805306946,
+            "sha256": "475dc2d01bfdbf3d9b5591196340de4368dc27ca534b19d2ae6b78afc03f3b65",
+            "buildVersion": "1.3.1",
+            "minOSVersion": "10.0"
+          }
+        ],
+        "sha256": "475dc2d01bfdbf3d9b5591196340de4368dc27ca534b19d2ae6b78afc03f3b65",
+        "minOSVersion": "10.0",
+        "name": "The Amazing Spider-Man 2",
+        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/owner-56e172711a0f6676397e51d6.jpg",
+        "localizedDescription": "لعبة أكشن عالم مفتوح من Gameloft، تلعب بيها بشخصية سبايدر مان وتتنقل بين ناطحات سحاب نيويورك بشبكتك.\nتقاتل أعداء مشهورين مثل إلكترو وغرين غوبلن، وبيها مهمات قصة ومهمات جانبية وبدلات تكدر تفتحها.",
+        "_sourceURL": "local",
+        "_addedFromLink": true
+      },
+      "seed": {
+        "bundleIdentifier": "com.gameloft.AmazingSpiderMan2",
+        "developerName": "IPA Strong",
+        "version": "1.3.1",
+        "versionDate": "2026-12-09T19:31:41.326826+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/amazing_spaiderman/amazing.spider.man.2.ipa",
+        "size": 805306946,
+        "versions": [
+          {
+            "version": "1.3.1",
+            "date": "2026-12-09T19:31:41.326826+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/amazing_spaiderman/amazing.spider.man.2.ipa",
+            "size": 805306946,
+            "sha256": "475dc2d01bfdbf3d9b5591196340de4368dc27ca534b19d2ae6b78afc03f3b65",
+            "buildVersion": "1.3.1",
+            "minOSVersion": "10.0"
+          }
+        ],
+        "sha256": "475dc2d01bfdbf3d9b5591196340de4368dc27ca534b19d2ae6b78afc03f3b65",
+        "minOSVersion": "10.0",
+        "name": "AmazingSpiderMan2",
+        "iconURL": "",
+        "localizedDescription": "",
+        "_sourceURL": "local",
+        "_addedFromLink": true
+      },
+      "keys": [
+        "cd1cd66058e6555d",
+        "a5ca2d9d5e7acefb"
+      ]
+    },
+    {
+      "urls": [
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/residentevil/Resident.Evil.4.-.1.0.7.ipa"
+      ],
+      "patch": {
+        "bundleIdentifier": "jp.co.capcom.RE4US",
+        "developerName": "IPA Strong",
+        "version": "1.0.7",
+        "versionDate": "2026-12-09T19:30:48.291996+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/residentevil/Resident.Evil.4.-.1.0.7.ipa",
+        "size": 472507633,
+        "versions": [
+          {
+            "version": "1.0.7",
+            "date": "2026-12-09T19:30:48.291996+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/residentevil/Resident.Evil.4.-.1.0.7.ipa",
+            "size": 472507633,
+            "sha256": "95c997cc2daa08b6112403069c319912b305b5320fdd9d683aac3b39c3bdbb54",
+            "buildVersion": "26011300.17.0",
+            "minOSVersion": "17.0"
+          }
+        ],
+        "sha256": "95c997cc2daa08b6112403069c319912b305b5320fdd9d683aac3b39c3bdbb54",
+        "minOSVersion": "17.0",
+        "name": "Resident Evil 4",
+        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/c8/c9/24c8c984-811f-2806-f307-1535d0fe84c8/AppIcon-1x_U007epad-0-11-0-85-220-0.png/512x512bb.jpg",
+        "localizedDescription": "نسخة كابكوم الرسمية من ريزدنت إيفل 4 (الريميك) للآيفون، لعبة رعب وبقاء وأكشن من منظور الشخص الثالث.\nتلعب بشخصية ليون كينيدي وتحاول تنقذ ابنة الرئيس الأمريكي من طائفة غامضة بقرية إسبانية معزولة.\nتحتاج iOS 17 أو أحدث وجهاز حديث.",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "screenshotURLs": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/a4/ca/9e/a4ca9ec2-8d23-8ced-14d4-dd8fa03e2ecc/8964ae53-8369-4b03-922c-7229288b2144_01_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/0c/b4/3e/0cb43e22-134f-4950-b6ba-f2dffebb480d/7507c173-fe5e-416e-88e0-3091ce45f793_02_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/71/69/20/71692013-0b37-a744-cdbf-a7a04d773088/d523d64c-2770-41ed-b98b-e95fca79ff6b_03_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/21/9b/0f/219b0f3b-2cc8-a3ff-d30a-3839df3fbcd3/8f9f3791-42cf-4e36-8005-e61a3b9a81ab_04_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/38/5b/f9/385bf959-9837-ae07-8968-1a7be7ab2e41/f9f9999d-fe80-4ff9-830b-ee1a9b11b01e_05_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/11/6a/ba/116aba20-038a-ecb2-43fc-b22492ad3743/ed5df9cf-8c6f-47a4-8878-e1151ad25b08_06_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/9c/85/18/9c851874-ac81-b3ce-1638-776eff651d9e/b7fe0af1-6cbf-4d43-903f-dacf1a983615_07_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/b2/0d/e5/b20de548-7d16-67f2-869d-d000393fef4c/a5c418ee-37eb-494e-ac31-003bf05486fe_08_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/8e/41/a4/8e41a41c-b4e0-1490-9e98-1f9692db7129/af49f157-971c-47b4-893e-74f582ca8e0e_09_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/14/b8/75/14b875b6-d563-71c1-9893-79796263ea1f/b8f1b16a-7219-4f26-a923-c7b940dcb007_iPhone55_10.PNG/406x228bb.png"
+        ],
+        "screenshots": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/a4/ca/9e/a4ca9ec2-8d23-8ced-14d4-dd8fa03e2ecc/8964ae53-8369-4b03-922c-7229288b2144_01_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/0c/b4/3e/0cb43e22-134f-4950-b6ba-f2dffebb480d/7507c173-fe5e-416e-88e0-3091ce45f793_02_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/71/69/20/71692013-0b37-a744-cdbf-a7a04d773088/d523d64c-2770-41ed-b98b-e95fca79ff6b_03_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/21/9b/0f/219b0f3b-2cc8-a3ff-d30a-3839df3fbcd3/8f9f3791-42cf-4e36-8005-e61a3b9a81ab_04_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/38/5b/f9/385bf959-9837-ae07-8968-1a7be7ab2e41/f9f9999d-fe80-4ff9-830b-ee1a9b11b01e_05_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/11/6a/ba/116aba20-038a-ecb2-43fc-b22492ad3743/ed5df9cf-8c6f-47a4-8878-e1151ad25b08_06_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/9c/85/18/9c851874-ac81-b3ce-1638-776eff651d9e/b7fe0af1-6cbf-4d43-903f-dacf1a983615_07_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/b2/0d/e5/b20de548-7d16-67f2-869d-d000393fef4c/a5c418ee-37eb-494e-ac31-003bf05486fe_08_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/8e/41/a4/8e41a41c-b4e0-1490-9e98-1f9692db7129/af49f157-971c-47b4-893e-74f582ca8e0e_09_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/14/b8/75/14b875b6-d563-71c1-9893-79796263ea1f/b8f1b16a-7219-4f26-a923-c7b940dcb007_iPhone55_10.PNG/406x228bb.png"
+        ],
+        "category": "games",
+        "_category": "Games"
+      },
+      "seed": {
+        "bundleIdentifier": "jp.co.capcom.RE4US",
+        "developerName": "IPA Strong",
+        "version": "1.0.7",
+        "versionDate": "2026-12-09T19:30:48.291996+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/residentevil/Resident.Evil.4.-.1.0.7.ipa",
+        "size": 472507633,
+        "versions": [
+          {
+            "version": "1.0.7",
+            "date": "2026-12-09T19:30:48.291996+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/residentevil/Resident.Evil.4.-.1.0.7.ipa",
+            "size": 472507633,
+            "sha256": "95c997cc2daa08b6112403069c319912b305b5320fdd9d683aac3b39c3bdbb54",
+            "buildVersion": "26011300.17.0",
+            "minOSVersion": "17.0"
+          }
+        ],
+        "sha256": "95c997cc2daa08b6112403069c319912b305b5320fdd9d683aac3b39c3bdbb54",
+        "minOSVersion": "17.0",
+        "name": "Resident Evil 4",
+        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/c8/c9/24c8c984-811f-2806-f307-1535d0fe84c8/AppIcon-1x_U007epad-0-11-0-85-220-0.png/512x512bb.jpg",
+        "localizedDescription": "Survival is just the beginning.\n\nSix years have passed since the biological disaster in Raccoon City.\nAgent Leon S. Kennedy, one of the survivors of the incident, has been sent to rescue the president's kidnapped daughter.\nHe tracks her to a secluded European village, where there is something terribly wrong with the locals.\nAnd the curtain rises on this story of daring rescue and grueling horror where life and death, terror and catharsis intersect.\n\nFeaturing modernized gameplay, a reimagined storyline, and vividly detailed graphics,\nResident Evil 4 marks the rebirth of an industry juggernaut.\n\nRelive the nightmare that revolutionized survival horror.\n\n------------------------------------------------------------\n■By purchasing, you will be granted a license to use the product.\n■A network connection is required when starting the application.\n\n■About the End User License Agreement\n・This End User License Agreement (this “Agreement”) applies to the user’s use of this game software program (the “Program”). \n・THIS AGREEMENT SHALL COME INTO EFFECT BETWEEN CAPCOM CO., LTD. AND USER(S) UPON INSTALLATION OF THE PROGRAM BY THE USER.\n・Those users between the ages of 13 and 18 (or between 13 and the age of legal majority in your country of residence) or a person with limited capacity shall install the Program only after obtaining approval from its parent or legal guardian who agrees to be bound by these provisions of this Agreement.\n\nPlease confirm the terms above and agree to this…",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "screenshotURLs": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/a4/ca/9e/a4ca9ec2-8d23-8ced-14d4-dd8fa03e2ecc/8964ae53-8369-4b03-922c-7229288b2144_01_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/0c/b4/3e/0cb43e22-134f-4950-b6ba-f2dffebb480d/7507c173-fe5e-416e-88e0-3091ce45f793_02_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/71/69/20/71692013-0b37-a744-cdbf-a7a04d773088/d523d64c-2770-41ed-b98b-e95fca79ff6b_03_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/21/9b/0f/219b0f3b-2cc8-a3ff-d30a-3839df3fbcd3/8f9f3791-42cf-4e36-8005-e61a3b9a81ab_04_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/38/5b/f9/385bf959-9837-ae07-8968-1a7be7ab2e41/f9f9999d-fe80-4ff9-830b-ee1a9b11b01e_05_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/11/6a/ba/116aba20-038a-ecb2-43fc-b22492ad3743/ed5df9cf-8c6f-47a4-8878-e1151ad25b08_06_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/9c/85/18/9c851874-ac81-b3ce-1638-776eff651d9e/b7fe0af1-6cbf-4d43-903f-dacf1a983615_07_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/b2/0d/e5/b20de548-7d16-67f2-869d-d000393fef4c/a5c418ee-37eb-494e-ac31-003bf05486fe_08_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/8e/41/a4/8e41a41c-b4e0-1490-9e98-1f9692db7129/af49f157-971c-47b4-893e-74f582ca8e0e_09_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/14/b8/75/14b875b6-d563-71c1-9893-79796263ea1f/b8f1b16a-7219-4f26-a923-c7b940dcb007_iPhone55_10.PNG/406x228bb.png"
+        ],
+        "screenshots": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/a4/ca/9e/a4ca9ec2-8d23-8ced-14d4-dd8fa03e2ecc/8964ae53-8369-4b03-922c-7229288b2144_01_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/0c/b4/3e/0cb43e22-134f-4950-b6ba-f2dffebb480d/7507c173-fe5e-416e-88e0-3091ce45f793_02_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/71/69/20/71692013-0b37-a744-cdbf-a7a04d773088/d523d64c-2770-41ed-b98b-e95fca79ff6b_03_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/21/9b/0f/219b0f3b-2cc8-a3ff-d30a-3839df3fbcd3/8f9f3791-42cf-4e36-8005-e61a3b9a81ab_04_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/38/5b/f9/385bf959-9837-ae07-8968-1a7be7ab2e41/f9f9999d-fe80-4ff9-830b-ee1a9b11b01e_05_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/11/6a/ba/116aba20-038a-ecb2-43fc-b22492ad3743/ed5df9cf-8c6f-47a4-8878-e1151ad25b08_06_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/9c/85/18/9c851874-ac81-b3ce-1638-776eff651d9e/b7fe0af1-6cbf-4d43-903f-dacf1a983615_07_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/b2/0d/e5/b20de548-7d16-67f2-869d-d000393fef4c/a5c418ee-37eb-494e-ac31-003bf05486fe_08_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/8e/41/a4/8e41a41c-b4e0-1490-9e98-1f9692db7129/af49f157-971c-47b4-893e-74f582ca8e0e_09_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/14/b8/75/14b875b6-d563-71c1-9893-79796263ea1f/b8f1b16a-7219-4f26-a923-c7b940dcb007_iPhone55_10.PNG/406x228bb.png"
+        ],
+        "category": "games",
+        "_category": "Games"
+      },
+      "keys": [
+        "88635b4f4574ce64"
+      ]
+    },
+    {
+      "urls": [
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/medvil/Medieval.II.Total.War.-.1.2.3.ipa"
+      ],
+      "patch": {
+        "bundleIdentifier": "com.feralinteractive.medieval2-ios",
+        "developerName": "IPA Strong",
+        "version": "1.2.3",
+        "versionDate": "2026-12-09T19:30:03.348265+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/medvil/Medieval.II.Total.War.-.1.2.3.ipa",
+        "size": 1286761835,
+        "versions": [
+          {
+            "version": "1.2.3",
+            "date": "2026-12-09T19:30:03.348265+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/medvil/Medieval.II.Total.War.-.1.2.3.ipa",
+            "size": 1286761835,
+            "sha256": "481d6b487a4c65a15143fa9234b6534b0061a91bd55e3d0249a6b29cbc3950e8",
+            "buildVersion": "322282.60008.27191",
+            "minOSVersion": "10.0"
+          }
+        ],
+        "sha256": "481d6b487a4c65a15143fa9234b6534b0061a91bd55e3d0249a6b29cbc3950e8",
+        "minOSVersion": "10.0",
+        "name": "Medieval II Total War",
+        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/27/04/ff27048d-864b-03a1-70a9-d558de4c53cf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+        "localizedDescription": "لعبة استراتيجية حربية من Feral Interactive: تقود مملكة أوروبية بالعصور الوسطى، وتدير المدن والاقتصاد والدبلوماسية على خريطة العالم.\nوتخوض معارك ضخمة بآلاف الجنود بالوقت الحقيقي.",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "screenshotURLs": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/f8/e5/30f8e5b7-2bec-6b77-0e1e-c71c7bcf95a2/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_1_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/11/27/70112765-b573-aff0-f338-4918f44bb408/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_2_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/37/d9/4537d99a-776e-13eb-c493-f9c3bf480222/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_4_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/ae/29/a0ae29ff-f1f1-82b3-00f8-b8a8c4dd9d4b/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_3_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/75/9f/b7/759fb7c1-6838-7bfb-53b7-7afb6261d1a3/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_5_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ed/ab/e5/edabe5d8-68da-38bf-0c40-e563f65c37c0/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_9_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/d7/62/3ed7620a-1f45-35e4-544d-a5ab44b41300/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_6_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/b4/0d/a3b40d31-845a-877d-308d-543da2462d93/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_7_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/e0/4d/6ae04dc4-6a92-b02e-42f0-1aeed67f5023/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_8_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/e5/b7/62e5b7f8-3e63-09c3-9eaf-49de2fd8e356/BobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_10_EN.png/320x480bb.jpg"
+        ],
+        "screenshots": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/f8/e5/30f8e5b7-2bec-6b77-0e1e-c71c7bcf95a2/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_1_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/11/27/70112765-b573-aff0-f338-4918f44bb408/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_2_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/37/d9/4537d99a-776e-13eb-c493-f9c3bf480222/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_4_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/ae/29/a0ae29ff-f1f1-82b3-00f8-b8a8c4dd9d4b/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_3_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/75/9f/b7/759fb7c1-6838-7bfb-53b7-7afb6261d1a3/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_5_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ed/ab/e5/edabe5d8-68da-38bf-0c40-e563f65c37c0/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_9_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/d7/62/3ed7620a-1f45-35e4-544d-a5ab44b41300/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_6_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/b4/0d/a3b40d31-845a-877d-308d-543da2462d93/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_7_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/e0/4d/6ae04dc4-6a92-b02e-42f0-1aeed67f5023/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_8_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/e5/b7/62e5b7f8-3e63-09c3-9eaf-49de2fd8e356/BobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_10_EN.png/320x480bb.jpg"
+        ],
+        "category": "games",
+        "_category": "Games"
+      },
+      "seed": {
+        "bundleIdentifier": "com.feralinteractive.medieval2-ios",
+        "developerName": "IPA Strong",
+        "version": "1.2.3",
+        "versionDate": "2026-12-09T19:30:03.348265+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/medvil/Medieval.II.Total.War.-.1.2.3.ipa",
+        "size": 1286761835,
+        "versions": [
+          {
+            "version": "1.2.3",
+            "date": "2026-12-09T19:30:03.348265+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/medvil/Medieval.II.Total.War.-.1.2.3.ipa",
+            "size": 1286761835,
+            "sha256": "481d6b487a4c65a15143fa9234b6534b0061a91bd55e3d0249a6b29cbc3950e8",
+            "buildVersion": "322282.60008.27191",
+            "minOSVersion": "10.0"
+          }
+        ],
+        "sha256": "481d6b487a4c65a15143fa9234b6534b0061a91bd55e3d0249a6b29cbc3950e8",
+        "minOSVersion": "10.0",
+        "name": "Medieval II Total War",
+        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/27/04/ff27048d-864b-03a1-70a9-d558de4c53cf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+        "localizedDescription": "READ BEFORE BUYING: Please expand this description and read the full list of supported devices below to confirm that your device is supported.\n\nMEDIEVAL II brings Total War’s compelling mix of massive real-time battles and intricate turn-based strategy to iPhone and iPad. Set across three continents during the turbulent Middle Ages, spectacular conflicts and scheming rivals line the path to power as the great kingdoms of the medieval world vie for supremacy. Be it through diplomacy or conquest, trade or subterfuge, you must secure the resources and loyalty required to rule an empire from the shores of Western Europe to the sands of Arabia.\n\nTHE STRENGTH OF NATIONS\nUnlock up to 17 playable factions and build them into major world powers through statecraft, subterfuge or all-out war.\n\nTHE KINGDOMS EXPANSION\nAvailable via in-app purchase, this massive expansion includes 24 playable factions across four unique, fully featured campaigns. Wage war from the jungles of the Americas to the deserts of the Holy Land, from the deceptively gentle shores of the British Isles to the frigid Baltic plains.\n\nTHE HOTSEATS & HALBERDS UPDATE\nThis major update adds a host of balance improvements to Pikemen, Zweihanders and other late-era units, and, for owners of the Kingdoms expansion, introduces asynchronous multiplayer campaigns on a single device.\n\nTHE ART OF WAR\nDeploy infantry, archers and cavalry into huge real-time battles, with a full range of medieval weaponry at your command.\n\nTHE…",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "screenshotURLs": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/f8/e5/30f8e5b7-2bec-6b77-0e1e-c71c7bcf95a2/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_1_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/11/27/70112765-b573-aff0-f338-4918f44bb408/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_2_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/37/d9/4537d99a-776e-13eb-c493-f9c3bf480222/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_4_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/ae/29/a0ae29ff-f1f1-82b3-00f8-b8a8c4dd9d4b/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_3_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/75/9f/b7/759fb7c1-6838-7bfb-53b7-7afb6261d1a3/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_5_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ed/ab/e5/edabe5d8-68da-38bf-0c40-e563f65c37c0/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_9_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/d7/62/3ed7620a-1f45-35e4-544d-a5ab44b41300/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_6_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/b4/0d/a3b40d31-845a-877d-308d-543da2462d93/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_7_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/e0/4d/6ae04dc4-6a92-b02e-42f0-1aeed67f5023/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_8_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/e5/b7/62e5b7f8-3e63-09c3-9eaf-49de2fd8e356/BobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_10_EN.png/320x480bb.jpg"
+        ],
+        "screenshots": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/f8/e5/30f8e5b7-2bec-6b77-0e1e-c71c7bcf95a2/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_1_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/11/27/70112765-b573-aff0-f338-4918f44bb408/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_2_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/37/d9/4537d99a-776e-13eb-c493-f9c3bf480222/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_4_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/ae/29/a0ae29ff-f1f1-82b3-00f8-b8a8c4dd9d4b/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_3_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/75/9f/b7/759fb7c1-6838-7bfb-53b7-7afb6261d1a3/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_5_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ed/ab/e5/edabe5d8-68da-38bf-0c40-e563f65c37c0/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_9_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/d7/62/3ed7620a-1f45-35e4-544d-a5ab44b41300/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_6_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/b4/0d/a3b40d31-845a-877d-308d-543da2462d93/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_7_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/e0/4d/6ae04dc4-6a92-b02e-42f0-1aeed67f5023/fBobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_8_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/e5/b7/62e5b7f8-3e63-09c3-9eaf-49de2fd8e356/BobWork_U002fmedieval2_1_5_U002fGameData_U002fMedieval2_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.5-in_10_EN.png/320x480bb.jpg"
+        ],
+        "category": "games",
+        "_category": "Games"
+      },
+      "keys": [
+        "2ff1b32cabf39737"
+      ]
+    },
+    {
+      "urls": [
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/gardenspace/Gardenscapes.-.10.1.0.ipa"
+      ],
+      "patch": {
+        "localizedDescription": "لعبة ألغاز تركيب ثلاثة (Match-3) من Playrix: تحل المراحل حتى تجمع نجوم، وتستخدمها حتى ترمّم الحديقة الكبيرة ويا الخادم أوستن وتكتشف قصتها."
+      },
+      "seed": {
+        "bundleIdentifier": "com.playrix.gardenscapes-m3-ios",
+        "developerName": "IPA Strong",
+        "version": "10.1.0",
+        "versionDate": "2026-12-09T19:22:25.164517+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/gardenspace/Gardenscapes.-.10.1.0.ipa",
+        "size": 196753249,
+        "versions": [
+          {
+            "version": "10.1.0",
+            "date": "2026-12-09T19:22:25.164517+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/gardenspace/Gardenscapes.-.10.1.0.ipa",
+            "size": 196753249,
+            "sha256": "87292e0b653dbb907ba59794be19129468e25bb7efc7946e5d2e72464a11ddba",
+            "buildVersion": "10.1.0",
+            "minOSVersion": "10.0"
+          }
+        ],
+        "sha256": "87292e0b653dbb907ba59794be19129468e25bb7efc7946e5d2e72464a11ddba",
+        "minOSVersion": "10.0",
+        "name": "Gardenscapes",
+        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/d2/72/bcd272aa-ed0c-40fc-db04-83064a4fb8bf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+        "localizedDescription": "لعبة Gardenscapes.\n📱 يتطلب iOS 10.0 أو أحدث\n📝 الوصف الأصلي: Welcome to Gardenscapes, the first game from the Playrix Scapes™ series! Make match-3 combinations and bring coziness and beauty to every corner of your garden.\nSolve fun puzzles, restore and explore new areas of the garden, and meet new friends in every chapter of the exciting storyline. Austin the butler is ready to welcome you to a world of incredible adventures!\nGame Features:\n● Gameplay loved by millions of…",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "screenshotURLs": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/97/8a/da978ade-81de-4498-d677-83e3055df51b/1284x2778_gs_aso_screenshot134_en_v1_p1_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/0c/80/d30c808a-2c7b-c22b-68ca-a9aeb147bd51/1284x2778_gs_aso_screenshot134_en_v1_p2_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/61/52/c061525d-a61f-1c1d-b2ab-a738930a48a7/1284x2778_gs_aso_screenshot134_en_v1_p3_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/97/f7/5697f7d3-ac74-46ab-f352-8d089794aa07/1284x2778_gs_aso_screenshot134_en_v1_p4_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d7/29/c7/d729c7e0-f39f-f1a2-3ee9-b35adf27d843/1284x2778_gs_aso_screenshot134_en_v1_p5_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2d/6c/ba/2d6cbac5-a98c-a7ff-eb41-8be50ce2db5e/1284x2778_gs_aso_screenshot134_en_v1_p6_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a0/a5/58/a0a55805-7652-a64c-6ae9-f25e82685cd0/1284x2778_gs_aso_screenshot134_en_v1_p7_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/96/fa/6c96fa8b-b834-4afd-50e1-0b3a2033d1ef/1284x2778_gs_aso_screenshot134_en_v1_p8_as.png/320x480bb.jpg"
+        ],
+        "screenshots": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/97/8a/da978ade-81de-4498-d677-83e3055df51b/1284x2778_gs_aso_screenshot134_en_v1_p1_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/0c/80/d30c808a-2c7b-c22b-68ca-a9aeb147bd51/1284x2778_gs_aso_screenshot134_en_v1_p2_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/61/52/c061525d-a61f-1c1d-b2ab-a738930a48a7/1284x2778_gs_aso_screenshot134_en_v1_p3_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/97/f7/5697f7d3-ac74-46ab-f352-8d089794aa07/1284x2778_gs_aso_screenshot134_en_v1_p4_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d7/29/c7/d729c7e0-f39f-f1a2-3ee9-b35adf27d843/1284x2778_gs_aso_screenshot134_en_v1_p5_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2d/6c/ba/2d6cbac5-a98c-a7ff-eb41-8be50ce2db5e/1284x2778_gs_aso_screenshot134_en_v1_p6_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a0/a5/58/a0a55805-7652-a64c-6ae9-f25e82685cd0/1284x2778_gs_aso_screenshot134_en_v1_p7_as.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/96/fa/6c96fa8b-b834-4afd-50e1-0b3a2033d1ef/1284x2778_gs_aso_screenshot134_en_v1_p8_as.png/320x480bb.jpg"
+        ],
+        "category": "games",
+        "_category": "Games",
+        "_originalDescription": "Welcome to Gardenscapes, the first game from the Playrix Scapes™ series! Make match-3 combinations and bring coziness and beauty to every corner of your garden.\n\nSolve fun puzzles, restore and explore new areas of the garden, and meet new friends in every chapter of the exciting storyline. Austin the butler is ready to welcome you to a world of incredible adventures!\n\nGame Features:\n● Gameplay loved by millions of players! Make match-3 combinations and decorate your garden while enjoying an entertaining story!\n● Over 16,000 captivating levels with explosive power-ups, useful boosters, and cool elements.\n● Exciting events! Embark on fascinating Expeditions, compete against other players in different challenges, and win awesome prizes!\n● One-of-a-kind garden areas with unique layouts, from fountain ensembles to island landscapes.\n● Loads of fun characters: meet Austin's friends and neighbors!\n● Adorable pets that will become your faithful companions!\n\nPlay with your Facebook and Game Center friends, or make new friends in the game community!\n\nGardenscapes is free to play, but some in-game elements (including randomized items) can be purchased for real money. If you don't want to take advantage of this option, simply turn it off in your device's Restrictions menu.\n\nA Wi-Fi or internet connection is not required to play.\n *An internet connection is required to access competitions and additional features.\n\nDo you like Gardenscapes? Follow us!\nFacebook:…",
+        "_descriptionHash": "32de1454c961"
+      },
+      "keys": [
+        "315486a622a65e55"
+      ]
+    },
+    {
+      "urls": [
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/stickwar/Stick.War.Saga.-.2026.5.8105.ipa"
+      ],
+      "patch": {
+        "localizedDescription": "لعبة استراتيجية وقتال بشخصيات العصا: تبني جيشك وتختار وحداتك وبطاقاتك، وتقاتل لاعبين ثانيين أونلاين أو تكمل وضع القصة والتحديات."
+      },
+      "seed": {
+        "bundleIdentifier": "com.maxgames.stickwar3",
+        "developerName": "IPA Strong",
+        "version": "2026.5.8105",
+        "versionDate": "2026-12-09T19:19:54.965916+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/stickwar/Stick.War.Saga.-.2026.5.8105.ipa",
+        "size": 260269753,
+        "versions": [
+          {
+            "version": "2026.5.8105",
+            "date": "2026-12-09T19:19:54.965916+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/stickwar/Stick.War.Saga.-.2026.5.8105.ipa",
+            "size": 260269753,
+            "sha256": "93d498466ccd621b1df999c179ecd9002cedd760fd2e038f64ee87d19a37d323",
+            "buildVersion": "15",
+            "minOSVersion": "10.0"
+          }
+        ],
+        "sha256": "93d498466ccd621b1df999c179ecd9002cedd760fd2e038f64ee87d19a37d323",
+        "minOSVersion": "10.0",
+        "name": "Stick War: Saga",
+        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/43/0f/78430f36-f313-538d-9068-b4ece695013a/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
+        "localizedDescription": "لعبة Stick War: Saga.\n📱 يتطلب iOS 10.0 أو أحدث\n📝 الوصف الأصلي: Real-Time Multiplayer Strategy\nPVP Matches.\n• Take control of any unit at any time!\n• No “Pay for Power”!\nTeam up with friends!\n• 2v2 Matches\n• Add your friends and battle it out!\nSingle Player Modes:\n• Huge ever expanding campaign!\n• Practice your strategies vs AI’s\nCustom Armies\nBuild your own Battle Decks\n• Collect and unlock from a growing selection of Army types.\n• Add Upgrades to your deck and research…",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "screenshotURLs": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/3d/e2/82/3de282e4-b5c6-b237-14df-2c9fed94a50e/08cfc7d2-60b2-4707-b5df-cd3a3078e88f_0_APP_IPHONE_55_0.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/44/48/5f/44485f37-39ef-99d3-21fb-91474191af23/c16693c5-e8e0-42f5-8151-4d46e4db9381_2208x1242bb-2.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/c4/7b/72/c47b7260-36bb-bad0-60a3-d27bfbc3ab4a/4065495b-3eaf-49c4-8408-500d93dd899f_Army-Preview-1.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/cc/fc/9d/ccfc9d11-1a55-5af7-8bf8-73b4f3b5b3f8/f36b9d20-e087-41c4-b302-97bf95a79881_IMG_5437.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/2d/4a/92/2d4a924b-931f-619d-877a-b1e8620160db/5277a64e-524b-4983-93be-2524c33b240d_Woods-2.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/aa/89/e9/aa89e9ab-c3da-0bb0-a90c-6908031796a0/528447f3-fb32-40d1-a44c-1206da93efc3_Woods-Explosion-1.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/5f/39/7f/5f397f24-28d8-541d-c39d-42437b2ffc87/b0299f40-ed98-4d25-a85a-73635103fede_grass-hills-2.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/a0/bb/82/a0bb8282-1408-f4b8-f648-23bf9c527825/6161241e-0be7-404e-bfc2-3674ea1c8911_grass-hills.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/c9/7a/72/c97a724f-260d-e1bf-fa8a-6dcc77d00216/5a525dc1-c8c2-4897-840a-095010998af6_ice-hills.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/28/6b/69/286b6926-d2f3-646b-77e9-e2f92a7e8110/31752a67-9974-4f14-b5be-5b1494154846_kytchu-1.png/406x228bb.png"
+        ],
+        "screenshots": [
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/3d/e2/82/3de282e4-b5c6-b237-14df-2c9fed94a50e/08cfc7d2-60b2-4707-b5df-cd3a3078e88f_0_APP_IPHONE_55_0.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/44/48/5f/44485f37-39ef-99d3-21fb-91474191af23/c16693c5-e8e0-42f5-8151-4d46e4db9381_2208x1242bb-2.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/c4/7b/72/c47b7260-36bb-bad0-60a3-d27bfbc3ab4a/4065495b-3eaf-49c4-8408-500d93dd899f_Army-Preview-1.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/cc/fc/9d/ccfc9d11-1a55-5af7-8bf8-73b4f3b5b3f8/f36b9d20-e087-41c4-b302-97bf95a79881_IMG_5437.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/2d/4a/92/2d4a924b-931f-619d-877a-b1e8620160db/5277a64e-524b-4983-93be-2524c33b240d_Woods-2.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/aa/89/e9/aa89e9ab-c3da-0bb0-a90c-6908031796a0/528447f3-fb32-40d1-a44c-1206da93efc3_Woods-Explosion-1.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/5f/39/7f/5f397f24-28d8-541d-c39d-42437b2ffc87/b0299f40-ed98-4d25-a85a-73635103fede_grass-hills-2.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/a0/bb/82/a0bb8282-1408-f4b8-f648-23bf9c527825/6161241e-0be7-404e-bfc2-3674ea1c8911_grass-hills.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/c9/7a/72/c97a724f-260d-e1bf-fa8a-6dcc77d00216/5a525dc1-c8c2-4897-840a-095010998af6_ice-hills.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/28/6b/69/286b6926-d2f3-646b-77e9-e2f92a7e8110/31752a67-9974-4f14-b5be-5b1494154846_kytchu-1.png/406x228bb.png"
+        ],
+        "category": "games",
+        "_category": "Games",
+        "_originalDescription": "Real-Time Multiplayer Strategy\nPVP Matches.\n• Take control of any unit at any time!\n• No “Pay for Power”!\n\nTeam up with friends!\n• 2v2 Matches\n• Add your friends and battle it out!\n\nSingle Player Modes:\n• Huge ever expanding campaign!\n• Practice your strategies vs AI’s\n\nCustom Armies\nBuild your own Battle Decks\n• Collect and unlock from a growing selection of Army types.\n• Add Upgrades to your deck and research powerful army bonuses.\n• Enhancements such as the “Rune of Reanimation”:  will cause any poisoned enemy units to respawn as Zombies! Or as you will know them “Deads!”.\n• Choose from spells such as a giant bubble that blocks incoming projectiles, or “Snow Squall” to freeze entire legions!\n• Generals of each of the major nations are now available to add.  Play as “Prince Atreyos” leader of the Speartons or “Princess Kytchu” bowmaster of the Archidons.\n\nCustomize your Battlefield\n• Custom your troops with unique Skins!\n• Custom Statues! Shiny Gold!\n• Custom voice-lines and Emotes.\n\nLive Replays\n• Watch and share games.\n• Pause, rewind, fast forward replays.\n• Watch games from any of the players' views.\n\nMassive Growing Campaign *In Development for release early 2022*\n• An expansive campaign with multiple chapters being developed\n• Fully animated comic book,  music video style cut scenes.\n\nHuge Storylines and in-depth world:\n• The Order Empire led by King Zarek and brother, Zilaros the Royal Hand,  have finally defeated the Chaos Empire. Together you discover Medusa has…",
+        "_descriptionHash": "039b4ad4c3d4"
+      },
+      "keys": [
+        "a527d6512f64bef0"
+      ]
+    },
+    {
+      "urls": [
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/hitman/Hitman.Absolution.-.1.3.1.ipa"
+      ],
+      "patch": {
+        "bundleIdentifier": "com.feralinteractive.hitmanabsolution-ios",
+        "developerName": "IPA Strong",
+        "version": "1.3.1",
+        "versionDate": "2026-12-09T19:20:39.674914+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/hitman/Hitman.Absolution.-.1.3.1.ipa",
+        "size": 1475028946,
+        "versions": [
+          {
+            "version": "1.3.1",
+            "date": "2026-12-09T19:20:39.674914+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/hitman/Hitman.Absolution.-.1.3.1.ipa",
+            "size": 1475028946,
+            "sha256": "aa796ad6b721c00dc07e768969089a547854e0671e336bb116641c04fc9f720d",
+            "buildVersion": "468470.98488.61331",
+            "minOSVersion": "18.0"
+          }
+        ],
+        "sha256": "aa796ad6b721c00dc07e768969089a547854e0671e336bb116641c04fc9f720d",
+        "minOSVersion": "18.0",
+        "name": "Hitman Absolution",
+        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/77/46/9a7746fb-395c-be75-2440-b844e2451f0e/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+        "localizedDescription": "لعبة تخفّي وأكشن من Feral Interactive: تلعب بشخصية العميل 47، القاتل المأجور اللي صار مطارد بعد ما انقلبت عليه وكالته.\nكل مهمة تكدر تخلصها بأكثر من طريقة: بالتخفي والتنكر، أو بالمواجهة المباشرة.\n(لعبة مدفوعة بالآب ستور)",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "screenshotURLs": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1d/53/e0/1d53e029-4b53-f654-7bf3-a481a8a33686/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_1_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/70/a5/3870a542-9e41-8711-6935-bf19129b15df/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_2_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ce/31/f8/ce31f8a8-3748-ab53-cce0-5d1b3937631e/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_3_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/ea/cb/7eeacbb9-72c1-6c5d-05bd-16ec39c47e0f/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_4_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/52/9b/fd529b65-0803-9471-c8c6-ae56a2b17c7a/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_5_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/eb/5c/fa/eb5cfaa9-9adf-da8e-7dd6-644ecada5305/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_6_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/af/2d/2baf2d18-ab31-bc43-a168-44b58b0dc240/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_7_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/15/4e/67154e2f-044f-a27c-d7f2-5c5de6889e94/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_8_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/64/c1/1464c1ef-f5a6-3a46-3137-d39b5bf1db7b/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_9_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8b/f5/5d/8bf55da2-32ef-bda5-e6ad-cafc7533a649/02fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_10_EN.png/320x480bb.jpg"
+        ],
+        "screenshots": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1d/53/e0/1d53e029-4b53-f654-7bf3-a481a8a33686/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_1_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/70/a5/3870a542-9e41-8711-6935-bf19129b15df/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_2_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ce/31/f8/ce31f8a8-3748-ab53-cce0-5d1b3937631e/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_3_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/ea/cb/7eeacbb9-72c1-6c5d-05bd-16ec39c47e0f/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_4_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/52/9b/fd529b65-0803-9471-c8c6-ae56a2b17c7a/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_5_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/eb/5c/fa/eb5cfaa9-9adf-da8e-7dd6-644ecada5305/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_6_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/af/2d/2baf2d18-ab31-bc43-a168-44b58b0dc240/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_7_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/15/4e/67154e2f-044f-a27c-d7f2-5c5de6889e94/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_8_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/64/c1/1464c1ef-f5a6-3a46-3137-d39b5bf1db7b/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_9_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8b/f5/5d/8bf55da2-32ef-bda5-e6ad-cafc7533a649/02fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_10_EN.png/320x480bb.jpg"
+        ],
+        "category": "games",
+        "_category": "Games"
+      },
+      "seed": {
+        "bundleIdentifier": "com.feralinteractive.hitmanabsolution-ios",
+        "developerName": "IPA Strong",
+        "version": "1.3.1",
+        "versionDate": "2026-12-09T19:20:39.674914+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/hitman/Hitman.Absolution.-.1.3.1.ipa",
+        "size": 1475028946,
+        "versions": [
+          {
+            "version": "1.3.1",
+            "date": "2026-12-09T19:20:39.674914+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/hitman/Hitman.Absolution.-.1.3.1.ipa",
+            "size": 1475028946,
+            "sha256": "aa796ad6b721c00dc07e768969089a547854e0671e336bb116641c04fc9f720d",
+            "buildVersion": "468470.98488.61331",
+            "minOSVersion": "18.0"
+          }
+        ],
+        "sha256": "aa796ad6b721c00dc07e768969089a547854e0671e336bb116641c04fc9f720d",
+        "minOSVersion": "18.0",
+        "name": "Hitman Absolution",
+        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/77/46/9a7746fb-395c-be75-2440-b844e2451f0e/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+        "localizedDescription": "لعبه مدفوعه في ابل ستور",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "screenshotURLs": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1d/53/e0/1d53e029-4b53-f654-7bf3-a481a8a33686/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_1_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/70/a5/3870a542-9e41-8711-6935-bf19129b15df/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_2_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ce/31/f8/ce31f8a8-3748-ab53-cce0-5d1b3937631e/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_3_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/ea/cb/7eeacbb9-72c1-6c5d-05bd-16ec39c47e0f/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_4_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/52/9b/fd529b65-0803-9471-c8c6-ae56a2b17c7a/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_5_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/eb/5c/fa/eb5cfaa9-9adf-da8e-7dd6-644ecada5305/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_6_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/af/2d/2baf2d18-ab31-bc43-a168-44b58b0dc240/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_7_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/15/4e/67154e2f-044f-a27c-d7f2-5c5de6889e94/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_8_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/64/c1/1464c1ef-f5a6-3a46-3137-d39b5bf1db7b/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_9_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8b/f5/5d/8bf55da2-32ef-bda5-e6ad-cafc7533a649/02fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_10_EN.png/320x480bb.jpg"
+        ],
+        "screenshots": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1d/53/e0/1d53e029-4b53-f654-7bf3-a481a8a33686/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_1_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/70/a5/3870a542-9e41-8711-6935-bf19129b15df/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_2_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ce/31/f8/ce31f8a8-3748-ab53-cce0-5d1b3937631e/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_3_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/ea/cb/7eeacbb9-72c1-6c5d-05bd-16ec39c47e0f/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_4_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/52/9b/fd529b65-0803-9471-c8c6-ae56a2b17c7a/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_5_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/eb/5c/fa/eb5cfaa9-9adf-da8e-7dd6-644ecada5305/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_6_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/af/2d/2baf2d18-ab31-bc43-a168-44b58b0dc240/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_7_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/15/4e/67154e2f-044f-a27c-d7f2-5c5de6889e94/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_8_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/64/c1/1464c1ef-f5a6-3a46-3137-d39b5bf1db7b/002fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_9_EN.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8b/f5/5d/8bf55da2-32ef-bda5-e6ad-cafc7533a649/02fhitmanabsolution_U002fGameData_U002fHitmanAbsolution_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_10_EN.png/320x480bb.jpg"
+        ],
+        "category": "games",
+        "_category": "Games"
+      },
+      "keys": [
+        "26ab0ff8b7ff9efc"
+      ]
+    },
+    {
+      "urls": [
         "https://ts.buzzheavier.com/d/6vugas6v3ja3?v=hwLaBqy3iIAWdBBr--C1QAlu02nlFefyTfIEfx1qvwvt586KYda10oPFhujdbnFqzbKPF58Bo9TDb8q7hgRy9OJRJY-YuHPzYsGNUksZhLS1Tzjm-yx-tRGEUUzJ2SC6mfBTmAt52VHCjo4L1GKTZ9mftqMwiENosW5jrZcALoXJAptbX8i3TZm2cwsFtIsWHn2GRXFvxJL5wA"
       ],
       "patch": {
@@ -2689,10 +2635,19 @@
         "sha256": "b581de6e170577b2bfd13ef3a45fce70a3b2448f07fd71b0e66475ef9865e525",
         "minOSVersion": "26.0",
         "name": "Devil May Cry 3 Special Edition",
-        "iconURL": "",
+        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/owner-df438cee107d20e8cb6be9c1.jpg",
         "localizedDescription": "لعبة أكشن وقتال سريعة، تلعب بيها بشخصية دانتي بشبابه وهو يصعد برج تيميني-غورا ويقاتل الشياطين وأخوه فيرجل.\nبيها أساليب قتال متعددة وأسلحة تبدّلها وسط المعركة، والنسخة الخاصة تضيف فيرجل كشخصية تكدر تلعب بيها.",
         "_sourceURL": "local",
-        "_addedFromLink": true
+        "_addedFromLink": true,
+        "screenshotURLs": [
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6550/0000002166.1920x1080.jpg",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6550/0000002167.1920x1080.jpg",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6550/0000002168.1920x1080.jpg",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6550/0000002169.1920x1080.jpg",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6550/0000002176.1920x1080.jpg",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6550/0000002177.1920x1080.jpg"
+        ],
+        "category": "games"
       },
       "seed": {
         "bundleIdentifier": "org.nxnative.01007b600d5bc000",
@@ -2748,11 +2703,12 @@
         ],
         "sha256": "746b98c2c042b913526c5c08a059b7b5957713627bca4e5c65f523bb840b4ea4",
         "minOSVersion": "26.0",
-        "name": "The Legend of Zelda",
+        "name": "The Legend of Zelda: Echoes of Wisdom",
         "iconURL": "https://ipastrong.pages.dev/assets/app-icons/746b98c2c042b913526c5c08.png",
-        "localizedDescription": "",
+        "localizedDescription": "مغامرة من نينتندو، وهالمرة البطلة هي الأميرة زيلدا نفسها. لينك انخطف وهايرول دتنبلع بشقوق غامضة، وزيلدا لازم تنقذه.\nبدل السيف تستخدم عصا سحرية تصنع نسخ من الأشياء والوحوش (Echoes)، وتستخدمها بالقتال وبحل الألغاز وتكدر توصل لأي مكان بطريقتك.\nتحتاج iOS 26 أو أحدث وجهاز حديث.",
         "_sourceURL": "local",
-        "_addedFromLink": true
+        "_addedFromLink": true,
+        "category": "games"
       },
       "seed": {
         "bundleIdentifier": "org.nxnativewindows.01008cf01baac000",
@@ -2781,7 +2737,8 @@
         "_addedFromLink": true
       },
       "keys": [
-        "193fcecb31242632"
+        "193fcecb31242632",
+        "94b7a605b35d7b1f"
       ]
     },
     {
@@ -2809,10 +2766,19 @@
         "sha256": "aaa97f3b44d742b8f3a7f5b7e2522186c5a7065aca909e6fdd3fa7eb8ecd5e23",
         "minOSVersion": "26.0",
         "name": "Demon Slayer: The Hinokami Chronicles",
-        "iconURL": "",
+        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/owner-b89b21be773310fef835856c.jpg",
         "localizedDescription": "لعبة أكشن وقتال مقتبسة من أنمي قاتل الشياطين، تعيش بيها قصة تانجيرو كامادو من بداية تدريبه لحد معاركه ويا الشياطين.\nبيها وضع قصة ومعارك ثنائية بشخصيات الأنمي، وكل شخصية إلها تقنيات تنفّس خاصة بيها.",
         "_sourceURL": "local",
-        "_addedFromLink": true
+        "_addedFromLink": true,
+        "screenshotURLs": [
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1490890/ss_098b736d17296bf0d2205795f7e3d5e0210bae42.1920x1080.jpg",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1490890/ss_c1270311ded5c2268fb0e0ebd66c0c099193fe6f.1920x1080.jpg",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1490890/ss_5882c17f81f34286276fccd0d150d53c41d3c28c.1920x1080.jpg",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1490890/ss_2978c669c1b7d8240e70877b8423db12911dd944.1920x1080.jpg",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1490890/ss_72e3e71c4c41bcfdc6e11b2030f8b3877e742e7c.1920x1080.jpg",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1490890/ss_3d9cddd140e9e8dc930dd66f08018280c44ce5cb.1920x1080.jpg"
+        ],
+        "category": "games"
       },
       "seed": {
         "bundleIdentifier": "org.nxnative.0100ad80208a8000",
@@ -2842,6 +2808,215 @@
       },
       "keys": [
         "c91e97ba1d16ce5f"
+      ]
+    },
+    {
+      "urls": [
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/hajwala/uhd-hajwala-drift-simulator-v1.2.69-IPAOMTK.COM.ipa"
+      ],
+      "patch": {
+        "bundleIdentifier": "io.madhook.uhddrifter",
+        "developerName": "IPA Strong",
+        "version": "1.2.69",
+        "versionDate": "2026-12-07T19:55:49.601994+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/hajwala/uhd-hajwala-drift-simulator-v1.2.69-IPAOMTK.COM.ipa",
+        "size": 650145232,
+        "versions": [
+          {
+            "version": "1.2.69",
+            "date": "2026-12-07T19:55:49.601994+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/hajwala/uhd-hajwala-drift-simulator-v1.2.69-IPAOMTK.COM.ipa",
+            "size": 650145232,
+            "sha256": "576192102107da213ee1cd545e97687c3a12698ee2bc43c1dad2fa40efee7cc6",
+            "buildVersion": "1",
+            "minOSVersion": "10.0"
+          }
+        ],
+        "sha256": "576192102107da213ee1cd545e97687c3a12698ee2bc43c1dad2fa40efee7cc6",
+        "minOSVersion": "10.0",
+        "name": "UHD: Hajwala Drift Simulator",
+        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/21/47/ec214799-7ab0-6f84-6269-474b75da28c6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+        "localizedDescription": "لعبة تفحيط وهجولة واقعية بجرافيك عالي: تفحّط وتسابق بالصحراء وشوارع المدينة، وتختار سيارتك من مجموعة كبيرة وتعدّل عليها بالشكل والأداء.\nبيها لعب ويا أصدقائك وتحديات تختبر مهارتك بالتفحيط.",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "screenshotURLs": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/de/cf/71decf98-0efc-0e39-eef9-510c17fa741f/UHD_screens-8.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e9/5f/32/e95f32da-0c35-a310-6e7e-5c72873d9fbd/UHD_screens-7.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/73/f5/14/73f51486-978d-db30-f623-47227dda0acd/UHD_screens-9.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3a/f9/ce/3af9ced0-5036-1b4e-b02f-8715a48f46dc/UHD_screens-10.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/63/a5/9b/63a59bc7-a1fa-cddc-f1a1-e1557a692418/UHD_screens-11.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/1b/ab/bd1bab06-eb02-5166-55c6-982090f5c2cf/UHD_screens-12.jpg/320x480bb.jpg"
+        ],
+        "category": "games"
+      },
+      "seed": {
+        "bundleIdentifier": "io.madhook.uhddrifter",
+        "developerName": "IPA Strong",
+        "version": "1.2.69",
+        "versionDate": "2026-12-07T19:55:49.601994+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/hajwala/uhd-hajwala-drift-simulator-v1.2.69-IPAOMTK.COM.ipa",
+        "size": 650145232,
+        "versions": [
+          {
+            "version": "1.2.69",
+            "date": "2026-12-07T19:55:49.601994+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/hajwala/uhd-hajwala-drift-simulator-v1.2.69-IPAOMTK.COM.ipa",
+            "size": 650145232,
+            "sha256": "576192102107da213ee1cd545e97687c3a12698ee2bc43c1dad2fa40efee7cc6",
+            "buildVersion": "1",
+            "minOSVersion": "10.0"
+          }
+        ],
+        "sha256": "576192102107da213ee1cd545e97687c3a12698ee2bc43c1dad2fa40efee7cc6",
+        "minOSVersion": "10.0",
+        "name": "Hajwala Drift Simulator",
+        "iconURL": "",
+        "localizedDescription": "",
+        "_sourceURL": "local",
+        "_addedFromLink": true
+      },
+      "keys": [
+        "7d834e1c918e8776",
+        "9eb1a8a32e1fe505"
+      ]
+    },
+    {
+      "urls": [
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/gtavport/GTA5Port-ipastrong-online.ipa"
+      ],
+      "patch": {
+        "bundleIdentifier": "io.github.playgta5ios.app",
+        "developerName": "IPA Strong",
+        "version": "2.0.0",
+        "versionDate": "2026-12-07T19:55:42.058205+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/gtavport/GTA5Port-ipastrong-online.ipa",
+        "size": 152687112,
+        "versions": [
+          {
+            "version": "2.0.0",
+            "date": "2026-12-07T19:55:42.058205+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/gtavport/GTA5Port-ipastrong-online.ipa",
+            "size": 152687112,
+            "sha256": "bce20c82cfa17eb9979f5196293c02e52dfafa6ba13dc50b7d4752bb7b8c43dd",
+            "buildVersion": "45",
+            "minOSVersion": "16.0"
+          }
+        ],
+        "sha256": "bce20c82cfa17eb9979f5196293c02e52dfafa6ba13dc50b7d4752bb7b8c43dd",
+        "minOSVersion": "16.0",
+        "name": "GTA5 Port",
+        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/owner-bdd8828d1f9881ced633ced7.jpg",
+        "localizedDescription": "بورت لعبة GTA V على الآيفون: عالم مفتوح ضخم بمدينة لوس سانتوس، تعيش قصة ثلاث شخصيات (مايكل وفرانكلن وتريفور) وتسوي مهمات وسرقات كبيرة، وتتجول بالسيارات والطيارات بحرية.\nيحتاج ملفات اللعبة وجهاز حديث (iOS 16 أو أحدث).",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "screenshotURLs": [
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/ss_32aa18ab3175e3002217862dd5917646d298ab6b.1920x1080.jpg?t=1765387725",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/ss_2744f112fa060320d191a50e8b3a92441a648a56.1920x1080.jpg?t=1765387725",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/ss_da39c16db175f6973770bae6b91d411251763152.1920x1080.jpg?t=1765387725",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/ss_bd5db78286be0a7c6b2c62519099a9e27e6b06f3.1920x1080.jpg?t=1765387725",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/ss_b1a1cb7959d6a0e6fcb2d06ebf97a66c9055cef3.1920x1080.jpg?t=1765387725",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/ss_bc5fc79d3366c837372327717249a4887aa46d63.1920x1080.jpg?t=1765387725"
+        ],
+        "category": "games"
+      },
+      "seed": {
+        "bundleIdentifier": "io.github.playgta5ios.app",
+        "developerName": "IPA Strong",
+        "version": "2.0.0",
+        "versionDate": "2026-12-07T19:55:42.058205+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/gtavport/GTA5Port-ipastrong-online.ipa",
+        "size": 152687112,
+        "versions": [
+          {
+            "version": "2.0.0",
+            "date": "2026-12-07T19:55:42.058205+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/gtavport/GTA5Port-ipastrong-online.ipa",
+            "size": 152687112,
+            "sha256": "bce20c82cfa17eb9979f5196293c02e52dfafa6ba13dc50b7d4752bb7b8c43dd",
+            "buildVersion": "45",
+            "minOSVersion": "16.0"
+          }
+        ],
+        "sha256": "bce20c82cfa17eb9979f5196293c02e52dfafa6ba13dc50b7d4752bb7b8c43dd",
+        "minOSVersion": "16.0",
+        "name": "GTA5 Port",
+        "iconURL": "",
+        "localizedDescription": "",
+        "_sourceURL": "local",
+        "_addedFromLink": true
+      },
+      "keys": [
+        "81ec232f5d101fc8"
+      ]
+    },
+    {
+      "urls": [
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/Gtavpro/GTA5.PRO.ipa"
+      ],
+      "patch": {
+        "bundleIdentifier": "com.macport.gtav",
+        "developerName": "IPA Strong",
+        "version": "1.0",
+        "versionDate": "2026-12-08T19:39:51.558181+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/Gtavpro/GTA5.PRO.ipa",
+        "size": 110279952,
+        "versions": [
+          {
+            "version": "1.0",
+            "date": "2026-12-08T19:39:51.558181+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/Gtavpro/GTA5.PRO.ipa",
+            "size": 110279952,
+            "sha256": "29bf40a614f77e8063431c7052452d0130e96f33965126e2fa5587678900b73b",
+            "buildVersion": "1",
+            "minOSVersion": "10.0"
+          }
+        ],
+        "sha256": "29bf40a614f77e8063431c7052452d0130e96f33965126e2fa5587678900b73b",
+        "minOSVersion": "10.0",
+        "name": "Gta v pro",
+        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/29bf40a614f77e8063431c70.png",
+        "localizedDescription": "الداتا والشرح موجود في قناه ipastrong",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "category": "games",
+        "screenshotURLs": [
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/ss_32aa18ab3175e3002217862dd5917646d298ab6b.1920x1080.jpg?t=1765387725",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/ss_2744f112fa060320d191a50e8b3a92441a648a56.1920x1080.jpg?t=1765387725",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/ss_da39c16db175f6973770bae6b91d411251763152.1920x1080.jpg?t=1765387725",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/ss_bd5db78286be0a7c6b2c62519099a9e27e6b06f3.1920x1080.jpg?t=1765387725",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/ss_b1a1cb7959d6a0e6fcb2d06ebf97a66c9055cef3.1920x1080.jpg?t=1765387725",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/ss_bc5fc79d3366c837372327717249a4887aa46d63.1920x1080.jpg?t=1765387725"
+        ]
+      },
+      "seed": {
+        "bundleIdentifier": "com.macport.gtav",
+        "developerName": "IPA Strong",
+        "version": "1.0",
+        "versionDate": "2026-12-08T19:39:51.558181+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/Gtavpro/GTA5.PRO.ipa",
+        "size": 110279952,
+        "versions": [
+          {
+            "version": "1.0",
+            "date": "2026-12-08T19:39:51.558181+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/Gtavpro/GTA5.PRO.ipa",
+            "size": 110279952,
+            "sha256": "29bf40a614f77e8063431c7052452d0130e96f33965126e2fa5587678900b73b",
+            "buildVersion": "1",
+            "minOSVersion": "10.0"
+          }
+        ],
+        "sha256": "29bf40a614f77e8063431c7052452d0130e96f33965126e2fa5587678900b73b",
+        "minOSVersion": "10.0",
+        "name": "Gta v pro",
+        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/29bf40a614f77e8063431c70.png",
+        "localizedDescription": "الداتا والشرح موجود في قناه ipastrong",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "category": "games"
+      },
+      "keys": [
+        "8788331aa9bba6b2"
       ]
     }
   ]
