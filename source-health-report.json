@@ -2,8 +2,8 @@
   "checked": 400,
   "outcomes": {
     "ok": 394,
-    "restricted": 1,
-    "missing": 5
+    "missing": 5,
+    "temporary": 1
   },
   "repaired": [],
   "unresolved": [
@@ -232,14 +232,14 @@
       "url": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0+21.32.4.ipa"
     }
   ],
-  "date": "2026-12-11T13:25:21.485934+00:00",
+  "date": "2026-12-11T13:45:07.160431+00:00",
   "inputApps": 4980,
-  "outputApps": 4980,
-  "preservedApps": 51,
+  "outputApps": 6747,
+  "preservedApps": 48,
   "recoveredPublishedSource": false,
-  "removedApps": 109,
+  "removedApps": 111,
   "catalogPolicy": {
-    "removedApps": 109,
+    "removedApps": 111,
     "removedVersions": 8
   },
   "upstream": {
@@ -291,8 +291,8 @@
       },
       {
         "source": "https://ipa.thuthuatjb.com/repo",
-        "apps": 10495,
-        "error": null
+        "apps": 0,
+        "error": "<urlopen error timed out>"
       },
       {
         "source": "https://repo.ethsign.fyi",
@@ -301,7 +301,12 @@
       },
       {
         "source": "https://source.ryuksign.com/",
-        "apps": 9,
+        "apps": 0,
+        "error": "<urlopen error timed out>"
+      },
+      {
+        "source": "https://ikiraplus.pages.dev/IPA-AR.json",
+        "apps": 2249,
         "error": null
       },
       {
@@ -405,9 +410,9 @@
         "error": null
       }
     ],
-    "inputRecords": 25440,
-    "outputApps": 5816,
-    "rejectedRecords": 209
+    "inputRecords": 17365,
+    "outputApps": 6862,
+    "rejectedRecords": 193
   },
   "deduplication": {
     "removedApps": 42,
@@ -708,11 +713,11 @@
       }
     ],
     "mirrors": {
-      "removedMirrors": 704
+      "removedMirrors": 2
     }
   },
   "blockedFamilies": {
-    "removedApps": 36,
+    "removedApps": 12,
     "strippedCredits": 0
   },
   "catalogLimit": {
