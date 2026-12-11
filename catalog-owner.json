@@ -472,72 +472,6 @@
     },
     {
       "urls": [
-        "https://dl.ikiraplus.workers.dev/dl/pes_online_11.2.0"
-      ],
-      "patch": {
-        "bundleIdentifier": "com.kipas.football.ios",
-        "developerName": "IPA Strong",
-        "version": "11.2.0",
-        "versionDate": "2026-12-05T13:57:04.006272+00:00",
-        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pes_online_11.2.0",
-        "size": 3303981309,
-        "versions": [
-          {
-            "version": "11.2.0",
-            "date": "2026-12-05T13:57:04.006272+00:00",
-            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pes_online_11.2.0",
-            "size": 3303981309,
-            "sha256": "122a2400710945bc1b70b35f4e5cdbe8ad40929f20c40fa6fb1acb08f63688b3",
-            "buildVersion": "11.2.001",
-            "minOSVersion": "15.0"
-          }
-        ],
-        "sha256": "122a2400710945bc1b70b35f4e5cdbe8ad40929f20c40fa6fb1acb08f63688b3",
-        "minOSVersion": "15.0",
-        "name": "PES Online",
-        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/122a2400710945bc1b70b35f.png",
-        "localizedDescription": "بيس أونلاين — نسخة خاصة منفصلة عن eFootball العالمية، فيها أموال بلا حدود.\nتنثبت جنب النسخة العالمية لأن معرّفها مختلف (com.kipas.football.ios).",
-        "_sourceURL": "local",
-        "_addedFromLink": true,
-        "category": "games",
-        "_category": "Games",
-        "_subcategory": "Sports"
-      },
-      "seed": {
-        "bundleIdentifier": "com.kipas.football.ios",
-        "developerName": "IPA Strong",
-        "version": "11.2.0",
-        "versionDate": "2026-12-05T13:57:04.006272+00:00",
-        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pes_online_11.2.0",
-        "size": 3303981309,
-        "versions": [
-          {
-            "version": "11.2.0",
-            "date": "2026-12-05T13:57:04.006272+00:00",
-            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pes_online_11.2.0",
-            "size": 3303981309,
-            "sha256": "122a2400710945bc1b70b35f4e5cdbe8ad40929f20c40fa6fb1acb08f63688b3",
-            "buildVersion": "11.2.001",
-            "minOSVersion": "15.0"
-          }
-        ],
-        "sha256": "122a2400710945bc1b70b35f4e5cdbe8ad40929f20c40fa6fb1acb08f63688b3",
-        "minOSVersion": "15.0",
-        "name": "PES Online",
-        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/122a2400710945bc1b70b35f.png",
-        "localizedDescription": "بيس أونلاين — نسخة خاصة منفصلة عن eFootball العالمية، فيها أموال بلا حدود.\nتنثبت جنب النسخة العالمية لأن معرّفها مختلف (com.kipas.football.ios).",
-        "_sourceURL": "local",
-        "_addedFromLink": true,
-        "category": "games",
-        "_category": "Games",
-        "_subcategory": "Sports"
-      },
-      "keys": [
-        "c5097c1174cbfdfc"
-      ]
-    },
-    {
-      "urls": [
         "https://github.com/sgadsaads1-star/ipa-link/releases/download/Gta/GTA.NSMOD_1.0.ipa"
       ],
       "patch": {
@@ -1724,6 +1658,94 @@
       },
       "keys": [
         "ad8ff4a2aba35b3b"
+      ]
+    },
+    {
+      "urls": [
+        "https://dl.ikiraplus.workers.dev/dl/pes_online_11.2.0",
+        "https://dl.ikiraplus.workers.dev/dl/pes-online_11.2.0"
+      ],
+      "patch": {
+        "bundleIdentifier": "com.kipas.football.ios",
+        "developerName": "IPA Strong",
+        "version": "11.2.0",
+        "versionDate": "2026-12-11T12:13:33.563226+00:00",
+        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pes-online_11.2.0",
+        "size": 3303949262,
+        "versions": [
+          {
+            "version": "11.2.0",
+            "date": "2026-12-11T12:13:33.563226+00:00",
+            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pes-online_11.2.0",
+            "size": 3303949262,
+            "sha256": "06f8634a7f783cb7e5a01dac01a5c33d21c0137b0d3b83fae3d022eef9b5311e",
+            "buildVersion": "11.2.001",
+            "minOSVersion": "15.0"
+          }
+        ],
+        "sha256": "06f8634a7f783cb7e5a01dac01a5c33d21c0137b0d3b83fae3d022eef9b5311e",
+        "minOSVersion": "15.0",
+        "name": "PES Online",
+        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/122a2400710945bc1b70b35f.png",
+        "localizedDescription": "بيس أونلاين — نسخة خاصة منفصلة عن eFootball العالمية، فيها أموال بلا حدود.\nتنثبت جنب النسخة العالمية لأن معرّفها مختلف (com.kipas.football.ios).",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "category": "games",
+        "_category": "Games",
+        "_subcategory": "Sports",
+        "subtitle": "🔥 تحديث جديد",
+        "screenshotURLs": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0c/f3/92/0cf39211-a90e-d63d-57de-0bec0d5a2949/2868x1320_ENG_01.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/78/27/3b/78273b66-2aac-e292-9a36-efe28beade73/2868x1320_ENG_02.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/c8/ff/d3c8ff6b-d395-6359-a115-14b095ce343c/2868x1320_ENG_03.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/22/31/4a/22314aff-9933-31f6-6817-605d4963630c/2868x1320_ENG_04.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a3/cd/72/a3cd728e-1a8a-7f3a-b84e-b538c1931c53/2868x1320_ENG_05.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/7a/d9/f77ad9dc-25c2-8757-17fb-30cfc601c6c6/2868x1320_ENG_06.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/96/18/a9/9618a94f-348e-7df4-e89e-7c2faa60c2f4/2868x1320_ENG_07.jpg/320x480bb.jpg"
+        ],
+        "screenshots": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0c/f3/92/0cf39211-a90e-d63d-57de-0bec0d5a2949/2868x1320_ENG_01.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/78/27/3b/78273b66-2aac-e292-9a36-efe28beade73/2868x1320_ENG_02.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/c8/ff/d3c8ff6b-d395-6359-a115-14b095ce343c/2868x1320_ENG_03.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/22/31/4a/22314aff-9933-31f6-6817-605d4963630c/2868x1320_ENG_04.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a3/cd/72/a3cd728e-1a8a-7f3a-b84e-b538c1931c53/2868x1320_ENG_05.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/7a/d9/f77ad9dc-25c2-8757-17fb-30cfc601c6c6/2868x1320_ENG_06.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/96/18/a9/9618a94f-348e-7df4-e89e-7c2faa60c2f4/2868x1320_ENG_07.jpg/320x480bb.jpg"
+        ],
+        "_featured": true
+      },
+      "seed": {
+        "bundleIdentifier": "com.kipas.football.ios",
+        "developerName": "IPA Strong",
+        "version": "11.2.0",
+        "versionDate": "2026-12-05T13:57:04.006272+00:00",
+        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pes_online_11.2.0",
+        "size": 3303981309,
+        "versions": [
+          {
+            "version": "11.2.0",
+            "date": "2026-12-05T13:57:04.006272+00:00",
+            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pes_online_11.2.0",
+            "size": 3303981309,
+            "sha256": "122a2400710945bc1b70b35f4e5cdbe8ad40929f20c40fa6fb1acb08f63688b3",
+            "buildVersion": "11.2.001",
+            "minOSVersion": "15.0"
+          }
+        ],
+        "sha256": "122a2400710945bc1b70b35f4e5cdbe8ad40929f20c40fa6fb1acb08f63688b3",
+        "minOSVersion": "15.0",
+        "name": "PES Online",
+        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/122a2400710945bc1b70b35f.png",
+        "localizedDescription": "بيس أونلاين — نسخة خاصة منفصلة عن eFootball العالمية، فيها أموال بلا حدود.\nتنثبت جنب النسخة العالمية لأن معرّفها مختلف (com.kipas.football.ios).",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "category": "games",
+        "_category": "Games",
+        "_subcategory": "Sports"
+      },
+      "keys": [
+        "c5097c1174cbfdfc",
+        "3646c79c748e2a97"
       ]
     }
   ]
