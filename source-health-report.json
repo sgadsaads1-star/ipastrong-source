@@ -1,9 +1,10 @@
 {
   "checked": 400,
   "outcomes": {
-    "ok": 398,
-    "restricted": 1,
-    "temporary": 1
+    "ok": 389,
+    "missing": 1,
+    "restricted": 3,
+    "temporary": 7
   },
   "repaired": [],
   "unresolved": [
@@ -204,6 +205,10 @@
       "url": "https://file.ipaomtk.com/case-chase-clicker-csgo-skins/Case-Chase-Clicker-IPAOMTK.COM.ipa"
     },
     {
+      "name": "Dragon Fever TD",
+      "url": "https://file.ipaomtk.com/dragon-fever-td/Dragon-Fever-TD-IPAOMTK.COM.ipa"
+    },
+    {
       "name": "YouTube Plus (iOS14+)",
       "url": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0+19.20.2.ipa"
     },
@@ -216,26 +221,26 @@
       "url": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0+21.32.4.ipa"
     }
   ],
-  "date": "2026-12-11T08:01:37.645930+00:00",
-  "inputApps": 4976,
-  "outputApps": 4978,
-  "preservedApps": 52,
+  "date": "2026-12-11T13:22:24.823692+00:00",
+  "inputApps": 4979,
+  "outputApps": 4980,
+  "preservedApps": 48,
   "recoveredPublishedSource": false,
   "removedApps": 111,
   "catalogPolicy": {
     "removedApps": 111,
-    "removedVersions": 9
+    "removedVersions": 8
   },
   "upstream": {
     "sources": [
       {
         "source": "https://repository.apptesters.org",
-        "apps": 10772,
+        "apps": 10775,
         "error": null
       },
       {
         "source": "https://ipa.cypwn.xyz/cypwn.json",
-        "apps": 210,
+        "apps": 209,
         "error": null
       },
       {
@@ -285,8 +290,8 @@
       },
       {
         "source": "https://source.ryuksign.com/",
-        "apps": 9,
-        "error": null
+        "apps": 0,
+        "error": "<urlopen error timed out>"
       },
       {
         "source": "https://pokemmo.eu/altstore/",
@@ -389,8 +394,8 @@
         "error": null
       }
     ],
-    "inputRecords": 25437,
-    "outputApps": 5815,
+    "inputRecords": 25440,
+    "outputApps": 5797,
     "rejectedRecords": 209
   },
   "deduplication": {
@@ -696,7 +701,7 @@
     }
   },
   "blockedFamilies": {
-    "removedApps": 36,
+    "removedApps": 12,
     "strippedCredits": 0
   },
   "catalogLimit": {
