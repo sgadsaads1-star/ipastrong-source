@@ -2133,6 +2133,118 @@
       "keys": [
         "7ae5700f31b881d3"
       ]
+    },
+    {
+      "urls": [
+        "https://ts.buzzheavier.com/d/60qtk6dvt5p1?v=ftS0bHL2Jp_1kenZdWqHL5fBj5xUwgQ4SgPm7tkclNCgGZ8Y2OeYsE9d6EgLeinv-V8Ow5uXdoiSt2wEXubJOZdxHPcFDE0Z1Bqs71MQxSCY8b_-aOq4B-Sace3H-1hoijQ-MctuQK1odvmCMMjpVMXAtidrUpaRtj8"
+      ],
+      "patch": {
+        "bundleIdentifier": "org.nxnative.010099a00bc1e000",
+        "developerName": "IPA Strong",
+        "version": "1.0.2",
+        "versionDate": "2026-12-11T22:23:57.206643+00:00",
+        "downloadURL": "https://ts.buzzheavier.com/d/60qtk6dvt5p1?v=ftS0bHL2Jp_1kenZdWqHL5fBj5xUwgQ4SgPm7tkclNCgGZ8Y2OeYsE9d6EgLeinv-V8Ow5uXdoiSt2wEXubJOZdxHPcFDE0Z1Bqs71MQxSCY8b_-aOq4B-Sace3H-1hoijQ-MctuQK1odvmCMMjpVMXAtidrUpaRtj8",
+        "size": 10354115795,
+        "versions": [
+          {
+            "version": "1.0.2",
+            "date": "2026-12-11T22:23:57.206643+00:00",
+            "downloadURL": "https://ts.buzzheavier.com/d/60qtk6dvt5p1?v=ftS0bHL2Jp_1kenZdWqHL5fBj5xUwgQ4SgPm7tkclNCgGZ8Y2OeYsE9d6EgLeinv-V8Ow5uXdoiSt2wEXubJOZdxHPcFDE0Z1Bqs71MQxSCY8b_-aOq4B-Sace3H-1hoijQ-MctuQK1odvmCMMjpVMXAtidrUpaRtj8",
+            "size": 10354115795,
+            "sha256": "6fff1920a16d913e46a0d2c4a5b48d3e788264fa6ab1e0548da865fe9c3e34d6",
+            "buildVersion": "1.0.2",
+            "minOSVersion": "26.0"
+          }
+        ],
+        "sha256": "6fff1920a16d913e46a0d2c4a5b48d3e788264fa6ab1e0548da865fe9c3e34d6",
+        "minOSVersion": "26.0",
+        "name": "resident evil 4 classic",
+        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/c8/c9/24c8c984-811f-2806-f307-1535d0fe84c8/AppIcon-1x_U007epad-0-11-0-85-220-0.png/512x512bb.jpg",
+        "localizedDescription": "لعبة رعب وبقاء وأكشن من منظور الشخص الثالث، تلعب فيها بشخصية العميل \"ليون كينيدي\" في مهمة لإنقاذ ابنة الرئيس الأمريكي من طائفة غامضة في قرية إسبانية معزولة.",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "screenshotURLs": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/a4/ca/9e/a4ca9ec2-8d23-8ced-14d4-dd8fa03e2ecc/8964ae53-8369-4b03-922c-7229288b2144_01_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/0c/b4/3e/0cb43e22-134f-4950-b6ba-f2dffebb480d/7507c173-fe5e-416e-88e0-3091ce45f793_02_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/71/69/20/71692013-0b37-a744-cdbf-a7a04d773088/d523d64c-2770-41ed-b98b-e95fca79ff6b_03_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/21/9b/0f/219b0f3b-2cc8-a3ff-d30a-3839df3fbcd3/8f9f3791-42cf-4e36-8005-e61a3b9a81ab_04_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/38/5b/f9/385bf959-9837-ae07-8968-1a7be7ab2e41/f9f9999d-fe80-4ff9-830b-ee1a9b11b01e_05_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/11/6a/ba/116aba20-038a-ecb2-43fc-b22492ad3743/ed5df9cf-8c6f-47a4-8878-e1151ad25b08_06_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/9c/85/18/9c851874-ac81-b3ce-1638-776eff651d9e/b7fe0af1-6cbf-4d43-903f-dacf1a983615_07_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/b2/0d/e5/b20de548-7d16-67f2-869d-d000393fef4c/a5c418ee-37eb-494e-ac31-003bf05486fe_08_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/8e/41/a4/8e41a41c-b4e0-1490-9e98-1f9692db7129/af49f157-971c-47b4-893e-74f582ca8e0e_09_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/14/b8/75/14b875b6-d563-71c1-9893-79796263ea1f/b8f1b16a-7219-4f26-a923-c7b940dcb007_iPhone55_10.PNG/406x228bb.png"
+        ],
+        "screenshots": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/a4/ca/9e/a4ca9ec2-8d23-8ced-14d4-dd8fa03e2ecc/8964ae53-8369-4b03-922c-7229288b2144_01_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/0c/b4/3e/0cb43e22-134f-4950-b6ba-f2dffebb480d/7507c173-fe5e-416e-88e0-3091ce45f793_02_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/71/69/20/71692013-0b37-a744-cdbf-a7a04d773088/d523d64c-2770-41ed-b98b-e95fca79ff6b_03_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/21/9b/0f/219b0f3b-2cc8-a3ff-d30a-3839df3fbcd3/8f9f3791-42cf-4e36-8005-e61a3b9a81ab_04_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/38/5b/f9/385bf959-9837-ae07-8968-1a7be7ab2e41/f9f9999d-fe80-4ff9-830b-ee1a9b11b01e_05_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/11/6a/ba/116aba20-038a-ecb2-43fc-b22492ad3743/ed5df9cf-8c6f-47a4-8878-e1151ad25b08_06_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/9c/85/18/9c851874-ac81-b3ce-1638-776eff651d9e/b7fe0af1-6cbf-4d43-903f-dacf1a983615_07_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/b2/0d/e5/b20de548-7d16-67f2-869d-d000393fef4c/a5c418ee-37eb-494e-ac31-003bf05486fe_08_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/8e/41/a4/8e41a41c-b4e0-1490-9e98-1f9692db7129/af49f157-971c-47b4-893e-74f582ca8e0e_09_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/14/b8/75/14b875b6-d563-71c1-9893-79796263ea1f/b8f1b16a-7219-4f26-a923-c7b940dcb007_iPhone55_10.PNG/406x228bb.png"
+        ],
+        "category": "games",
+        "_category": "Games"
+      },
+      "seed": {
+        "bundleIdentifier": "org.nxnative.010099a00bc1e000",
+        "developerName": "IPA Strong",
+        "version": "1.0.2",
+        "versionDate": "2026-12-11T22:23:57.206643+00:00",
+        "downloadURL": "https://ts.buzzheavier.com/d/60qtk6dvt5p1?v=ftS0bHL2Jp_1kenZdWqHL5fBj5xUwgQ4SgPm7tkclNCgGZ8Y2OeYsE9d6EgLeinv-V8Ow5uXdoiSt2wEXubJOZdxHPcFDE0Z1Bqs71MQxSCY8b_-aOq4B-Sace3H-1hoijQ-MctuQK1odvmCMMjpVMXAtidrUpaRtj8",
+        "size": 10354115795,
+        "versions": [
+          {
+            "version": "1.0.2",
+            "date": "2026-12-11T22:23:57.206643+00:00",
+            "downloadURL": "https://ts.buzzheavier.com/d/60qtk6dvt5p1?v=ftS0bHL2Jp_1kenZdWqHL5fBj5xUwgQ4SgPm7tkclNCgGZ8Y2OeYsE9d6EgLeinv-V8Ow5uXdoiSt2wEXubJOZdxHPcFDE0Z1Bqs71MQxSCY8b_-aOq4B-Sace3H-1hoijQ-MctuQK1odvmCMMjpVMXAtidrUpaRtj8",
+            "size": 10354115795,
+            "sha256": "6fff1920a16d913e46a0d2c4a5b48d3e788264fa6ab1e0548da865fe9c3e34d6",
+            "buildVersion": "1.0.2",
+            "minOSVersion": "26.0"
+          }
+        ],
+        "sha256": "6fff1920a16d913e46a0d2c4a5b48d3e788264fa6ab1e0548da865fe9c3e34d6",
+        "minOSVersion": "26.0",
+        "name": "resident evil 4 classic",
+        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/c8/c9/24c8c984-811f-2806-f307-1535d0fe84c8/AppIcon-1x_U007epad-0-11-0-85-220-0.png/512x512bb.jpg",
+        "localizedDescription": "لعبة رعب وبقاء وأكشن من منظور الشخص الثالث، تلعب فيها بشخصية العميل \"ليون كينيدي\" في مهمة لإنقاذ ابنة الرئيس الأمريكي من طائفة غامضة في قرية إسبانية معزولة.",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "screenshotURLs": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/a4/ca/9e/a4ca9ec2-8d23-8ced-14d4-dd8fa03e2ecc/8964ae53-8369-4b03-922c-7229288b2144_01_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/0c/b4/3e/0cb43e22-134f-4950-b6ba-f2dffebb480d/7507c173-fe5e-416e-88e0-3091ce45f793_02_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/71/69/20/71692013-0b37-a744-cdbf-a7a04d773088/d523d64c-2770-41ed-b98b-e95fca79ff6b_03_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/21/9b/0f/219b0f3b-2cc8-a3ff-d30a-3839df3fbcd3/8f9f3791-42cf-4e36-8005-e61a3b9a81ab_04_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/38/5b/f9/385bf959-9837-ae07-8968-1a7be7ab2e41/f9f9999d-fe80-4ff9-830b-ee1a9b11b01e_05_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/11/6a/ba/116aba20-038a-ecb2-43fc-b22492ad3743/ed5df9cf-8c6f-47a4-8878-e1151ad25b08_06_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/9c/85/18/9c851874-ac81-b3ce-1638-776eff651d9e/b7fe0af1-6cbf-4d43-903f-dacf1a983615_07_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/b2/0d/e5/b20de548-7d16-67f2-869d-d000393fef4c/a5c418ee-37eb-494e-ac31-003bf05486fe_08_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/8e/41/a4/8e41a41c-b4e0-1490-9e98-1f9692db7129/af49f157-971c-47b4-893e-74f582ca8e0e_09_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/14/b8/75/14b875b6-d563-71c1-9893-79796263ea1f/b8f1b16a-7219-4f26-a923-c7b940dcb007_iPhone55_10.PNG/406x228bb.png"
+        ],
+        "screenshots": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/a4/ca/9e/a4ca9ec2-8d23-8ced-14d4-dd8fa03e2ecc/8964ae53-8369-4b03-922c-7229288b2144_01_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/0c/b4/3e/0cb43e22-134f-4950-b6ba-f2dffebb480d/7507c173-fe5e-416e-88e0-3091ce45f793_02_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/71/69/20/71692013-0b37-a744-cdbf-a7a04d773088/d523d64c-2770-41ed-b98b-e95fca79ff6b_03_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/21/9b/0f/219b0f3b-2cc8-a3ff-d30a-3839df3fbcd3/8f9f3791-42cf-4e36-8005-e61a3b9a81ab_04_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/38/5b/f9/385bf959-9837-ae07-8968-1a7be7ab2e41/f9f9999d-fe80-4ff9-830b-ee1a9b11b01e_05_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/11/6a/ba/116aba20-038a-ecb2-43fc-b22492ad3743/ed5df9cf-8c6f-47a4-8878-e1151ad25b08_06_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/9c/85/18/9c851874-ac81-b3ce-1638-776eff651d9e/b7fe0af1-6cbf-4d43-903f-dacf1a983615_07_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/b2/0d/e5/b20de548-7d16-67f2-869d-d000393fef4c/a5c418ee-37eb-494e-ac31-003bf05486fe_08_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/8e/41/a4/8e41a41c-b4e0-1490-9e98-1f9692db7129/af49f157-971c-47b4-893e-74f582ca8e0e_09_iPhone_2208x1242_EN.png/406x228bb.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/14/b8/75/14b875b6-d563-71c1-9893-79796263ea1f/b8f1b16a-7219-4f26-a923-c7b940dcb007_iPhone55_10.PNG/406x228bb.png"
+        ],
+        "category": "games",
+        "_category": "Games"
+      },
+      "keys": [
+        "47e685d5ed7a3301"
+      ]
     }
   ]
 }
