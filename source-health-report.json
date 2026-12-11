@@ -1,9 +1,8 @@
 {
   "checked": 400,
   "outcomes": {
-    "ok": 394,
-    "missing": 5,
-    "temporary": 1
+    "ok": 399,
+    "missing": 1
   },
   "repaired": [],
   "unresolved": [
@@ -232,14 +231,14 @@
       "url": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0+21.32.4.ipa"
     }
   ],
-  "date": "2026-12-11T13:45:07.160431+00:00",
-  "inputApps": 4980,
-  "outputApps": 6747,
-  "preservedApps": 48,
+  "date": "2026-12-11T13:51:36.972266+00:00",
+  "inputApps": 6747,
+  "outputApps": 6767,
+  "preservedApps": 53,
   "recoveredPublishedSource": false,
-  "removedApps": 111,
+  "removedApps": 114,
   "catalogPolicy": {
-    "removedApps": 111,
+    "removedApps": 114,
     "removedVersions": 8
   },
   "upstream": {
@@ -291,8 +290,8 @@
       },
       {
         "source": "https://ipa.thuthuatjb.com/repo",
-        "apps": 0,
-        "error": "<urlopen error timed out>"
+        "apps": 10495,
+        "error": null
       },
       {
         "source": "https://repo.ethsign.fyi",
@@ -301,12 +300,42 @@
       },
       {
         "source": "https://source.ryuksign.com/",
-        "apps": 0,
-        "error": "<urlopen error timed out>"
+        "apps": 9,
+        "error": null
       },
       {
         "source": "https://ikiraplus.pages.dev/IPA-AR.json",
         "apps": 2249,
+        "error": null
+      },
+      {
+        "source": "https://community-apps.sidestore.io/sidecommunity.json",
+        "apps": 23,
+        "error": null
+      },
+      {
+        "source": "https://altstore.oatmealdome.me/",
+        "apps": 2,
+        "error": null
+      },
+      {
+        "source": "https://raw.githubusercontent.com/Aidoku/Aidoku/altstore/apps.json",
+        "apps": 1,
+        "error": null
+      },
+      {
+        "source": "https://flyinghead.github.io/flycast-builds/altstore.json",
+        "apps": 0,
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "source": "https://alt.crystall1ne.dev/",
+        "apps": 2,
+        "error": null
+      },
+      {
+        "source": "https://stikdebug.xyz/index.json",
+        "apps": 1,
         "error": null
       },
       {
@@ -410,9 +439,9 @@
         "error": null
       }
     ],
-    "inputRecords": 17365,
-    "outputApps": 6862,
-    "rejectedRecords": 193
+    "inputRecords": 27717,
+    "outputApps": 7606,
+    "rejectedRecords": 211
   },
   "deduplication": {
     "removedApps": 42,
@@ -713,11 +742,11 @@
       }
     ],
     "mirrors": {
-      "removedMirrors": 2
+      "removedMirrors": 701
     }
   },
   "blockedFamilies": {
-    "removedApps": 12,
+    "removedApps": 39,
     "strippedCredits": 0
   },
   "catalogLimit": {
