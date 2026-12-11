@@ -2783,6 +2783,66 @@
       "keys": [
         "193fcecb31242632"
       ]
+    },
+    {
+      "urls": [
+        "https://ts.buzzheavier.com/d/ng6m1ihow22e?v=y7ISiD8UX4v-QvvKVLRxK0VkmpNLMqHWTgZbRNGsEX8UVx9D2mX8kj5kS1-EmJ2nm9YoZPyU32757o11R3hysEh4_sH_mlZo-q0vqH7oJNkOXWMKTmke1S0SbQbvDtuvZatNFP0DmBsl3MbJNXSo2S9XLrMFzjJDGsLxReTJTgMlNgOfeqd2tKHan9iPUbA5YcC9B-XsSZ2bjIcZw9d1XxF1hmQdKT5QzS7sIVICcQ"
+      ],
+      "patch": {
+        "bundleIdentifier": "org.nxnative.0100ad80208a8000",
+        "developerName": "IPA Strong",
+        "version": "2.01",
+        "versionDate": "2026-12-11T22:46:38.546787+00:00",
+        "downloadURL": "https://ts.buzzheavier.com/d/ng6m1ihow22e?v=y7ISiD8UX4v-QvvKVLRxK0VkmpNLMqHWTgZbRNGsEX8UVx9D2mX8kj5kS1-EmJ2nm9YoZPyU32757o11R3hysEh4_sH_mlZo-q0vqH7oJNkOXWMKTmke1S0SbQbvDtuvZatNFP0DmBsl3MbJNXSo2S9XLrMFzjJDGsLxReTJTgMlNgOfeqd2tKHan9iPUbA5YcC9B-XsSZ2bjIcZw9d1XxF1hmQdKT5QzS7sIVICcQ",
+        "size": 17672824483,
+        "versions": [
+          {
+            "version": "2.01",
+            "date": "2026-12-11T22:46:38.546787+00:00",
+            "downloadURL": "https://ts.buzzheavier.com/d/ng6m1ihow22e?v=y7ISiD8UX4v-QvvKVLRxK0VkmpNLMqHWTgZbRNGsEX8UVx9D2mX8kj5kS1-EmJ2nm9YoZPyU32757o11R3hysEh4_sH_mlZo-q0vqH7oJNkOXWMKTmke1S0SbQbvDtuvZatNFP0DmBsl3MbJNXSo2S9XLrMFzjJDGsLxReTJTgMlNgOfeqd2tKHan9iPUbA5YcC9B-XsSZ2bjIcZw9d1XxF1hmQdKT5QzS7sIVICcQ",
+            "size": 17672824483,
+            "sha256": "aaa97f3b44d742b8f3a7f5b7e2522186c5a7065aca909e6fdd3fa7eb8ecd5e23",
+            "buildVersion": "2.01",
+            "minOSVersion": "26.0"
+          }
+        ],
+        "sha256": "aaa97f3b44d742b8f3a7f5b7e2522186c5a7065aca909e6fdd3fa7eb8ecd5e23",
+        "minOSVersion": "26.0",
+        "name": "Demon Slayer: The Hinokami Chronicles",
+        "iconURL": "",
+        "localizedDescription": "لعبة أكشن وقتال مقتبسة من أنمي قاتل الشياطين، تعيش بيها قصة تانجيرو كامادو من بداية تدريبه لحد معاركه ويا الشياطين.\nبيها وضع قصة ومعارك ثنائية بشخصيات الأنمي، وكل شخصية إلها تقنيات تنفّس خاصة بيها.",
+        "_sourceURL": "local",
+        "_addedFromLink": true
+      },
+      "seed": {
+        "bundleIdentifier": "org.nxnative.0100ad80208a8000",
+        "developerName": "IPA Strong",
+        "version": "2.01",
+        "versionDate": "2026-12-11T22:46:38.546787+00:00",
+        "downloadURL": "https://ts.buzzheavier.com/d/ng6m1ihow22e?v=y7ISiD8UX4v-QvvKVLRxK0VkmpNLMqHWTgZbRNGsEX8UVx9D2mX8kj5kS1-EmJ2nm9YoZPyU32757o11R3hysEh4_sH_mlZo-q0vqH7oJNkOXWMKTmke1S0SbQbvDtuvZatNFP0DmBsl3MbJNXSo2S9XLrMFzjJDGsLxReTJTgMlNgOfeqd2tKHan9iPUbA5YcC9B-XsSZ2bjIcZw9d1XxF1hmQdKT5QzS7sIVICcQ",
+        "size": 17672824483,
+        "versions": [
+          {
+            "version": "2.01",
+            "date": "2026-12-11T22:46:38.546787+00:00",
+            "downloadURL": "https://ts.buzzheavier.com/d/ng6m1ihow22e?v=y7ISiD8UX4v-QvvKVLRxK0VkmpNLMqHWTgZbRNGsEX8UVx9D2mX8kj5kS1-EmJ2nm9YoZPyU32757o11R3hysEh4_sH_mlZo-q0vqH7oJNkOXWMKTmke1S0SbQbvDtuvZatNFP0DmBsl3MbJNXSo2S9XLrMFzjJDGsLxReTJTgMlNgOfeqd2tKHan9iPUbA5YcC9B-XsSZ2bjIcZw9d1XxF1hmQdKT5QzS7sIVICcQ",
+            "size": 17672824483,
+            "sha256": "aaa97f3b44d742b8f3a7f5b7e2522186c5a7065aca909e6fdd3fa7eb8ecd5e23",
+            "buildVersion": "2.01",
+            "minOSVersion": "26.0"
+          }
+        ],
+        "sha256": "aaa97f3b44d742b8f3a7f5b7e2522186c5a7065aca909e6fdd3fa7eb8ecd5e23",
+        "minOSVersion": "26.0",
+        "name": "Demon Slayer: The Hinokami Chronicles",
+        "iconURL": "",
+        "localizedDescription": "لعبة أكشن وقتال مقتبسة من أنمي قاتل الشياطين، تعيش بيها قصة تانجيرو كامادو من بداية تدريبه لحد معاركه ويا الشياطين.\nبيها وضع قصة ومعارك ثنائية بشخصيات الأنمي، وكل شخصية إلها تقنيات تنفّس خاصة بيها.",
+        "_sourceURL": "local",
+        "_addedFromLink": true
+      },
+      "keys": [
+        "c91e97ba1d16ce5f"
+      ]
     }
   ]
 }
