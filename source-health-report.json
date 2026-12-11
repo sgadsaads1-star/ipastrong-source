@@ -1,8 +1,8 @@
 {
   "checked": 400,
   "outcomes": {
-    "ok": 398,
-    "missing": 2
+    "ok": 397,
+    "missing": 3
   },
   "repaired": [],
   "unresolved": [
@@ -231,9 +231,9 @@
       "url": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0+21.32.4.ipa"
     }
   ],
-  "date": "2026-12-11T19:40:30.148735+00:00",
-  "inputApps": 6767,
-  "outputApps": 6783,
+  "date": "2026-12-11T22:36:56.107173+00:00",
+  "inputApps": 6783,
+  "outputApps": 6792,
   "preservedApps": 53,
   "recoveredPublishedSource": false,
   "removedApps": 114,
@@ -245,7 +245,7 @@
     "sources": [
       {
         "source": "https://repository.apptesters.org",
-        "apps": 10785,
+        "apps": 10786,
         "error": null
       },
       {
@@ -434,7 +434,7 @@
         "error": null
       }
     ],
-    "inputRecords": 27739,
+    "inputRecords": 27740,
     "outputApps": 7617,
     "rejectedRecords": 211
   },
