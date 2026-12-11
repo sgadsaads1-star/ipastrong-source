@@ -1,9 +1,8 @@
 {
   "checked": 400,
   "outcomes": {
-    "ok": 395,
-    "missing": 4,
-    "temporary": 1
+    "ok": 398,
+    "missing": 2
   },
   "repaired": [],
   "unresolved": [
@@ -232,9 +231,9 @@
       "url": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0+21.32.4.ipa"
     }
   ],
-  "date": "2026-12-11T13:54:57.554644+00:00",
+  "date": "2026-12-11T19:40:30.148735+00:00",
   "inputApps": 6767,
-  "outputApps": 6767,
+  "outputApps": 6783,
   "preservedApps": 53,
   "recoveredPublishedSource": false,
   "removedApps": 114,
@@ -246,12 +245,12 @@
     "sources": [
       {
         "source": "https://repository.apptesters.org",
-        "apps": 10775,
+        "apps": 10785,
         "error": null
       },
       {
         "source": "https://ipa.cypwn.xyz/cypwn.json",
-        "apps": 209,
+        "apps": 210,
         "error": null
       },
       {
@@ -306,7 +305,7 @@
       },
       {
         "source": "https://ikiraplus.pages.dev/IPA-AR.json",
-        "apps": 2249,
+        "apps": 2260,
         "error": null
       },
       {
@@ -435,8 +434,8 @@
         "error": null
       }
     ],
-    "inputRecords": 27717,
-    "outputApps": 7606,
+    "inputRecords": 27739,
+    "outputApps": 7617,
     "rejectedRecords": 211
   },
   "deduplication": {
@@ -738,7 +737,7 @@
       }
     ],
     "mirrors": {
-      "removedMirrors": 701
+      "removedMirrors": 696
     }
   },
   "blockedFamilies": {
