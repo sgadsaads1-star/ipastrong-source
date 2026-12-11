@@ -3124,6 +3124,124 @@
       "keys": [
         "a914156a501a264c"
       ]
+    },
+    {
+      "urls": [
+        "https://dl.ikiraplus.workers.dev/dl/cinemana-v2.4.1.0-new"
+      ],
+      "patch": {
+        "name": "سينمانا العادية",
+        "localizedDescription": "نسخة سينمانا العادية (4.1): تطبيق لمشاهدة الأفلام والمسلسلات والأنمي العربية والأجنبية، مترجمة وبجودة عالية.\nواجهة بسيطة وسريعة، بدون إضافات أو تغييرات بالشكل.",
+        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/owner-ee8349983c5b4657026d3d7d.jpg",
+        "category": "entertainment"
+      },
+      "seed": {
+        "id": "APP-3523777789",
+        "name": "سينمانا",
+        "bundleIdentifier": "com.kira.cinemanaa.fixed",
+        "developerName": "IPA Strong",
+        "iconURL": "https://raw.githubusercontent.com/ikiraplus/ipastore/main/images/app-1773226791309.png",
+        "localizedDescription": "سينمانا",
+        "category": "entertainment",
+        "versions": [
+          {
+            "version": "4.1.0",
+            "date": "2026-09-02",
+            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/cinemana-v2.4.1.0-new",
+            "size": 46253755
+          }
+        ],
+        "version": "4.1.0",
+        "versionDate": "2026-09-02",
+        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/cinemana-v2.4.1.0-new",
+        "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/cinemana-v2.4.1.0-new",
+        "size": 46253755,
+        "addedAt": "2026-08-22",
+        "updatedAt": "2026-09-02",
+        "_needsDescription": true,
+        "_category": "Other"
+      },
+      "keys": [
+        "e42e76f2d18d2c4f",
+        "4638e6bbb3fe5055"
+      ]
+    },
+    {
+      "urls": [
+        "https://dl.ikiraplus.workers.dev/dl/cinemana-x"
+      ],
+      "patch": {
+        "localizedDescription": "نسخة سينمانا (4.1) معدّلة حتى تشتغل على كل الشبكات، مو بس شبكة الاشتراك.\nتشوف بيها الأفلام والمسلسلات والأنمي العربية والأجنبية مترجمة وبجودة عالية.",
+        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/owner-ee8349983c5b4657026d3d7d.jpg",
+        "category": "entertainment"
+      },
+      "seed": {
+        "id": "APP-9671115866",
+        "name": "سينمانا X لكل الشبكات",
+        "bundleIdentifier": "com.kira.cinemanaa.x",
+        "developerName": "IPA Strong",
+        "iconURL": "https://play-lh.googleusercontent.com/gADral9GuTv1-ue5EQbifq2mX0vkBamrT83iaL88PfAP_IuWAXWt-fumX4iJ5QQdL7atuXTewdpyb0vDBxg6cA",
+        "localizedDescription": "سينمانا X لكل الشبكات",
+        "category": "entertainment",
+        "versions": [
+          {
+            "version": "4.1.0",
+            "date": "2026-08-24",
+            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/cinemana-x",
+            "size": 46906555
+          }
+        ],
+        "version": "4.1.0",
+        "versionDate": "2026-08-24",
+        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/cinemana-x",
+        "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/cinemana-x",
+        "size": 46906555,
+        "addedAt": "2026-08-22",
+        "updatedAt": "2026-09-02",
+        "_needsDescription": true,
+        "_category": "Other"
+      },
+      "keys": [
+        "b0a521e4e11ffc66"
+      ]
+    },
+    {
+      "urls": [
+        "https://dl.ikiraplus.workers.dev/dl/cinemana-old3.4.2"
+      ],
+      "patch": {
+        "localizedDescription": "نسخة سينمانا القديمة (3.4.2)، مناسبة للأجهزة والأنظمة القديمة.\nتدعم تسجيل الدخول وتحميل الأفلام والحلقات حتى تشوفها بدون إنترنت.",
+        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/owner-ee8349983c5b4657026d3d7d.jpg",
+        "category": "entertainment"
+      },
+      "seed": {
+        "id": "APP-4612514198",
+        "name": "سينمانا القديمة",
+        "bundleIdentifier": "com.ikiraplus.cinemana",
+        "developerName": "IPA Strong",
+        "iconURL": "https://raw.githubusercontent.com/ikiraplus/ipastore/main/images/app-1778255829394.png",
+        "localizedDescription": "يدعم التحميل ويدعم تسجيل الدخول",
+        "category": "entertainment",
+        "versions": [
+          {
+            "version": "3.4.2",
+            "date": "2026-08-24",
+            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/cinemana-old3.4.2",
+            "size": 38461664
+          }
+        ],
+        "version": "3.4.2",
+        "versionDate": "2026-08-24",
+        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/cinemana-old3.4.2",
+        "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/cinemana-old3.4.2",
+        "size": 38461664,
+        "addedAt": "2026-08-22",
+        "updatedAt": "2026-09-02",
+        "_category": "Other"
+      },
+      "keys": [
+        "0494541453ccc325"
+      ]
     }
   ]
 }
