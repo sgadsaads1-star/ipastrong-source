@@ -19,7 +19,7 @@ FOREIGN = (
     r'karbin[- ]?store|neoncat[- ]og(?: ipa library)?|cypwn(?: ipa library)?|binnichtaktiv\'?s? ?ipa library|'
     r'ipa ?vault|owo source|ios tutorials \+ app cracks|iapps(?:bestlibrary)?|crack ?hub|cannon cracker|supercrack(?: inc\.)?|'
     r'apptesters(?: ipa repo)?|appdb|ipalibrary(?:\.me)?|ipawind|fayezupdates|sultan mods|hertzsign(?: ipa library)?|'
-    r'trollstore appsupdates|zxcvbn[\'’]s tweaked ipas|karastore|esign\.yyyue\.xyz|sidelix|ikiraplus|ispot|ballermc|ipaspot|'
+    r'trollstore appsupdates|zxcvbn[\'’]s tweaked ipas|karastore|esign\.yyyue\.xyz|sidelix|ikiraplus|i?kira ?plus|كيرا ?بلس|ispot|ballermc|ipaspot|'
     r'ryuksign|kamohacks|rifty\'?s? ?(?:ipa ?library|repo)?|fastsign|certfish|cert\.fish|swaggyp36000 ipa library|'
     r'driftywinds\' altstore repo|ios_trollstore|dpixel|meemnon|ed0\.ipa|blatant|arianaminajj|'
     r'manpreet singh(?: @thisismanpreee?ts)?|lãng khách(?:🇻🇳)?|abodsyripa|dvntms?|تطبيقات ipa 🌙'

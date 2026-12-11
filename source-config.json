@@ -13,7 +13,8 @@
     "https://alts.lao.sb/source.json",
     "https://ipa.thuthuatjb.com/repo",
     "https://repo.ethsign.fyi",
-    "https://source.ryuksign.com/"
+    "https://source.ryuksign.com/",
+    "https://ikiraplus.pages.dev/IPA-AR.json"
   ],
   "blockedHosts": [
     "fastsign.dev",
@@ -55,9 +56,7 @@
     "PropCashapp",
     "Cash App - AlpineV5Trial (Hacked)"
   ],
-  "siteOnlySources": [
-    "https://ikiraplus.pages.dev/IPA-AR.json"
-  ],
+  "siteOnlySources": [],
   "officialOnly": {
     "ryukgram": "source.ryuksign.com"
   }
