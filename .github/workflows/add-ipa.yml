@@ -30,7 +30,7 @@ concurrency:
 jobs:
   add:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with:
@@ -43,6 +43,14 @@ jobs:
 
       - name: Test the tool
         run: python3 -m unittest test_add_ipa test_manage_catalog -v
+
+      # Big IPAs (up to 15 GB) go to the large /mnt disk instead of the small system disk.
+      - name: Use the large disk for downloads
+        run: |
+          if sudo mkdir -p /mnt/ipa-tmp && sudo chown "$USER" /mnt/ipa-tmp; then
+            echo "TMPDIR=/mnt/ipa-tmp" >> "$GITHUB_ENV"
+          fi
+          df -h / /mnt || true
 
       - name: Add the app and save
         env:
