@@ -1747,6 +1747,94 @@
         "c5097c1174cbfdfc",
         "3646c79c748e2a97"
       ]
+    },
+    {
+      "urls": [
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/stray/Stray.ipa"
+      ],
+      "patch": {
+        "bundleIdentifier": "org.nxnative.010075101ef84000",
+        "developerName": "IPA Strong",
+        "version": "1.6.0",
+        "versionDate": "2026-12-11T12:14:03.921512+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/stray/Stray.ipa",
+        "size": 402838837,
+        "versions": [
+          {
+            "version": "1.6.0",
+            "date": "2026-12-11T12:14:03.921512+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/stray/Stray.ipa",
+            "size": 402838837,
+            "sha256": "146e5ac6dbf04ef5188c23a40d181c4e6c4c4021e3132790ce94fe6ae2494968",
+            "buildVersion": "1.6.0",
+            "minOSVersion": "26.0"
+          }
+        ],
+        "sha256": "146e5ac6dbf04ef5188c23a40d181c4e6c4c4021e3132790ce94fe6ae2494968",
+        "minOSVersion": "26.0",
+        "name": "سترّاي",
+        "iconURL": "",
+        "localizedDescription": "سترّاي — مغامرة ثلاثية الأبعاد تلعب فيها كقط ضائع بمدينة سايبربانك مهجورة مليانة روبوتات. استكشف، تسلّق، وحلّ الألغاز مع رفيقك الدرون B-12 للرجوع للبيت. بورت آيفون — يتطلّب ملفات لعبتك الأصلية.",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "subtitle": "مغامرة قط في مدينة سايبربانك — بورت آيفون",
+        "screenshotURLs": [
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/stray/shots/shot1.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/stray/shots/shot2.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/stray/shots/shot3.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/stray/shots/shot4.jpg"
+        ],
+        "screenshots": [
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/stray/shots/shot1.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/stray/shots/shot2.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/stray/shots/shot3.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/stray/shots/shot4.jpg"
+        ],
+        "category": "games"
+      },
+      "seed": {
+        "bundleIdentifier": "org.nxnative.010075101ef84000",
+        "developerName": "IPA Strong",
+        "version": "1.6.0",
+        "versionDate": "2026-12-11T12:14:03.921512+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/stray/Stray.ipa",
+        "size": 402838837,
+        "versions": [
+          {
+            "version": "1.6.0",
+            "date": "2026-12-11T12:14:03.921512+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/stray/Stray.ipa",
+            "size": 402838837,
+            "sha256": "146e5ac6dbf04ef5188c23a40d181c4e6c4c4021e3132790ce94fe6ae2494968",
+            "buildVersion": "1.6.0",
+            "minOSVersion": "26.0"
+          }
+        ],
+        "sha256": "146e5ac6dbf04ef5188c23a40d181c4e6c4c4021e3132790ce94fe6ae2494968",
+        "minOSVersion": "26.0",
+        "name": "سترّاي",
+        "iconURL": "",
+        "localizedDescription": "سترّاي — مغامرة ثلاثية الأبعاد تلعب فيها كقط ضائع بمدينة سايبربانك مهجورة مليانة روبوتات. استكشف، تسلّق، وحلّ الألغاز مع رفيقك الدرون B-12 للرجوع للبيت. بورت آيفون — يتطلّب ملفات لعبتك الأصلية.",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "subtitle": "مغامرة قط في مدينة سايبربانك — بورت آيفون",
+        "screenshotURLs": [
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/stray/shots/shot1.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/stray/shots/shot2.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/stray/shots/shot3.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/stray/shots/shot4.jpg"
+        ],
+        "screenshots": [
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/stray/shots/shot1.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/stray/shots/shot2.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/stray/shots/shot3.jpg",
+          "https://raw.githubusercontent.com/sgadsaads1-star/ipa-link/claude/dazzling-gauss-sa1su2/stray/shots/shot4.jpg"
+        ],
+        "category": "games"
+      },
+      "keys": [
+        "55181f67f01c1deb"
+      ]
     }
   ]
 }
