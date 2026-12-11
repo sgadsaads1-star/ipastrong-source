@@ -1,32 +1,31 @@
 {
   "checked": 400,
   "outcomes": {
-    "ok": 394,
-    "missing": 5,
-    "temporary": 1
+    "ok": 390,
+    "missing": 10
   },
   "repaired": [],
   "unresolved": [],
-  "date": "2026-12-05T13:07:59.706601+00:00",
+  "date": "2026-12-11T12:19:30.414114+00:00",
   "inputApps": 4935,
-  "outputApps": 4935,
-  "preservedApps": 52,
+  "outputApps": 4966,
+  "preservedApps": 51,
   "recoveredPublishedSource": false,
-  "removedApps": 111,
+  "removedApps": 109,
   "catalogPolicy": {
-    "removedApps": 111,
-    "removedVersions": 10
+    "removedApps": 109,
+    "removedVersions": 8
   },
   "upstream": {
     "sources": [
       {
         "source": "https://repository.apptesters.org",
-        "apps": 10648,
+        "apps": 10775,
         "error": null
       },
       {
         "source": "https://ipa.cypwn.xyz/cypwn.json",
-        "apps": 210,
+        "apps": 209,
         "error": null
       },
       {
@@ -180,9 +179,9 @@
         "error": null
       }
     ],
-    "inputRecords": 25300,
-    "outputApps": 5800,
-    "rejectedRecords": 205
+    "inputRecords": 25426,
+    "outputApps": 5802,
+    "rejectedRecords": 209
   },
   "deduplication": {
     "removedApps": 42,
@@ -483,7 +482,7 @@
       }
     ],
     "mirrors": {
-      "removedMirrors": 732
+      "removedMirrors": 704
     }
   },
   "blockedFamilies": {
