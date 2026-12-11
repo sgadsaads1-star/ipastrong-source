@@ -2029,6 +2029,110 @@
       "keys": [
         "cd1cd66058e6555d"
       ]
+    },
+    {
+      "urls": [
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/clash/Clash.of.Clans.ipa"
+      ],
+      "patch": {
+        "bundleIdentifier": "com.supercell.magic",
+        "developerName": "IPA Strong",
+        "version": "18.600.7",
+        "versionDate": "2026-12-11T20:25:29.533118+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/clash/Clash.of.Clans.ipa",
+        "size": 566510847,
+        "versions": [
+          {
+            "version": "18.600.7",
+            "date": "2026-12-11T20:25:29.533118+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/clash/Clash.of.Clans.ipa",
+            "size": 566510847,
+            "sha256": "4ab10a791d916b59340835bf7ad80408298960c23f78a1da5861933b796127b3",
+            "buildVersion": "18.600.7",
+            "minOSVersion": "10.0"
+          }
+        ],
+        "sha256": "4ab10a791d916b59340835bf7ad80408298960c23f78a1da5861933b796127b3",
+        "minOSVersion": "10.0",
+        "name": "NC v18.600.7",
+        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/5c/ab/fe5cabe9-9f69-edb7-80e2-ac4cac4c969c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+        "localizedDescription": "Clash of Clans    المميزات : ‏• الذهب و الاكسير و المجوهرات غير محدودة . ‏• موارد غير محدودة . ‏• بدون باند . ‏• تطوير غير محدود . ‏• تطوير غير محدود . ‏• سيرفر خاص .  Features: - Unlimited gold, elixir, and gems. - Unlimited resources. - No bans. - Unlimited upgrades. - Unlimited upgrades. - Private serv",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "screenshotURLs": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/72/e5/04/72e504d4-7550-74a7-a493-1e1a05a90e91/COC_enUS_V1_SS1_iOS_6.9_2796x1290.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/eb/93/a2eb93cf-39ec-dc0f-32e4-b4a91971fe6d/COC_enUS_Progression_Update2026V3_SS1_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/41/5a/e5415a53-1236-d21f-e012-3f8138aa666a/COC_enUS_Progression_Update2026V3_SS2_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/08/45/4a084581-0152-c838-69fd-e421626a774f/COC_enUS_Progression_Update2026V3_SS3_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/20/6b/4a206b2d-0d52-f27a-749f-cfc04b627a51/COC_enUS_Progression_Update2026V3_SS4_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/67/d9/ac67d9b1-ba77-9c1f-3964-5839304e58ad/COC_enUS_Progression_Update2026V3_SS6_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/71/23/ea/7123ea8d-3e56-e395-da15-0205a7c099d4/COC_enUS_Progression_Update2026V3_SS5_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d6/3e/37/d63e371d-d2ff-ab05-952b-4cfb4d279212/COC_enUS_Progression_Update2026V3_SS7_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg"
+        ],
+        "screenshots": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/72/e5/04/72e504d4-7550-74a7-a493-1e1a05a90e91/COC_enUS_V1_SS1_iOS_6.9_2796x1290.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/eb/93/a2eb93cf-39ec-dc0f-32e4-b4a91971fe6d/COC_enUS_Progression_Update2026V3_SS1_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/41/5a/e5415a53-1236-d21f-e012-3f8138aa666a/COC_enUS_Progression_Update2026V3_SS2_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/08/45/4a084581-0152-c838-69fd-e421626a774f/COC_enUS_Progression_Update2026V3_SS3_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/20/6b/4a206b2d-0d52-f27a-749f-cfc04b627a51/COC_enUS_Progression_Update2026V3_SS4_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/67/d9/ac67d9b1-ba77-9c1f-3964-5839304e58ad/COC_enUS_Progression_Update2026V3_SS6_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/71/23/ea/7123ea8d-3e56-e395-da15-0205a7c099d4/COC_enUS_Progression_Update2026V3_SS5_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d6/3e/37/d63e371d-d2ff-ab05-952b-4cfb4d279212/COC_enUS_Progression_Update2026V3_SS7_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg"
+        ],
+        "category": "games",
+        "_category": "Games"
+      },
+      "seed": {
+        "bundleIdentifier": "com.supercell.magic",
+        "developerName": "IPA Strong",
+        "version": "18.600.7",
+        "versionDate": "2026-12-11T20:25:29.533118+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/clash/Clash.of.Clans.ipa",
+        "size": 566510847,
+        "versions": [
+          {
+            "version": "18.600.7",
+            "date": "2026-12-11T20:25:29.533118+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/clash/Clash.of.Clans.ipa",
+            "size": 566510847,
+            "sha256": "4ab10a791d916b59340835bf7ad80408298960c23f78a1da5861933b796127b3",
+            "buildVersion": "18.600.7",
+            "minOSVersion": "10.0"
+          }
+        ],
+        "sha256": "4ab10a791d916b59340835bf7ad80408298960c23f78a1da5861933b796127b3",
+        "minOSVersion": "10.0",
+        "name": "NC v18.600.7",
+        "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/5c/ab/fe5cabe9-9f69-edb7-80e2-ac4cac4c969c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+        "localizedDescription": "Clash of Clans    المميزات : ‏• الذهب و الاكسير و المجوهرات غير محدودة . ‏• موارد غير محدودة . ‏• بدون باند . ‏• تطوير غير محدود . ‏• تطوير غير محدود . ‏• سيرفر خاص .  Features: - Unlimited gold, elixir, and gems. - Unlimited resources. - No bans. - Unlimited upgrades. - Unlimited upgrades. - Private serv",
+        "_sourceURL": "local",
+        "_addedFromLink": true,
+        "screenshotURLs": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/72/e5/04/72e504d4-7550-74a7-a493-1e1a05a90e91/COC_enUS_V1_SS1_iOS_6.9_2796x1290.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/eb/93/a2eb93cf-39ec-dc0f-32e4-b4a91971fe6d/COC_enUS_Progression_Update2026V3_SS1_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/41/5a/e5415a53-1236-d21f-e012-3f8138aa666a/COC_enUS_Progression_Update2026V3_SS2_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/08/45/4a084581-0152-c838-69fd-e421626a774f/COC_enUS_Progression_Update2026V3_SS3_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/20/6b/4a206b2d-0d52-f27a-749f-cfc04b627a51/COC_enUS_Progression_Update2026V3_SS4_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/67/d9/ac67d9b1-ba77-9c1f-3964-5839304e58ad/COC_enUS_Progression_Update2026V3_SS6_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/71/23/ea/7123ea8d-3e56-e395-da15-0205a7c099d4/COC_enUS_Progression_Update2026V3_SS5_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d6/3e/37/d63e371d-d2ff-ab05-952b-4cfb4d279212/COC_enUS_Progression_Update2026V3_SS7_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg"
+        ],
+        "screenshots": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/72/e5/04/72e504d4-7550-74a7-a493-1e1a05a90e91/COC_enUS_V1_SS1_iOS_6.9_2796x1290.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/eb/93/a2eb93cf-39ec-dc0f-32e4-b4a91971fe6d/COC_enUS_Progression_Update2026V3_SS1_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/41/5a/e5415a53-1236-d21f-e012-3f8138aa666a/COC_enUS_Progression_Update2026V3_SS2_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/08/45/4a084581-0152-c838-69fd-e421626a774f/COC_enUS_Progression_Update2026V3_SS3_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/20/6b/4a206b2d-0d52-f27a-749f-cfc04b627a51/COC_enUS_Progression_Update2026V3_SS4_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/67/d9/ac67d9b1-ba77-9c1f-3964-5839304e58ad/COC_enUS_Progression_Update2026V3_SS6_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/71/23/ea/7123ea8d-3e56-e395-da15-0205a7c099d4/COC_enUS_Progression_Update2026V3_SS5_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d6/3e/37/d63e371d-d2ff-ab05-952b-4cfb4d279212/COC_enUS_Progression_Update2026V3_SS7_iOS_6.9_2796x1290_Phiture.jpg/320x480bb.jpg"
+        ],
+        "category": "games",
+        "_category": "Games"
+      },
+      "keys": [
+        "7ae5700f31b881d3"
+      ]
     }
   ]
 }
