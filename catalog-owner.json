@@ -2245,6 +2245,66 @@
       "keys": [
         "47e685d5ed7a3301"
       ]
+    },
+    {
+      "urls": [
+        "https://ts.buzzheavier.com/d/6vugas6v3ja3?v=hwLaBqy3iIAWdBBr--C1QAlu02nlFefyTfIEfx1qvwvt586KYda10oPFhujdbnFqzbKPF58Bo9TDb8q7hgRy9OJRJY-YuHPzYsGNUksZhLS1Tzjm-yx-tRGEUUzJ2SC6mfBTmAt52VHCjo4L1GKTZ9mftqMwiENosW5jrZcALoXJAptbX8i3TZm2cwsFtIsWHn2GRXFvxJL5wA"
+      ],
+      "patch": {
+        "bundleIdentifier": "org.nxnative.01007b600d5bc000",
+        "developerName": "IPA Strong",
+        "version": "1.0.1",
+        "versionDate": "2026-12-11T22:28:31.553199+00:00",
+        "downloadURL": "https://ts.buzzheavier.com/d/6vugas6v3ja3?v=hwLaBqy3iIAWdBBr--C1QAlu02nlFefyTfIEfx1qvwvt586KYda10oPFhujdbnFqzbKPF58Bo9TDb8q7hgRy9OJRJY-YuHPzYsGNUksZhLS1Tzjm-yx-tRGEUUzJ2SC6mfBTmAt52VHCjo4L1GKTZ9mftqMwiENosW5jrZcALoXJAptbX8i3TZm2cwsFtIsWHn2GRXFvxJL5wA",
+        "size": 5411053231,
+        "versions": [
+          {
+            "version": "1.0.1",
+            "date": "2026-12-11T22:28:31.553199+00:00",
+            "downloadURL": "https://ts.buzzheavier.com/d/6vugas6v3ja3?v=hwLaBqy3iIAWdBBr--C1QAlu02nlFefyTfIEfx1qvwvt586KYda10oPFhujdbnFqzbKPF58Bo9TDb8q7hgRy9OJRJY-YuHPzYsGNUksZhLS1Tzjm-yx-tRGEUUzJ2SC6mfBTmAt52VHCjo4L1GKTZ9mftqMwiENosW5jrZcALoXJAptbX8i3TZm2cwsFtIsWHn2GRXFvxJL5wA",
+            "size": 5411053231,
+            "sha256": "b581de6e170577b2bfd13ef3a45fce70a3b2448f07fd71b0e66475ef9865e525",
+            "buildVersion": "1.0.1",
+            "minOSVersion": "26.0"
+          }
+        ],
+        "sha256": "b581de6e170577b2bfd13ef3a45fce70a3b2448f07fd71b0e66475ef9865e525",
+        "minOSVersion": "26.0",
+        "name": "Devil May Cry 3 Special Edition",
+        "iconURL": "",
+        "localizedDescription": "لعبة أكشن وقتال سريعة، تلعب بيها بشخصية دانتي بشبابه وهو يصعد برج تيميني-غورا ويقاتل الشياطين وأخوه فيرجل.\nبيها أساليب قتال متعددة وأسلحة تبدّلها وسط المعركة، والنسخة الخاصة تضيف فيرجل كشخصية تكدر تلعب بيها.",
+        "_sourceURL": "local",
+        "_addedFromLink": true
+      },
+      "seed": {
+        "bundleIdentifier": "org.nxnative.01007b600d5bc000",
+        "developerName": "IPA Strong",
+        "version": "1.0.1",
+        "versionDate": "2026-12-11T22:28:31.553199+00:00",
+        "downloadURL": "https://ts.buzzheavier.com/d/6vugas6v3ja3?v=hwLaBqy3iIAWdBBr--C1QAlu02nlFefyTfIEfx1qvwvt586KYda10oPFhujdbnFqzbKPF58Bo9TDb8q7hgRy9OJRJY-YuHPzYsGNUksZhLS1Tzjm-yx-tRGEUUzJ2SC6mfBTmAt52VHCjo4L1GKTZ9mftqMwiENosW5jrZcALoXJAptbX8i3TZm2cwsFtIsWHn2GRXFvxJL5wA",
+        "size": 5411053231,
+        "versions": [
+          {
+            "version": "1.0.1",
+            "date": "2026-12-11T22:28:31.553199+00:00",
+            "downloadURL": "https://ts.buzzheavier.com/d/6vugas6v3ja3?v=hwLaBqy3iIAWdBBr--C1QAlu02nlFefyTfIEfx1qvwvt586KYda10oPFhujdbnFqzbKPF58Bo9TDb8q7hgRy9OJRJY-YuHPzYsGNUksZhLS1Tzjm-yx-tRGEUUzJ2SC6mfBTmAt52VHCjo4L1GKTZ9mftqMwiENosW5jrZcALoXJAptbX8i3TZm2cwsFtIsWHn2GRXFvxJL5wA",
+            "size": 5411053231,
+            "sha256": "b581de6e170577b2bfd13ef3a45fce70a3b2448f07fd71b0e66475ef9865e525",
+            "buildVersion": "1.0.1",
+            "minOSVersion": "26.0"
+          }
+        ],
+        "sha256": "b581de6e170577b2bfd13ef3a45fce70a3b2448f07fd71b0e66475ef9865e525",
+        "minOSVersion": "26.0",
+        "name": "Devil May Cry 3 Special Edition",
+        "iconURL": "",
+        "localizedDescription": "لعبة أكشن وقتال سريعة، تلعب بيها بشخصية دانتي بشبابه وهو يصعد برج تيميني-غورا ويقاتل الشياطين وأخوه فيرجل.\nبيها أساليب قتال متعددة وأسلحة تبدّلها وسط المعركة، والنسخة الخاصة تضيف فيرجل كشخصية تكدر تلعب بيها.",
+        "_sourceURL": "local",
+        "_addedFromLink": true
+      },
+      "keys": [
+        "f7cacc9624fa3961"
+      ]
     }
   ]
 }
