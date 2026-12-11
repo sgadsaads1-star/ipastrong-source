@@ -17,7 +17,7 @@ import urllib.request
 import zipfile
 from datetime import datetime, timezone
 
-MAX_BYTES = 5 * 1024**3
+MAX_BYTES = 20 * 1024**3
 
 def check_url(url):
     p = urllib.parse.urlsplit(url)
@@ -30,15 +30,18 @@ def check_url(url):
 
 def download(url, destination):
     check_url(url)
-    deadline = time.monotonic() + 1200
+    deadline = time.monotonic() + 2700
     total = 0
     digest = hashlib.sha256()
     req = urllib.request.Request(url, headers={'User-Agent':'IPA-Strong-Importer/1.0'})
     with urllib.request.urlopen(req, timeout=40) as response, open(destination,'wb') as output:
         length = response.headers.get('Content-Length','')
-        if length.isdigit() and int(length) > MAX_BYTES: raise ValueError('IPA exceeds 5 GiB import limit')
+        if length.isdigit() and int(length) > MAX_BYTES:
+            raise ValueError('IPA exceeds 20 GiB import limit (server reports {:.1f} GB). '
+                             'If the real file is smaller, the host is sending a wrong size: '
+                             'upload the IPA to GitHub Releases and use that link.'.format(int(length) / 1e9))
         while True:
-            if time.monotonic() > deadline: raise TimeoutError('Download exceeded 20 minutes')
+            if time.monotonic() > deadline: raise TimeoutError('Download exceeded 45 minutes')
             chunk = response.read(1024*1024)
             if not chunk: break
             if total == 0 and chunk[:4] not in (b'PK\x03\x04',b'PK\x05\x06'):
@@ -59,7 +62,7 @@ def download(url, destination):
                     'login or CAPTCHA (for example a GitHub Releases asset). '
                     'Catalog unchanged.')
             total += len(chunk)
-            if total > MAX_BYTES: raise ValueError('IPA exceeds 5 GiB import limit')
+            if total > MAX_BYTES: raise ValueError('IPA exceeds 20 GiB import limit')
             digest.update(chunk)
             output.write(chunk)
     if not total: raise ValueError('Empty download')

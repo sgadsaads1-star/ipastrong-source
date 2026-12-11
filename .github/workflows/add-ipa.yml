@@ -1,53 +1,24 @@
 name: ➕ إضافة تطبيق IPA للسورس
 run-name: "➕ ${{ inputs.name || inputs.url }}"
 
-# Actions ← "➕ إضافة تطبيق IPA للسورس" ← Run workflow
-# يفحص ملف IPA، يجيب الأيقونة والصور والوصف من الآب ستور، يضيفه لأعلى السورس،
-# يحفظه بقواعد المالك (catalog-owner.json) حتى ما ينحذف بالتحديث التلقائي، وينشر على Cloudflare.
+# Actions ← "➕ إضافة تطبيق IPA للسورس" ← Run workflow — بس رابط + اسم + وصف.
+# يقرأ الملف بنفسه، يجيب الأيقونة والصور من الآب ستور (إذا ما لقاه تبقى فارغة)،
+# يضيفه لأعلى السورس، يحفظه بـ catalog-owner.json حتى ما ينحذف بالتحديث التلقائي، وينشر على Cloudflare.
 on:
   workflow_dispatch:
     inputs:
       url:
-        description: '🔗 رابط ملف IPA المباشر (مطلوب). إذا الرابط موجود بالسورس يتحدّث بدل ما يتكرر'
+        description: '🔗 رابط ملف IPA المباشر'
         type: string
         required: true
-      appstore:
-        description: '🍎 الآب ستور: فارغ = بحث تلقائي بمعرّف التطبيق، أو رابط apps.apple.com، أو رقم id، أو اسم للبحث، أو «لا» للإيقاف. حط ! بالآخر لنسخة ثانية من نفس اللعبة'
-        type: string
-        required: false
       name:
-        description: '🏷️ اسم التطبيق (اختياري)'
+        description: '🏷️ الاسم (اختياري — فارغ = اسم التطبيق من الملف)'
         type: string
         required: false
       description:
-        description: '📝 الوصف (اختياري). استعمل \n لسطر جديد. فارغ = وصف الآب ستور'
+        description: '📝 الوصف (اختياري — \n سطر جديد، فارغ = وصف الآب ستور)'
         type: string
         required: false
-      icon:
-        description: '🖼️ رابط صورة الأيقونة HTTPS (اختياري، فارغ = أيقونة الآب ستور)'
-        type: string
-        required: false
-      screenshots:
-        description: '📸 روابط صور العرض HTTPS بينها مسافة أو فاصلة (اختياري، فارغ = صور الآب ستور)'
-        type: string
-        required: false
-      category:
-        description: '🗂️ التصنيف'
-        type: choice
-        default: auto
-        options: [auto, games, entertainment, photo-video, social, utilities, lifestyle, developer, other]
-      featured:
-        description: '⭐ مميز: يظهر بالواجهة الرئيسية ويبقى مثبت بأعلى السورس'
-        type: boolean
-        default: false
-      extra:
-        description: '⚙️ ترتيبات (اختياري): نص قصير يظهر تحت الاسم، أو subtitle=نص ; tint=#1E88E5 ; replace=رابط IPA القديم حتى يتبدّل'
-        type: string
-        required: false
-      dry_run:
-        description: '👁️ معاينة فقط بدون حفظ'
-        type: boolean
-        default: false
 
 permissions:
   contents: write
@@ -59,13 +30,15 @@ concurrency:
 jobs:
   add:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with:
           # Latest branch state at job start (not the commit from when Run was pressed),
           # so queued runs build on each other's changes.
-          ref: ${{ github.ref_name }}
+          # Always the default branch: the scheduled update publishes from it, so adds
+          # made from any other branch would be erased at the next update.
+          ref: ${{ github.event.repository.default_branch }}
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -73,49 +46,41 @@ jobs:
       - name: Test the tool
         run: python3 -m unittest test_add_ipa test_manage_catalog -v
 
-      - name: Add the app
+      # Big IPAs (up to 15 GB) go to the large /mnt disk instead of the small system disk.
+      - name: Use the large disk for downloads
+        run: |
+          if sudo mkdir -p /mnt/ipa-tmp && sudo chown "$USER" /mnt/ipa-tmp; then
+            echo "TMPDIR=/mnt/ipa-tmp" >> "$GITHUB_ENV"
+          fi
+          df -h / /mnt || true
+
+      - name: Add the app and save
         env:
           ADD_URL: ${{ inputs.url }}
-          ADD_APPSTORE: ${{ inputs.appstore }}
           ADD_NAME: ${{ inputs.name }}
           ADD_DESCRIPTION: ${{ inputs.description }}
-          ADD_ICON: ${{ inputs.icon }}
-          ADD_SCREENSHOTS: ${{ inputs.screenshots }}
-          ADD_CATEGORY: ${{ inputs.category }}
-          ADD_FEATURED: ${{ inputs.featured }}
-          ADD_EXTRA: ${{ inputs.extra }}
-          ADD_DRY_RUN: ${{ inputs.dry_run }}
-        run: python3 add_ipa.py
-
-      - name: Keep the report
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: add-ipa-report
-          path: catalog-management-report.json
-          if-no-files-found: ignore
-
-      - name: Save to the repository
-        if: ${{ !inputs.dry_run }}
+          TARGET_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
-          set -euo pipefail
+          set -uo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add ipastrong.json catalog-owner.json
-          for f in backups/ipastrong.last-good.json.gz status.json assets/app-icons; do
-            [ -e "$f" ] && git add "$f"
-          done
-          if git diff --cached --quiet; then echo 'No changes needed.'; exit 0; fi
-          git commit -m 'Add IPA to the source from the add-ipa tool'
-          for i in 1 2 3 4; do
-            git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
-            sleep $((i * 5))
-            git pull --rebase origin "${GITHUB_REF_NAME}"
+          # If someone else pushed meanwhile, start again from the latest source instead of a
+          # conflicting rebase of the big JSON file.
+          for i in 1 2 3 4 5; do
+            python3 add_ipa.py || exit 1
+            git add ipastrong.json catalog-owner.json
+            for f in backups/ipastrong.last-good.json.gz status.json assets/app-icons; do
+              [ -e "$f" ] && git add "$f"
+            done
+            if git diff --cached --quiet; then echo 'No changes needed.'; exit 0; fi
+            git commit -q -m "Add IPA: ${ADD_NAME:-$ADD_URL}"
+            git push origin "HEAD:${TARGET_BRANCH}" && exit 0
+            echo "Push rejected, retrying ($i)…"; sleep $((i * 5))
+            git fetch -q origin "${TARGET_BRANCH}" && git reset -q --hard FETCH_HEAD
           done
           exit 1
 
       - name: Publish to Cloudflare Pages
-        if: ${{ !inputs.dry_run }}
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
@@ -123,7 +88,6 @@ jobs:
           if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
             echo "::warning::CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID not set — saved to the repo, will go live with the next source update"; exit 0
           fi
-          rm -f catalog-management-report.json
           mkdir -p ../site
           tar --exclude=.git --exclude=.github --exclude=__pycache__ -cf - . | tar -xf - -C ../site
           npx --yes wrangler@3 pages deploy ../site --project-name=ipastrong --branch=main --commit-dirty=true

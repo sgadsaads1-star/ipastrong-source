@@ -1,17 +1,16 @@
-"""Add (or update) one IPA link in the IPA Strong source, with picture, description,
-screenshots, category and placement; pictures can come from the App Store.
+"""Add an IPA to the IPA Strong source from a link. Three inputs only:
 
-Runs from the "Add IPA — إضافة تطبيق" workflow. Inputs come from ADD_* environment
-variables. Standard library only. Nothing is written unless every check passes.
+  ADD_URL          direct IPA link (required; a link pasted twice is fixed automatically)
+  ADD_NAME         name shown in the source (optional, else the name inside the IPA)
+  ADD_DESCRIPTION  description (optional, "\\n" = new line, else the App Store description)
 
-App Store linking:
-  - empty            -> look the app up by the bundle ID read from the IPA
-  - App Store link   -> e.g. https://apps.apple.com/sa/app/whatsapp/id310633997
-  - number           -> App Store id, e.g. 310633997
-  - any other text   -> search the App Store by name and take the first result
-  - "no" / "لا" / "-" -> do not use the App Store
-Explicit inputs (name, description, icon, screenshots, category) always win over App Store data.
+Everything else is read by itself: bundle ID, version and size from the IPA, then icon,
+screenshots, description and category from the App Store. The App Store never blocks
+the add: when the app is not found (or the App Store is down) those fields stay empty
+and the icon inside the IPA is used. A link already in the source is updated, not doubled.
+Standard library only.
 """
+import difflib
 import html
 import json
 import os
@@ -20,102 +19,90 @@ import re
 import urllib.parse
 import urllib.request
 
-import add_app_from_url as importer
 import manage_catalog as manager
 
-COUNTRIES = ('sa', 'us')
-# Regional editions (e.g. Garena games) are often only in their own store.
-MORE_COUNTRIES = ('vn', 'th', 'id', 'ph', 'my', 'sg', 'tw', 'hk', 'kr', 'jp', 'br', 'tr', 'ru', 'in', 'ae', 'iq', 'eg', 'gb', 'de', 'fr')
-MAX_SCREENSHOTS = 10
+COUNTRIES = ('us', 'sa', 'ae', 'gb', 'vn', 'th', 'id', 'tw', 'kr', 'jp', 'br', 'tr', 'ru', 'in')
+MAX_SHOTS = 10
 MAX_DESCRIPTION = 1500
-CATEGORIES = ('games', 'entertainment', 'photo-video', 'social', 'utilities', 'lifestyle', 'developer', 'other')
-GENRES = {  # App Store primaryGenreName -> AltStore category
-    'games': 'games', 'entertainment': 'entertainment', 'photo & video': 'photo-video',
-    'social networking': 'social', 'utilities': 'utilities', 'lifestyle': 'lifestyle',
-    'developer tools': 'developer', 'music': 'entertainment', 'productivity': 'utilities',
-}
-OFF = {'no', 'off', 'none', '-', 'لا', 'بدون'}
+GENRES = {'games': 'games', 'entertainment': 'entertainment', 'photo & video': 'photo-video',
+          'social networking': 'social', 'utilities': 'utilities', 'lifestyle': 'lifestyle',
+          'developer tools': 'developer', 'music': 'entertainment', 'productivity': 'utilities',
+          'sports': 'entertainment'}
 
 
 def env(name):
     return os.environ.get('ADD_' + name, '').strip()
 
 
-def parse_appstore(value):
-    """Return (kind, value, country): kind is auto | off | id | search.
-    A trailing "!" (see make_enricher) means: use it even if the IPA is another edition."""
-    value = value.strip().rstrip('!').strip()
-    if not value:
-        return 'auto', '', None
-    if value.casefold() in OFF:
-        return 'off', '', None
-    if value.isdigit():
-        return 'id', value, None
-    parts = urllib.parse.urlsplit(value)
-    if parts.scheme in ('http', 'https'):
-        host = (parts.hostname or '').lower()
-        if host not in ('apps.apple.com', 'itunes.apple.com'):
-            raise ValueError('App Store link must be from apps.apple.com')
-        match = re.search(r'/id(\d+)', parts.path)
-        if not match:
-            raise ValueError('App Store link has no app id (…/id123456789)')
-        country = re.match(r'^/([a-z]{2})/', parts.path)
-        return 'id', match.group(1), country.group(1) if country else None
-    return 'search', value, None
+# Text GitHub's page adds when the Run-workflow form is copied along with the description.
+_PAGE_JUNK = re.compile(r'\s*(?:\bdescription\s+)?(?:Cancel\s+Run\s+workflow|Skip\s+to\s+content|Workflow\s+run\s+was\s+successfully\s+requested)\b.*$', re.S | re.I)
+
+
+def clean_description(value):
+    """Drops a GitHub page pasted after the description by mistake."""
+    return _PAGE_JUNK.sub('', value).strip()
+
+
+def clean_url(value):
+    """First https link in the text; fixes a link pasted twice or with spaces/quotes around it."""
+    value = value.strip().strip('"\'<>')
+    starts = [m.start() for m in re.finditer(r'https?://', value)]
+    if not starts:
+        raise ValueError('حط رابط ملف IPA المباشر (يبدأ بـ https://)')
+    url = value[starts[0]:starts[1] if len(starts) > 1 else None]
+    url = re.split(r'\s', url, 1)[0].rstrip('.,،)')
+    if url.startswith('http://'):
+        url = 'https://' + url[7:]
+    return url
 
 
 def itunes(endpoint, params):
     url = 'https://itunes.apple.com/' + endpoint + '?' + urllib.parse.urlencode(params)
-    request = urllib.request.Request(url, headers={'User-Agent': 'IPA-Strong-Importer/1.0'})
-    with urllib.request.urlopen(request, timeout=20) as response:
-        raw = response.read(2 * 1024 * 1024 + 1)
-    if len(raw) > 2 * 1024 * 1024:
-        raise ValueError('App Store answer too large')
-    results = json.loads(raw).get('results') or []
-    return next((r for r in results if isinstance(r, dict) and r.get('kind') == 'software'), None)
+    request = urllib.request.Request(url, headers={'User-Agent': 'IPA-Strong-Importer/2.0'})
+    with urllib.request.urlopen(request, timeout=15) as response:
+        data = json.loads(response.read(3 * 1024 * 1024))
+    return [r for r in data.get('results') or [] if isinstance(r, dict) and r.get('kind') == 'software']
 
 
-def lookup(kind, value, country, bundle):
-    """Find the App Store record; returns None when nothing matches."""
-    if kind == 'off':
-        return None
-    countries = [country] if country else []
-    countries += [c for c in COUNTRIES if c not in countries]
-    if kind == 'auto':
-        countries += [c for c in MORE_COUNTRIES if c not in countries]
-    for c in countries:
-        if kind == 'id':
-            found = itunes('lookup', {'id': value, 'country': c, 'entity': 'software'})
-        elif kind == 'search':
-            found = itunes('search', {'term': value, 'country': c, 'entity': 'software', 'limit': 1})
-        else:
-            if not bundle:
-                return None
-            found = itunes('lookup', {'bundleId': bundle, 'country': c, 'entity': 'software'})
-        if found:
-            return found
+def simple(text):
+    return re.sub(r'[\W_]+', '', str(text or '').casefold())
+
+
+def same_name(a, b):
+    a, b = simple(a), simple(b)
+    return bool(a and b) and (a == b or difflib.SequenceMatcher(None, a, b).ratio() >= 0.85)
+
+
+def find_on_app_store(bundle, names):
+    """Same bundle ID first (exact), then a name search that must really match. Never raises."""
+    try:
+        for country in COUNTRIES:
+            for record in itunes('lookup', {'bundleId': bundle, 'country': country}):
+                if str(record.get('bundleId', '')).casefold() == bundle.casefold():
+                    return record
+        for name in dict.fromkeys(n for n in names if simple(n)):
+            for country in COUNTRIES[:2]:
+                for record in itunes('search', {'term': name, 'country': country, 'entity': 'software', 'limit': 10}):
+                    if str(record.get('bundleId', '')).casefold() == bundle.casefold() or same_name(record.get('trackName'), name):
+                        return record
+    except (OSError, ValueError):
+        pass
     return None
 
 
 def https_list(values):
-    out = []
-    for v in values:
-        if isinstance(v, str) and v.startswith('https://') and v not in out:
-            out.append(v)
-    return out
+    return list(dict.fromkeys(v for v in values or [] if isinstance(v, str) and v.startswith('https://')))
 
 
-def from_appstore(record):
-    """Turn an App Store record into source fields."""
+def from_app_store(record):
     fields = {}
     icon = record.get('artworkUrl512') or record.get('artworkUrl100') or ''
     if icon.startswith('https://'):
-        # 512px artwork is enough for every installer and keeps the source light.
         fields['iconURL'] = re.sub(r'/\d+x\d+bb\.(png|jpg|jpeg|webp)$', r'/512x512bb.\1', icon)
-    shots = https_list(record.get('screenshotUrls') or []) or https_list(record.get('ipadScreenshotUrls') or [])
+    shots = (https_list(record.get('screenshotUrls')) or https_list(record.get('ipadScreenshotUrls')))[:MAX_SHOTS]
     if shots:
-        fields['screenshotURLs'] = shots[:MAX_SCREENSHOTS]
-        fields['screenshots'] = shots[:MAX_SCREENSHOTS]
+        fields['screenshotURLs'] = shots
+        fields['screenshots'] = list(shots)
     text = str(record.get('description') or '').strip()
     if text:
         if len(text) > MAX_DESCRIPTION:
@@ -124,100 +111,23 @@ def from_appstore(record):
     genre = str(record.get('primaryGenreName') or '').casefold()
     if genre:
         fields['category'] = GENRES.get(genre, 'other')
+        if fields['category'] == 'games':
+            fields['_category'] = 'Games'
     return fields
 
 
-def split_urls(value):
-    urls = [u for u in re.split(r'[\s,،]+', value) if u]
-    for u in urls:
-        importer.check_url(u)
-    return urls[:MAX_SCREENSHOTS]
-
-
-def parse_extra(value):
-    """'subtitle=text ; tint=#1E88E5 ; replace=<old IPA link>' -> {'SUBTITLE': .., 'TINT': .., 'REPLACE': ..}"""
-    out = {}
-    for part in re.split(r'[;؛]', value):
-        if not part.strip():
-            continue
-        key, sep, val = part.partition('=')
-        if not sep:
-            # Plain text (no "=") is a short note under the name, e.g. "نسخه مهكره".
-            out['SUBTITLE'] = (out.get('SUBTITLE', '') + ' ' + part.strip()).strip()
-            continue
-        key = key.strip().casefold()
-        key = {'subtitle': 'SUBTITLE', 'عنوان': 'SUBTITLE', 'tint': 'TINT', 'color': 'TINT', 'لون': 'TINT',
-               'replace': 'REPLACE', 'بدل': 'REPLACE', 'استبدال': 'REPLACE'}.get(key)
-        if not key:
-            raise ValueError('خانة extra تكون مثل: subtitle=نص قصير ; tint=#1E88E5 ; replace=رابط IPA القديم')
-        out[key] = val.strip()
-    return out
-
-
-def build_updates():
-    extra = parse_extra(env('EXTRA'))
-
-    def value(name):
-        return extra.get(name) or env(name)
-    updates = {'downloadURL': value('URL')}
-    if not updates['downloadURL']:
-        raise ValueError('ضع رابط ملف IPA المباشر في خانة url')
-    importer.check_url(updates['downloadURL'])
-    for key, name in (('name', 'NAME'), ('subtitle', 'SUBTITLE'), ('localizedDescription', 'DESCRIPTION'), ('iconURL', 'ICON')):
-        if value(name):
-            # The Actions form is single-line; "\n" lets the owner write line breaks.
-            updates[key] = value(name).replace('\\n', '\n') if key == 'localizedDescription' else value(name)
-    if value('SCREENSHOTS'):
-        shots = split_urls(value('SCREENSHOTS'))
-        updates['screenshotURLs'] = shots
-        updates['screenshots'] = shots
-    category = value('CATEGORY')
-    if category and category != 'auto':
-        if category not in CATEGORIES:
-            raise ValueError('Unknown category: ' + category)
-        updates['category'] = category
-    if value('FEATURED') == 'true':
-        updates['_featured'] = True
-    if value('TINT'):
-        tint = value('TINT').lstrip('#')
-        if not re.fullmatch(r'[0-9A-Fa-f]{6}', tint):
-            raise ValueError('Tint colour must look like #1E88E5')
-        updates['tintColor'] = tint.upper()
-    return updates
-
-
-def make_enricher(spec, log):
-    force = spec.strip().endswith('!')
-    kind, value, country = parse_appstore(spec)
-
+def make_enricher(name, log):
     def enrich(action, bundle, current):
-        try:
-            record = lookup(kind, value, country, bundle)
-        except (OSError, ValueError) as error:
-            # The App Store being unreachable must not block adding the IPA.
-            log['appStore'] = 'تعذّر الاتصال بالآب ستور: ' + str(error)[:200]
-            return {}
+        log['ipaName'] = current.get('name', '')
+        record = find_on_app_store(bundle, [name, current.get('name', '')]) if bundle else None
         if not record:
-            log['appStore'] = 'ما لقينا التطبيق بالآب ستور' if kind != 'off' else 'معطّل'
+            log['appStore'] = 'ما لقيته بالآب ستور — الصور بقت فارغة'
             return {}
-        log['appStore'] = record.get('trackViewUrl', '').split('?')[0] or record.get('trackName', '')
-        log['appStoreName'] = record.get('trackName', '')
-        found = str(record.get('bundleId') or '')
-        if kind in ('id', 'search') and not force and found and bundle and found.casefold() != bundle.casefold():
-            # The App Store app and the IPA are different apps: most likely the wrong IPA link.
-            raise ValueError(
-                'ملف IPA ({}) مو نفس تطبيق الآب ستور «{}» ({}). تأكد من رابط IPA، '
-                'أو اترك خانة appstore فارغة حتى يدوّر بمعرّف الملف، أو حط ! بآخر الرابط إذا نفس اللعبة '
-                'بس نسخة ثانية (مثل نسخة دولة ثانية). ما تغيّر شي بالسورس.'.format(
-                    bundle, record.get('trackName', ''), found))
-        fields = from_appstore(record)
-        if fields.get('category') == 'games':
-            fields['_category'] = 'Games'
-        if action == 'edit':
-            # Updating an app already in the source: fill only what it is missing.
+        log['appStore'] = (record.get('trackViewUrl') or '').split('?')[0] or record.get('trackName', '')
+        fields = from_app_store(record)
+        if action == 'edit':  # already in the source: only fill what is missing
             fields = {k: v for k, v in fields.items() if not current.get(k)}
         return fields
-
     return enrich
 
 
@@ -225,99 +135,58 @@ def summary(report, log):
     path = os.environ.get('GITHUB_STEP_SUMMARY')
     if not path:
         return
-    lines = ['## ➕ IPA Strong — إضافة تطبيق', '']
+    lines = ['## ➕ إضافة تطبيق', '']
     if report.get('error'):
-        lines += ['❌ **ما تمت الإضافة، والسورس ما تغيّر.**', '', '<pre>' + html.escape(report['error']) + '</pre>']
+        lines += ['❌ **ما انضاف، والسورس ما تغيّر.**', '', '<pre>' + html.escape(report['error']) + '</pre>']
     else:
-        rule = report.get('savedRule', {}).get('patch', {})
-        verb = 'معاينة فقط (ما انحفظ شي)' if report.get('dryRun') else ('تم التحديث ✅' if report['action'] == 'edit' else 'تمت الإضافة ✅')
-        lines += ['**' + verb + '**', '']
-        icon = rule.get('iconURL', '')
-        if icon:
-            lines.append('<img src="' + html.escape(icon) + '" width="96" height="96">')
-            lines.append('')
-        rows = [('الاسم', rule.get('name', '')), ('الإصدار', rule.get('version', '')),
-                ('المعرّف', rule.get('bundleIdentifier', '')), ('التصنيف', rule.get('category', '')),
-                ('مميز', 'نعم' if rule.get('_featured') else 'لا'), ('الآب ستور', log.get('appStore', '—')),
+        app = report.get('savedRule', {}).get('patch', {})
+        lines += ['**' + ('تم التحديث ✅' if report['action'] == 'edit' else 'تمت الإضافة ✅') + '**', '']
+        if app.get('iconURL'):
+            lines += ['<img src="' + html.escape(app['iconURL']) + '" width="96">', '']
+        rows = [('الاسم', app.get('name', '')), ('الإصدار', app.get('version', '')),
+                ('المعرّف', app.get('bundleIdentifier', '')), ('الآب ستور', log.get('appStore', '—')),
                 ('عدد التطبيقات', '{} ← {}'.format(report.get('before'), report.get('after')))]
-        lines += ['| | |', '|---|---|'] + ['| {} | {} |'.format(k, html.escape(str(v)).replace('|', '¦').replace('\n', ' ')) for k, v in rows]
-        shots = rule.get('screenshotURLs') or []
+        lines += ['| | |', '|---|---|'] + ['| {} | {} |'.format(k, html.escape(str(v)).replace('|', '¦')) for k, v in rows]
+        shots = app.get('screenshotURLs') or []
         if shots:
-            lines += ['', '**الصور:**', '']
-            lines.append(' '.join('<img src="' + html.escape(s) + '" height="220">' for s in shots[:6]))
-        if rule.get('localizedDescription'):
-            lines += ['', '**الوصف:**', '', '<pre>' + html.escape(rule['localizedDescription'][:1500]) + '</pre>']
+            lines += ['', ' '.join('<img src="' + html.escape(s) + '" height="200">' for s in shots[:5])]
     with open(path, 'a', encoding='utf-8') as f:
         f.write('\n'.join(lines) + '\n')
-
-
-CARRY = ('name', 'localizedDescription', 'iconURL', 'screenshotURLs', 'screenshots', 'category',
-         '_category', 'subtitle', 'tintColor', '_featured')
-
-
-def replace_other_bundle(root, source, old_url, updates, dry, enrich):
-    """The new IPA has another bundle ID: add it as a new entry that keeps the old entry's
-    name, pictures and description, then delete the old entry. Add first, so a failure
-    leaves the old app in place."""
-    matches = [a for a in source['apps'] if a.get('downloadURL') == old_url]
-    if len(matches) != 1:
-        raise ValueError('replace= link matched {} apps; nothing changed.'.format(len(matches)))
-    carried = dict(updates)
-    for key in CARRY:
-        if key not in carried and matches[0].get(key) not in (None, '', []):
-            carried[key] = matches[0][key]
-    report = manager.execute(root, 'add', '', carried, dry, enrich=enrich)
-    if not dry:
-        removed = manager.execute(root, 'delete', old_url)
-        report['after'] = removed['after']
-    report['replaced'] = old_url
-    return report
-
-
-def write_report(root, report):
-    text = json.dumps(report, ensure_ascii=False, indent=2)
-    (root / 'catalog-management-report.json').write_text(text + '\n', encoding='utf-8')
 
 
 def main():
     root = Path(__file__).resolve().parent
     log = {}
     try:
-        updates = build_updates()
-        url = updates['downloadURL']
+        url = clean_url(env('URL'))
+        name = env('NAME')
+        updates = {'downloadURL': url}
+        if name:
+            updates['name'] = name
+        if clean_description(env('DESCRIPTION')):
+            updates['localizedDescription'] = clean_description(env('DESCRIPTION')).replace('\\n', '\n')
         source = json.loads((root / 'ipastrong.json').read_bytes())
-        existing = [a for a in source['apps'] if a.get('downloadURL') == url]
-        replace = parse_extra(env('EXTRA')).get('REPLACE', '')
-        if replace and replace != url:
-            # Swap the IPA of an app already in the source: same entry, new file (bundle ID is checked).
-            if existing:
-                raise ValueError('The new link is already in the source; remove replace= or use another link.')
-            action, target = 'edit', replace
-        elif existing:
-            # Same link already in the source: update its presentation instead of failing.
-            action, target = 'edit', url
+        if any(a.get('downloadURL') == url for a in source['apps']):
             updates.pop('downloadURL')
+            action, target = 'edit', url
         else:
             action, target = 'add', ''
-        dry = env('DRY_RUN') == 'true'
         try:
-            report = manager.execute(root, action, target, updates, dry, enrich=make_enricher(env('APPSTORE'), log))
+            report = manager.execute(root, action, target, updates, enrich=make_enricher(name, log))
         except ValueError as error:
-            if not (replace and 'different bundle identifier' in str(error)):
+            if action != 'edit' or 'No changes supplied' not in str(error):
                 raise
-            report = replace_other_bundle(root, source, replace, updates, dry, make_enricher(env('APPSTORE'), log))
-        report['appStore'] = log.get('appStore', '')
+            print('الرابط موجود أصلًا بالسورس وما في شي جديد يتحدّث.')
+            return
     except (ValueError, OSError) as error:
         report = {'error': str(error), 'written': False}
-        write_report(root, report)
         summary(report, log)
-        raise SystemExit('Add failed; no commit was pushed: ' + str(error)[:300])
-    write_report(root, report)
+        raise SystemExit('ما انضاف (السورس ما تغيّر): ' + str(error)[:400])
     summary(report, log)
-    patch = report.get('savedRule', {}).get('patch', {})
-    print(json.dumps({'action': report['action'], 'name': patch.get('name') or report.get('target', {}).get('name'), 'version': patch.get('version') or report.get('target', {}).get('version'),
-                      'appStore': log.get('appStore', ''), 'apps': report.get('after'),
-                      'written': report.get('written')}, ensure_ascii=False))
+    app = report.get('savedRule', {}).get('patch', {})
+    print(json.dumps({'action': report['action'], 'name': app.get('name'), 'version': app.get('version'),
+                      'bundle': app.get('bundleIdentifier'), 'appStore': log.get('appStore', ''),
+                      'apps': report.get('after')}, ensure_ascii=False))
 
 
 if __name__ == '__main__':
