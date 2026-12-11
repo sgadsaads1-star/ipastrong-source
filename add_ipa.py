@@ -34,6 +34,15 @@ def env(name):
     return os.environ.get('ADD_' + name, '').strip()
 
 
+# Text GitHub's page adds when the Run-workflow form is copied along with the description.
+_PAGE_JUNK = re.compile(r'\s*(?:\bdescription\s+)?(?:Cancel\s+Run\s+workflow|Skip\s+to\s+content|Workflow\s+run\s+was\s+successfully\s+requested)\b.*$', re.S | re.I)
+
+
+def clean_description(value):
+    """Drops a GitHub page pasted after the description by mistake."""
+    return _PAGE_JUNK.sub('', value).strip()
+
+
 def clean_url(value):
     """First https link in the text; fixes a link pasted twice or with spaces/quotes around it."""
     value = value.strip().strip('"\'<>')
@@ -154,8 +163,8 @@ def main():
         updates = {'downloadURL': url}
         if name:
             updates['name'] = name
-        if env('DESCRIPTION'):
-            updates['localizedDescription'] = env('DESCRIPTION').replace('\\n', '\n')
+        if clean_description(env('DESCRIPTION')):
+            updates['localizedDescription'] = clean_description(env('DESCRIPTION')).replace('\\n', '\n')
         source = json.loads((root / 'ipastrong.json').read_bytes())
         if any(a.get('downloadURL') == url for a in source['apps']):
             updates.pop('downloadURL')

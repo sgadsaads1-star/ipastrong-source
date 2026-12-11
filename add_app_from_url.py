@@ -36,7 +36,10 @@ def download(url, destination):
     req = urllib.request.Request(url, headers={'User-Agent':'IPA-Strong-Importer/1.0'})
     with urllib.request.urlopen(req, timeout=40) as response, open(destination,'wb') as output:
         length = response.headers.get('Content-Length','')
-        if length.isdigit() and int(length) > MAX_BYTES: raise ValueError('IPA exceeds 5 GiB import limit')
+        if length.isdigit() and int(length) > MAX_BYTES:
+            raise ValueError('IPA exceeds 5 GiB import limit (server reports {:.1f} GB). '
+                             'If the real file is smaller, the host is sending a wrong size: '
+                             'upload the IPA to GitHub Releases and use that link.'.format(int(length) / 1e9))
         while True:
             if time.monotonic() > deadline: raise TimeoutError('Download exceeded 20 minutes')
             chunk = response.read(1024*1024)

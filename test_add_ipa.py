@@ -87,6 +87,13 @@ class AddIpaTests(unittest.TestCase):
         self.assertEqual(added['localizedDescription'], 'سطر\nسطر ثاني')
         self.assertEqual(added['screenshotURLs'], STORE['screenshotUrls'])
 
+    def test_pasted_github_page_is_dropped_from_description(self):
+        junk = 'وصف اللعبة. description Cancel Run workflow Skip to content  sgadsaads1-star ipastrong-source Actions'
+        self.assertEqual(add_ipa.clean_description(junk), 'وصف اللعبة.')
+        self.assertEqual(add_ipa.clean_description('وصف عادي'), 'وصف عادي')
+        added = self.run_tool(url='https://example.org/new.ipa', description=junk)['apps'][0]
+        self.assertEqual(added['localizedDescription'], 'وصف اللعبة.')
+
     def test_link_pasted_twice_or_with_spaces(self):
         url = 'https://example.org/new.ipa'
         self.assertEqual(add_ipa.clean_url(url + url), url)
