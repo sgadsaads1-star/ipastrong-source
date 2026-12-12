@@ -20,6 +20,14 @@ on:
         description: "مسار المكتبة"
         required: true
         default: "inject/IPAStrongWelcome.dylib"
+      icons_dir:
+        description: "مجلد أيقونات جديدة (اختياري، مثل tools/inject/icons/cinemana)"
+        required: false
+        default: ""
+      display_name:
+        description: "اسم التطبيق تحت الأيقونة (اختياري)"
+        required: false
+        default: ""
       liquid_glass:
         description: "تفعيل شكل Liquid Glass (للتطبيقات المبنية بأدوات قديمة)"
         type: boolean
@@ -50,6 +58,18 @@ jobs:
         run: |
           python3 tools/inject/liquid_glass.py /mnt/ipa/original.ipa /mnt/ipa/glass.ipa
           mv /mnt/ipa/glass.ipa /mnt/ipa/original.ipa
+      - name: الأيقونة والاسم
+        if: github.event.inputs.icons_dir != '' || github.event.inputs.display_name != ''
+        env:
+          ICONS: ${{ github.event.inputs.icons_dir }}
+          NAME: ${{ github.event.inputs.display_name }}
+        run: |
+          if [ -n "$ICONS" ]; then
+            python3 tools/inject/app_icon.py /mnt/ipa/original.ipa /mnt/ipa/icon.ipa --icons "$ICONS" --name "$NAME"
+          else
+            python3 tools/inject/app_icon.py /mnt/ipa/original.ipa /mnt/ipa/icon.ipa --icons /dev/null --name "$NAME"
+          fi
+          mv /mnt/ipa/icon.ipa /mnt/ipa/original.ipa
       - name: الحقن
         env:
           OUT: ${{ github.event.inputs.file_name }}
