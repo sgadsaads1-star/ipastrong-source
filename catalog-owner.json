@@ -4360,6 +4360,66 @@
       "keys": [
         "b653c10f5eb18fe8"
       ]
+    },
+    {
+      "urls": [
+        "https://ts.buzzheavier.com/d/hjoacz96n2fd?v=pgMklEsxpM8V732Ld6yCnokWufV8x4xlPl8lHQng_a-VnfAdymhT6Q-AysOIQF4Gh8HX-cT-03aZ0Lp9KG1Fq_bVN1-foQgRtR2NnWyQKYiIBHNYuKeFzRX63wB_VgMAuIa41A"
+      ],
+      "patch": {
+        "bundleIdentifier": "org.nxnative.0100c49025d3e000",
+        "developerName": "IPA Strong",
+        "version": "1.0",
+        "versionDate": "2026-12-12T12:54:18.868240+00:00",
+        "downloadURL": "https://ts.buzzheavier.com/d/hjoacz96n2fd?v=pgMklEsxpM8V732Ld6yCnokWufV8x4xlPl8lHQng_a-VnfAdymhT6Q-AysOIQF4Gh8HX-cT-03aZ0Lp9KG1Fq_bVN1-foQgRtR2NnWyQKYiIBHNYuKeFzRX63wB_VgMAuIa41A",
+        "size": 390950637,
+        "versions": [
+          {
+            "version": "1.0",
+            "date": "2026-12-12T12:54:18.868240+00:00",
+            "downloadURL": "https://ts.buzzheavier.com/d/hjoacz96n2fd?v=pgMklEsxpM8V732Ld6yCnokWufV8x4xlPl8lHQng_a-VnfAdymhT6Q-AysOIQF4Gh8HX-cT-03aZ0Lp9KG1Fq_bVN1-foQgRtR2NnWyQKYiIBHNYuKeFzRX63wB_VgMAuIa41A",
+            "size": 390950637,
+            "sha256": "566ffa02d802cb4a0755745c61d5c8dd867425fc7c018e307598595a1d19ca99",
+            "buildVersion": "1.0",
+            "minOSVersion": "26.0"
+          }
+        ],
+        "sha256": "566ffa02d802cb4a0755745c61d5c8dd867425fc7c018e307598595a1d19ca99",
+        "minOSVersion": "26.0",
+        "name": "FIFA 27",
+        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/566ffa02d802cb4a0755745c.png",
+        "localizedDescription": "",
+        "_sourceURL": "local",
+        "_addedFromLink": true
+      },
+      "seed": {
+        "bundleIdentifier": "org.nxnative.0100c49025d3e000",
+        "developerName": "IPA Strong",
+        "version": "1.0",
+        "versionDate": "2026-12-12T12:54:18.868240+00:00",
+        "downloadURL": "https://ts.buzzheavier.com/d/hjoacz96n2fd?v=pgMklEsxpM8V732Ld6yCnokWufV8x4xlPl8lHQng_a-VnfAdymhT6Q-AysOIQF4Gh8HX-cT-03aZ0Lp9KG1Fq_bVN1-foQgRtR2NnWyQKYiIBHNYuKeFzRX63wB_VgMAuIa41A",
+        "size": 390950637,
+        "versions": [
+          {
+            "version": "1.0",
+            "date": "2026-12-12T12:54:18.868240+00:00",
+            "downloadURL": "https://ts.buzzheavier.com/d/hjoacz96n2fd?v=pgMklEsxpM8V732Ld6yCnokWufV8x4xlPl8lHQng_a-VnfAdymhT6Q-AysOIQF4Gh8HX-cT-03aZ0Lp9KG1Fq_bVN1-foQgRtR2NnWyQKYiIBHNYuKeFzRX63wB_VgMAuIa41A",
+            "size": 390950637,
+            "sha256": "566ffa02d802cb4a0755745c61d5c8dd867425fc7c018e307598595a1d19ca99",
+            "buildVersion": "1.0",
+            "minOSVersion": "26.0"
+          }
+        ],
+        "sha256": "566ffa02d802cb4a0755745c61d5c8dd867425fc7c018e307598595a1d19ca99",
+        "minOSVersion": "26.0",
+        "name": "FIFA 27",
+        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/566ffa02d802cb4a0755745c.png",
+        "localizedDescription": "",
+        "_sourceURL": "local",
+        "_addedFromLink": true
+      },
+      "keys": [
+        "ad4a8c71e9d186bb"
+      ]
     }
   ]
 }
