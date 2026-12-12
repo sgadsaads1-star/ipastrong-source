@@ -4455,9 +4455,25 @@
         "minOSVersion": "16.0",
         "name": "سينمانا بلس",
         "iconURL": "https://ipastrong.pages.dev/assets/app-icons/9f9925eec3588e480879f6ea.png",
-        "localizedDescription": "تدعم كل الشبكات  مشاهده  قنوات مباريات",
+        "localizedDescription": "🎬 سينمانا بلس — أفلام ومسلسلات وقنوات ومباريات بمكان واحد\n✅ تدعم كل الشبكات\n📺 مشاهدة القنوات والمباريات\n\n• أحدث الأفلام والمسلسلات: إنجليزي، تركي مترجم، أنمي وغيرها\n• عروض المصارعة WWE و UFC\n• ترجمة عربية داخل المشغل\n• تحميل الأفلام والحلقات\n• قائمة «مشاهدة لاحقاً» والمفضلة\n• الإعلان الترويجي وطاقم العمل لكل فلم ومسلسل\n• بحث مع فلاتر وسجل «آخر ما فتحته»\n• تشغيل بنافذة صغيرة (PiP) فوق باقي التطبيقات\n\n📲 تشتغل على iOS 16 وأحدث\n\n📢 زوروا قناتي IPA Strong",
         "_sourceURL": "local",
-        "_addedFromLink": true
+        "_addedFromLink": true,
+        "screenshotURLs": [
+          "https://ipastrong.pages.dev/assets/screens/cinemana-plus/1.jpg",
+          "https://ipastrong.pages.dev/assets/screens/cinemana-plus/2.jpg",
+          "https://ipastrong.pages.dev/assets/screens/cinemana-plus/3.jpg",
+          "https://ipastrong.pages.dev/assets/screens/cinemana-plus/4.jpg",
+          "https://ipastrong.pages.dev/assets/screens/cinemana-plus/5.jpg",
+          "https://ipastrong.pages.dev/assets/screens/cinemana-plus/6.jpg"
+        ],
+        "screenshots": [
+          "https://ipastrong.pages.dev/assets/screens/cinemana-plus/1.jpg",
+          "https://ipastrong.pages.dev/assets/screens/cinemana-plus/2.jpg",
+          "https://ipastrong.pages.dev/assets/screens/cinemana-plus/3.jpg",
+          "https://ipastrong.pages.dev/assets/screens/cinemana-plus/4.jpg",
+          "https://ipastrong.pages.dev/assets/screens/cinemana-plus/5.jpg",
+          "https://ipastrong.pages.dev/assets/screens/cinemana-plus/6.jpg"
+        ]
       },
       "seed": {
         "bundleIdentifier": "night.ntv1.cinemaplus.2",
