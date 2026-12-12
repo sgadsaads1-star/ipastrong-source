@@ -1,11 +1,9 @@
 {
   "checked": 400,
   "outcomes": {
-    "ok": 394,
-    "missing": 2,
-    "temporary": 2,
-    "not_ipa": 1,
-    "restricted": 1
+    "ok": 396,
+    "missing": 1,
+    "restricted": 3
   },
   "repaired": [],
   "unresolved": [
@@ -238,9 +236,9 @@
       "url": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0+21.32.4.ipa"
     }
   ],
-  "date": "2026-12-12T11:17:07.980129+00:00",
-  "inputApps": 6803,
-  "outputApps": 6816,
+  "date": "2026-12-12T13:31:36.425028+00:00",
+  "inputApps": 6816,
+  "outputApps": 6817,
   "preservedApps": 53,
   "recoveredPublishedSource": false,
   "removedApps": 114,
@@ -441,8 +439,8 @@
         "error": null
       }
     ],
-    "inputRecords": 27777,
-    "outputApps": 7648,
+    "inputRecords": 27778,
+    "outputApps": 7649,
     "rejectedRecords": 211
   },
   "deduplication": {
