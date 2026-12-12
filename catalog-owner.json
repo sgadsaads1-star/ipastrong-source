@@ -4387,9 +4387,17 @@
         "minOSVersion": "26.0",
         "name": "FIFA 27",
         "iconURL": "https://ipastrong.pages.dev/assets/app-icons/566ffa02d802cb4a0755745c.png",
-        "localizedDescription": "",
+        "localizedDescription": "⚽ FIFA 27 — أحدث كرة قدم على الآيفون!\nأندية ودوريات حديثة ونجوم مثل مبابي وهالاند ولامين يامال. مباريات سريعة، وضع المسيرة (Career Mode)، بطولات ومنافسات. رسوم حلوة وتحكم سلس مع دعم يد التحكم.\n\n📱 يتطلب iOS 26.0 أو أحدث\n\n📢 زوروا قناتي IPA Strong",
         "_sourceURL": "local",
-        "_addedFromLink": true
+        "_addedFromLink": true,
+        "subtitle": "كرة القدم الأحدث — IPA Strong",
+        "screenshotURLs": [
+          "https://ipastrong.pages.dev/assets/screens/fifa-27/1.jpg",
+          "https://ipastrong.pages.dev/assets/screens/fifa-27/2.jpg",
+          "https://ipastrong.pages.dev/assets/screens/fifa-27/3.jpg",
+          "https://ipastrong.pages.dev/assets/screens/fifa-27/4.jpg"
+        ],
+        "category": "games"
       },
       "seed": {
         "bundleIdentifier": "org.nxnative.0100c49025d3e000",
