@@ -20,6 +20,10 @@ on:
         description: "مسار المكتبة"
         required: true
         default: "inject/IPAStrongWelcome.dylib"
+      liquid_glass:
+        description: "تفعيل شكل Liquid Glass (للتطبيقات المبنية بأدوات قديمة)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -41,6 +45,11 @@ jobs:
           sudo mkdir -p /mnt/ipa && sudo chown "$USER" /mnt/ipa
           python3 -c "import os,add_app_from_url as m; m.download(os.environ['IPA_URL'],'/mnt/ipa/original.ipa')"
           ls -lh /mnt/ipa/original.ipa
+      - name: تفعيل Liquid Glass
+        if: github.event.inputs.liquid_glass == 'true'
+        run: |
+          python3 tools/inject/liquid_glass.py /mnt/ipa/original.ipa /mnt/ipa/glass.ipa
+          mv /mnt/ipa/glass.ipa /mnt/ipa/original.ipa
       - name: الحقن
         env:
           OUT: ${{ github.event.inputs.file_name }}
