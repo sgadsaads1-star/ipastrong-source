@@ -1,9 +1,9 @@
 {
   "checked": 400,
   "outcomes": {
-    "ok": 396,
-    "missing": 1,
-    "restricted": 3
+    "ok": 395,
+    "restricted": 3,
+    "missing": 2
   },
   "repaired": [],
   "unresolved": [
@@ -236,9 +236,9 @@
       "url": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0+21.32.4.ipa"
     }
   ],
-  "date": "2026-12-12T13:31:36.425028+00:00",
-  "inputApps": 6816,
-  "outputApps": 6817,
+  "date": "2026-12-12T19:27:10.334653+00:00",
+  "inputApps": 6817,
+  "outputApps": 6835,
   "preservedApps": 53,
   "recoveredPublishedSource": false,
   "removedApps": 114,
@@ -250,7 +250,7 @@
     "sources": [
       {
         "source": "https://repository.apptesters.org",
-        "apps": 10791,
+        "apps": 10796,
         "error": null
       },
       {
@@ -260,12 +260,12 @@
       },
       {
         "source": "https://wuxu1.github.io/wuxu-complete.json",
-        "apps": 36,
+        "apps": 37,
         "error": null
       },
       {
         "source": "https://wuxu1.github.io/wuxu-complete-plus.json",
-        "apps": 36,
+        "apps": 37,
         "error": null
       },
       {
@@ -310,7 +310,7 @@
       },
       {
         "source": "https://ikiraplus.pages.dev/IPA-AR.json",
-        "apps": 2280,
+        "apps": 2295,
         "error": null
       },
       {
@@ -439,8 +439,8 @@
         "error": null
       }
     ],
-    "inputRecords": 27778,
-    "outputApps": 7649,
+    "inputRecords": 27801,
+    "outputApps": 7666,
     "rejectedRecords": 211
   },
   "deduplication": {
@@ -756,7 +756,7 @@
       }
     ],
     "mirrors": {
-      "removedMirrors": 695
+      "removedMirrors": 694
     }
   },
   "blockedFamilies": {
