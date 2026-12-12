@@ -1,8 +1,9 @@
 {
   "checked": 400,
   "outcomes": {
-    "ok": 397,
-    "missing": 3
+    "ok": 392,
+    "missing": 7,
+    "restricted": 1
   },
   "repaired": [],
   "unresolved": [
@@ -231,9 +232,9 @@
       "url": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0+21.32.4.ipa"
     }
   ],
-  "date": "2026-12-11T22:36:56.107173+00:00",
-  "inputApps": 6783,
-  "outputApps": 6792,
+  "date": "2026-12-12T01:52:43.551243+00:00",
+  "inputApps": 6794,
+  "outputApps": 6803,
   "preservedApps": 53,
   "recoveredPublishedSource": false,
   "removedApps": 114,
@@ -245,12 +246,12 @@
     "sources": [
       {
         "source": "https://repository.apptesters.org",
-        "apps": 10786,
+        "apps": 10789,
         "error": null
       },
       {
         "source": "https://ipa.cypwn.xyz/cypwn.json",
-        "apps": 210,
+        "apps": 209,
         "error": null
       },
       {
@@ -305,7 +306,7 @@
       },
       {
         "source": "https://ikiraplus.pages.dev/IPA-AR.json",
-        "apps": 2260,
+        "apps": 2267,
         "error": null
       },
       {
@@ -434,13 +435,27 @@
         "error": null
       }
     ],
-    "inputRecords": 27740,
-    "outputApps": 7617,
+    "inputRecords": 27761,
+    "outputApps": 7635,
     "rejectedRecords": 211
   },
   "deduplication": {
-    "removedApps": 42,
+    "removedApps": 44,
     "duplicates": [
+      {
+        "name": "Stick War: Saga ",
+        "keptName": "Stick War: Saga",
+        "bundleIdentifier": "com.maxgames.stickwar3",
+        "version": "2026.5.8105",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/stickwar/Stick.War.Saga.-.2026.5.8105.ipa"
+      },
+      {
+        "name": "Gardenscapes ",
+        "keptName": "Gardenscapes",
+        "bundleIdentifier": "com.playrix.gardenscapes-m3-ios",
+        "version": "10.1.0",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/gardenspace/Gardenscapes.-.10.1.0.ipa"
+      },
       {
         "name": "Yacine TV",
         "keptName": "Yacine TV",
@@ -737,7 +752,7 @@
       }
     ],
     "mirrors": {
-      "removedMirrors": 696
+      "removedMirrors": 695
     }
   },
   "blockedFamilies": {
