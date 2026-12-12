@@ -3242,6 +3242,1124 @@
       "keys": [
         "0494541453ccc325"
       ]
+    },
+    {
+      "urls": [
+        "https://dl.ikiraplus.workers.dev/dl/crash-bandicoot_1.0.0"
+      ],
+      "patch": {
+        "localizedDescription": "🦊 كراش بانديكوت الأصلية (1996) — اللعبة الي بدت أسطورة كراش!\nانطلق ويا كراش بجزر واهو، اكسر الصناديق، اجمع فواكه الوومبا، وانقذ حبيبته تاونا من الدكتور نيو كورتكس. مراحل غابات ومعابد وجسور مليانة فخاخ وتحدي.\n\nلعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.",
+        "subtitle": "لعبة PS1 كلاسيكية مدمجة مع المحاكي",
+        "screenshotURLs": [
+          "https://ipastrong.pages.dev/assets/screens/crash-bandicoot/1.jpg",
+          "https://ipastrong.pages.dev/assets/screens/crash-bandicoot/2.jpg",
+          "https://ipastrong.pages.dev/assets/screens/crash-bandicoot/3.jpg",
+          "https://ipastrong.pages.dev/assets/screens/crash-bandicoot/4.jpg"
+        ],
+        "category": "games"
+      },
+      "seed": {
+        "id": "app-1797009084542",
+        "name": "Crash Bandicoot",
+        "bundleIdentifier": "com.ikiraplus-ps1.crashbandicoot",
+        "bundleId": "com.ikiraplus-ps1.crashbandicoot",
+        "iconURL": "https://raw.githubusercontent.com/xlenore/psx-covers/main/covers/default/SCUS-94900.jpg",
+        "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.",
+        "category": "ألعاب",
+        "_kiraSecondaryCategory": "ألعاب محاكيات",
+        "recommended": false,
+        "versions": [
+          {
+            "version": "1.0.0",
+            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/crash-bandicoot_1.0.0",
+            "date": "2026-12-11",
+            "size": 552311110
+          }
+        ],
+        "version": "1.0.0",
+        "versionDate": "2026-12-11",
+        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/crash-bandicoot_1.0.0",
+        "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/crash-bandicoot_1.0.0",
+        "size": 552311110,
+        "addedAt": "2026-12-12",
+        "updatedAt": "2026-12-12",
+        "_sourceURL": "https://ikiraplus.pages.dev/IPA-AR.json",
+        "developerName": "IPA Strong"
+      },
+      "keys": [
+        "71c61e180525a020"
+      ]
+    },
+    {
+      "urls": [
+        "https://dl.ikiraplus.workers.dev/dl/crash-bash_1.0.0"
+      ],
+      "patch": {
+        "localizedDescription": "🎉 كراش باش — حفلة ألعاب جماعية من عالم كراش!\nأكثر من 28 لعبة مصغّرة: معارك كرات، حلبات جليد، سباقات دبابات ومواجهات زعماء. العب بشخصيات كراش وكوكو وكورتكس وتايني وغيرهم وتحدّى الكل.\n\nلعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.",
+        "subtitle": "لعبة PS1 كلاسيكية مدمجة مع المحاكي",
+        "screenshotURLs": [
+          "https://ipastrong.pages.dev/assets/screens/crash-bash/1.jpg",
+          "https://ipastrong.pages.dev/assets/screens/crash-bash/2.jpg",
+          "https://ipastrong.pages.dev/assets/screens/crash-bash/3.jpg"
+        ],
+        "category": "games"
+      },
+      "seed": {
+        "id": "app-1796999992628",
+        "name": "Crash Bash",
+        "bundleIdentifier": "com.ikiraplus-ps1.crashbash",
+        "bundleId": "com.ikiraplus-ps1.crashbash",
+        "iconURL": "https://psxdatacenter.com/images/covers/U/C/SCUS-94570.jpg",
+        "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.",
+        "category": "ألعاب",
+        "_kiraSecondaryCategory": "ألعاب محاكيات",
+        "recommended": false,
+        "versions": [
+          {
+            "version": "1.0.0",
+            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/crash-bash_1.0.0",
+            "date": "2026-12-11",
+            "size": 117050531
+          }
+        ],
+        "version": "1.0.0",
+        "versionDate": "2026-12-11",
+        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/crash-bash_1.0.0",
+        "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/crash-bash_1.0.0",
+        "size": 117050531,
+        "addedAt": "2026-12-11",
+        "updatedAt": "2026-12-11",
+        "_sourceURL": "https://ikiraplus.pages.dev/IPA-AR.json",
+        "developerName": "IPA Strong"
+      },
+      "keys": [
+        "929ebca8e976bcc1"
+      ]
+    },
+    {
+      "urls": [
+        "https://dl.ikiraplus.workers.dev/dl/aladdin-1.0.0"
+      ],
+      "patch": {
+        "localizedDescription": "🧞 علاء الدين: انتقام نصيرة — مغامرة ديزني الكلاسيكية.\nنصيرة أخت جعفر تريد ترجّعه للحياة، وعلاء الدين لازم يوقفها! تنقّل بشوارع أغرابة والصحراء والقصور، قاتل بالسيف واجمع الجواهر ويا جاسمين وأبو والجني.\n\nلعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.",
+        "subtitle": "لعبة PS1 كلاسيكية مدمجة مع المحاكي",
+        "screenshotURLs": [
+          "https://ipastrong.pages.dev/assets/screens/aladdin-nasira/1.jpg",
+          "https://ipastrong.pages.dev/assets/screens/aladdin-nasira/2.jpg",
+          "https://ipastrong.pages.dev/assets/screens/aladdin-nasira/3.jpg"
+        ],
+        "category": "games"
+      },
+      "seed": {
+        "id": "app-1797007989265",
+        "name": "Disney's Aladdin in Nasira's Revenge",
+        "bundleIdentifier": "com.ikiraplus-ps1.disneysaladdininnasirasrevenge",
+        "bundleId": "com.ikiraplus-ps1.disneysaladdininnasirasrevenge",
+        "iconURL": "https://psxdatacenter.com/images/covers/P/D/SCES-03000.jpg",
+        "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.",
+        "category": "ألعاب",
+        "_kiraSecondaryCategory": "ألعاب محاكيات",
+        "recommended": false,
+        "versions": [
+          {
+            "version": "1.0.0",
+            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/aladdin-1.0.0",
+            "date": "2026-12-11",
+            "size": 448111008
+          }
+        ],
+        "version": "1.0.0",
+        "versionDate": "2026-12-11",
+        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/aladdin-1.0.0",
+        "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/aladdin-1.0.0",
+        "size": 448111008,
+        "addedAt": "2026-12-12",
+        "updatedAt": "2026-12-12",
+        "_sourceURL": "https://ikiraplus.pages.dev/IPA-AR.json",
+        "developerName": "IPA Strong"
+      },
+      "keys": [
+        "96b069fd26a25bf2"
+      ]
+    },
+    {
+      "urls": [
+        "https://dl.ikiraplus.workers.dev/dl/driver-2-v1.0.0"
+      ],
+      "patch": {
+        "localizedDescription": "🚗 درايفر 2 — مطاردات سيارات أسطورية.\nأنت المحقق تانر متخفّي بعالم العصابات. سوق بحرية بشوارع شيكاغو وهافانا ولاس فيغاس وريو، اهرب من الشرطة، ولأول مرة بالسلسلة انزل من سيارتك وبدّلها بأي سيارة بالشارع.\n\nلعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.",
+        "subtitle": "لعبة PS1 كلاسيكية مدمجة مع المحاكي",
+        "screenshotURLs": [
+          "https://ipastrong.pages.dev/assets/screens/driver-2/1.jpg",
+          "https://ipastrong.pages.dev/assets/screens/driver-2/2.jpg",
+          "https://ipastrong.pages.dev/assets/screens/driver-2/3.jpg"
+        ],
+        "category": "games"
+      },
+      "seed": {
+        "id": "app-1797009677307",
+        "name": "Driver 2",
+        "bundleIdentifier": "com.ikiraplus-ps1.driver2",
+        "bundleId": "com.ikiraplus-ps1.driver2",
+        "iconURL": "https://raw.githubusercontent.com/jamescook/psx-artwork/main/covers/SLUS/013/SLUS-01318.jpg",
+        "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.",
+        "category": "ألعاب",
+        "_kiraSecondaryCategory": "ألعاب محاكيات",
+        "recommended": false,
+        "versions": [
+          {
+            "version": "1.0.0",
+            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/driver-2-v1.0.0",
+            "date": "2026-12-11",
+            "size": 470599079
+          }
+        ],
+        "version": "1.0.0",
+        "versionDate": "2026-12-11",
+        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/driver-2-v1.0.0",
+        "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/driver-2-v1.0.0",
+        "size": 470599079,
+        "addedAt": "2026-12-12",
+        "updatedAt": "2026-12-12",
+        "_sourceURL": "https://ikiraplus.pages.dev/IPA-AR.json",
+        "developerName": "IPA Strong"
+      },
+      "keys": [
+        "9e52d5157ceae8c2"
+      ]
+    },
+    {
+      "urls": [
+        "https://dl.ikiraplus.workers.dev/dl/fifa-street-2-v1.0"
+      ],
+      "patch": {
+        "localizedDescription": "⚽ فيفا ستريت 2 — كرة شوارع ومهارات خيالية.\nمباريات 4 ضد 4 بملاعب الشوارع ويا نجوم مثل رونالدينيو ورونالدو وكريستيانو. سوّي حركات وتريكات بعصا المهارات، اهين الخصم بالكوبري وسجّل أهداف استعراضية.\n\nلعبة جهاز الـPSP مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n- ينصح بألعب بجهاز iPhone 11 فما فوق.",
+        "subtitle": "لعبة PSP كلاسيكية مدمجة مع المحاكي",
+        "screenshotURLs": [
+          "https://ipastrong.pages.dev/assets/screens/fifa-street-2/1.jpg",
+          "https://ipastrong.pages.dev/assets/screens/fifa-street-2/2.jpg",
+          "https://ipastrong.pages.dev/assets/screens/fifa-street-2/3.jpg"
+        ],
+        "category": "games"
+      },
+      "seed": {
+        "id": "app-1797014590331",
+        "name": "Fifa Street 2",
+        "bundleIdentifier": "com.ikiraplus-psp.fifastreet2",
+        "bundleId": "com.ikiraplus-psp.fifastreet2",
+        "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797014590331.png",
+        "localizedDescription": "لعبة جهاز الـPSP مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n- ينصح بألعب بجهاز iPhone 11 فما فوق.",
+        "category": "ألعاب",
+        "_kiraSecondaryCategory": "ألعاب محاكيات",
+        "recommended": false,
+        "versions": [
+          {
+            "version": "1.0",
+            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/fifa-street-2-v1.0",
+            "date": "2026-12-12",
+            "size": 242956872
+          }
+        ],
+        "version": "1.0",
+        "versionDate": "2026-12-12",
+        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/fifa-street-2-v1.0",
+        "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/fifa-street-2-v1.0",
+        "size": 242956872,
+        "addedAt": "2026-12-12",
+        "updatedAt": "2026-12-12",
+        "_sourceURL": "https://ikiraplus.pages.dev/IPA-AR.json",
+        "developerName": "IPA Strong"
+      },
+      "keys": [
+        "5c5ada4fd3d47510"
+      ]
+    },
+    {
+      "urls": [
+        "https://dl.ikiraplus.workers.dev/dl/fighting-force-1.0.0"
+      ],
+      "patch": {
+        "localizedDescription": "👊 فايتنغ فورس — قتال شوارع ثلاثي الأبعاد.\nاختار من أربع مقاتلين (هوك، ميس، سمشر، ألانا) وانزل على عصابات الدكتور زينغ. استخدم أي شي حولك كسلاح: براميل، كراسي، وحتى السيارات!\n\nلعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.",
+        "subtitle": "لعبة PS1 كلاسيكية مدمجة مع المحاكي",
+        "screenshotURLs": [
+          "https://ipastrong.pages.dev/assets/screens/fighting-force/1.jpg",
+          "https://ipastrong.pages.dev/assets/screens/fighting-force/2.jpg",
+          "https://ipastrong.pages.dev/assets/screens/fighting-force/3.jpg"
+        ],
+        "category": "games"
+      },
+      "seed": {
+        "id": "app-1797007933313",
+        "name": "Fighting Force",
+        "bundleIdentifier": "com.ikiraplus-ps1.fightingforce",
+        "bundleId": "com.ikiraplus-ps1.fightingforce",
+        "iconURL": "https://raw.githubusercontent.com/jamescook/psx-artwork/main/covers/SLUS/004/SLUS-00433.jpg",
+        "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.",
+        "category": "ألعاب",
+        "_kiraSecondaryCategory": "ألعاب محاكيات",
+        "recommended": false,
+        "versions": [
+          {
+            "version": "1.0.0",
+            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/fighting-force-1.0.0",
+            "date": "2026-12-11",
+            "size": 461938967
+          }
+        ],
+        "version": "1.0.0",
+        "versionDate": "2026-12-11",
+        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/fighting-force-1.0.0",
+        "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/fighting-force-1.0.0",
+        "size": 461938967,
+        "addedAt": "2026-12-12",
+        "updatedAt": "2026-12-12",
+        "_sourceURL": "https://ikiraplus.pages.dev/IPA-AR.json",
+        "developerName": "IPA Strong"
+      },
+      "keys": [
+        "99fb94cbdc73124a"
+      ]
+    },
+    {
+      "urls": [
+        "https://dl.ikiraplus.workers.dev/dl/medal-of-honor-1.0.0"
+      ],
+      "patch": {
+        "localizedDescription": "🎖️ ميدال أوف أونر (1999) — بداية أشهر سلسلة حرب عالمية.\nأنت الملازم جيمي باترسون بمهمات سرّية خلف خطوط العدو بالحرب العالمية الثانية: تخريب، تسلّل، وإنقاذ. لعبة تصويب منظور أول بأجواء سينمائية وموسيقى أسطورية.\n\nلعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.",
+        "subtitle": "لعبة PS1 كلاسيكية مدمجة مع المحاكي",
+        "screenshotURLs": [
+          "https://ipastrong.pages.dev/assets/screens/medal-of-honor/1.jpg",
+          "https://ipastrong.pages.dev/assets/screens/medal-of-honor/2.jpg",
+          "https://ipastrong.pages.dev/assets/screens/medal-of-honor/3.jpg",
+          "https://ipastrong.pages.dev/assets/screens/medal-of-honor/4.jpg"
+        ],
+        "category": "games"
+      },
+      "seed": {
+        "id": "app-1797011133519",
+        "name": "Medal Of Honor",
+        "bundleIdentifier": "com.ikiraplus-ps1.medalofhonor",
+        "bundleId": "com.ikiraplus-ps1.medalofhonor",
+        "iconURL": "https://psxdatacenter.com/images/covers/P/M/SLES-02471.jpg",
+        "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.",
+        "category": "ألعاب",
+        "_kiraSecondaryCategory": "ألعاب محاكيات",
+        "recommended": false,
+        "versions": [
+          {
+            "version": "1.0.0",
+            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/medal-of-honor-1.0.0",
+            "date": "2026-12-11",
+            "size": 536404095
+          }
+        ],
+        "version": "1.0.0",
+        "versionDate": "2026-12-11",
+        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/medal-of-honor-1.0.0",
+        "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/medal-of-honor-1.0.0",
+        "size": 536404095,
+        "addedAt": "2026-12-12",
+        "updatedAt": "2026-12-12",
+        "_sourceURL": "https://ikiraplus.pages.dev/IPA-AR.json",
+        "developerName": "IPA Strong"
+      },
+      "keys": [
+        "d522e5a76de4dc4b"
+      ]
+    },
+    {
+      "urls": [
+        "https://dl.ikiraplus.workers.dev/dl/pepsiman_1.0.0"
+      ],
+      "patch": {
+        "localizedDescription": "🥤 بيبسي مان — لعبة الركض الكلاسيكية المجنونة!\nركّض بأقصى سرعة بالشوارع، اقفز على السيارات وانزلق تحت العوائق، واجمع علب البيبسي حتى توصلها للعطشانين. بسيطة، سريعة، ومضحكة.\n\nلعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.",
+        "subtitle": "لعبة PS1 كلاسيكية مدمجة مع المحاكي",
+        "screenshotURLs": [
+          "https://ipastrong.pages.dev/assets/screens/pepsiman/1.jpg",
+          "https://ipastrong.pages.dev/assets/screens/pepsiman/2.jpg",
+          "https://ipastrong.pages.dev/assets/screens/pepsiman/3.jpg",
+          "https://ipastrong.pages.dev/assets/screens/pepsiman/4.jpg",
+          "https://ipastrong.pages.dev/assets/screens/pepsiman/5.jpg"
+        ],
+        "category": "games"
+      },
+      "seed": {
+        "id": "app-1796999952722",
+        "name": "Pepsiman",
+        "bundleIdentifier": "com.ikiraplus-ps1.pepsiman",
+        "bundleId": "com.ikiraplus-ps1.pepsiman",
+        "iconURL": "https://psxdatacenter.com/images/covers/J/P/SLPS-01762.jpg",
+        "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.",
+        "category": "ألعاب",
+        "_kiraSecondaryCategory": "ألعاب محاكيات",
+        "recommended": false,
+        "versions": [
+          {
+            "version": "1.0.0",
+            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pepsiman_1.0.0",
+            "date": "2026-12-11",
+            "size": 146395885
+          }
+        ],
+        "version": "1.0.0",
+        "versionDate": "2026-12-11",
+        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pepsiman_1.0.0",
+        "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/pepsiman_1.0.0",
+        "size": 146395885,
+        "addedAt": "2026-12-11",
+        "updatedAt": "2026-12-11",
+        "_sourceURL": "https://ikiraplus.pages.dev/IPA-AR.json",
+        "developerName": "IPA Strong"
+      },
+      "keys": [
+        "81139d3475b216ee"
+      ]
+    },
+    {
+      "urls": [
+        "https://dl.ikiraplus.workers.dev/dl/tekken3_v1.0.0"
+      ],
+      "patch": {
+        "localizedDescription": "🥋 تيكن 3 — من أعظم ألعاب القتال بالتاريخ.\nجين كازاما، هوارانغ، إيدي، شياويو، نينا، لاو، هيهاتشي وغيرهم. وضع القصة، وضع Tekken Force، والكرة الشاطئية Tekken Ball. حركات وكومبوات بلا نهاية.\n\nلعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.",
+        "subtitle": "لعبة PS1 كلاسيكية مدمجة مع المحاكي",
+        "screenshotURLs": [
+          "https://ipastrong.pages.dev/assets/screens/tekken-3/1.jpg",
+          "https://ipastrong.pages.dev/assets/screens/tekken-3/2.jpg",
+          "https://ipastrong.pages.dev/assets/screens/tekken-3/3.jpg",
+          "https://ipastrong.pages.dev/assets/screens/tekken-3/4.jpg"
+        ],
+        "category": "games"
+      },
+      "seed": {
+        "id": "app-1796999917741",
+        "name": "Tekken 3",
+        "bundleIdentifier": "com.ikiraplus-ps1.tekken3",
+        "bundleId": "com.ikiraplus-ps1.tekken3",
+        "iconURL": "https://raw.githubusercontent.com/jamescook/psx-artwork/main/covers/SLUS/004/SLUS-00402.jpg",
+        "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.",
+        "category": "ألعاب",
+        "_kiraSecondaryCategory": "ألعاب محاكيات",
+        "recommended": false,
+        "versions": [
+          {
+            "version": "1.0.0",
+            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tekken3_v1.0.0",
+            "date": "2026-12-11",
+            "size": 508068236
+          }
+        ],
+        "version": "1.0.0",
+        "versionDate": "2026-12-11",
+        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tekken3_v1.0.0",
+        "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/tekken3_v1.0.0",
+        "size": 508068236,
+        "addedAt": "2026-12-11",
+        "updatedAt": "2026-12-11",
+        "_sourceURL": "https://ikiraplus.pages.dev/IPA-AR.json",
+        "developerName": "IPA Strong"
+      },
+      "keys": [
+        "07b9fdb521fad3ce"
+      ]
+    },
+    {
+      "urls": [
+        "https://dl.ikiraplus.workers.dev/dl/winning-eleven-2002-v1.0.0"
+      ],
+      "patch": {
+        "localizedDescription": "⚽ وينينغ إليفن 2002 — كرة البلايستيشن 1 الأسطورية.\nالجيل الذهبي من كونامي: منتخبات وأندية، ماستر ليغ، كؤوس دولية ومباريات ودية. لعب واقعي وتمريرات وتسديدات ما تنمل منها.\n\nلعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.",
+        "subtitle": "لعبة PS1 كلاسيكية مدمجة مع المحاكي",
+        "screenshotURLs": [
+          "https://ipastrong.pages.dev/assets/screens/winning-eleven-2002/1.jpg",
+          "https://ipastrong.pages.dev/assets/screens/winning-eleven-2002/2.jpg",
+          "https://ipastrong.pages.dev/assets/screens/winning-eleven-2002/3.jpg"
+        ],
+        "category": "games"
+      },
+      "seed": {
+        "id": "app-1797000026830",
+        "name": "Winning Eleven 2002",
+        "bundleIdentifier": "com.ikiraplus-ps1.winningeleven2002",
+        "bundleId": "com.ikiraplus-ps1.winningeleven2002",
+        "iconURL": "https://psxdatacenter.com/images/covers/J/W/SLPM-87056.jpg",
+        "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.",
+        "category": "ألعاب",
+        "_kiraSecondaryCategory": "ألعاب محاكيات",
+        "recommended": false,
+        "versions": [
+          {
+            "version": "1.0.0",
+            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/winning-eleven-2002-v1.0.0",
+            "date": "2026-12-11",
+            "size": 357657310
+          }
+        ],
+        "version": "1.0.0",
+        "versionDate": "2026-12-11",
+        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/winning-eleven-2002-v1.0.0",
+        "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/winning-eleven-2002-v1.0.0",
+        "size": 357657310,
+        "addedAt": "2026-12-11",
+        "updatedAt": "2026-12-11",
+        "_sourceURL": "https://ikiraplus.pages.dev/IPA-AR.json",
+        "developerName": "IPA Strong"
+      },
+      "keys": [
+        "96659bbbe536a4e8"
+      ]
+    },
+    {
+      "urls": [
+        "https://dl.ikiraplus.workers.dev/dl/wwf-smackdown-2-v1.0.0"
+      ],
+      "patch": {
+        "localizedDescription": "🤼 سماك داون 2: Know Your Role — مصارعة WWF الذهبية.\nذا روك، ستون كولد، أندرتيكر، كين، تريبل إتش وغيرهم. نزالات Ladder وTable وHell in a Cell، وضع موسم كامل، وصنع مصارعك الخاص.\n\nلعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.",
+        "subtitle": "لعبة PS1 كلاسيكية مدمجة مع المحاكي",
+        "screenshotURLs": [
+          "https://ipastrong.pages.dev/assets/screens/wwf-smackdown-2/1.jpg",
+          "https://ipastrong.pages.dev/assets/screens/wwf-smackdown-2/2.jpg",
+          "https://ipastrong.pages.dev/assets/screens/wwf-smackdown-2/3.jpg"
+        ],
+        "category": "games"
+      },
+      "seed": {
+        "id": "app-1797012385537",
+        "name": "Wwf Smackdown 2",
+        "bundleIdentifier": "com.ikiraplus-ps1.wwfsmackdown2knowyourrole",
+        "bundleId": "com.ikiraplus-ps1.wwfsmackdown2knowyourrole",
+        "iconURL": "https://raw.githubusercontent.com/jamescook/psx-artwork/main/covers/SLUS/012/SLUS-01234.jpg",
+        "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.",
+        "category": "ألعاب",
+        "_kiraSecondaryCategory": "ألعاب محاكيات",
+        "recommended": false,
+        "versions": [
+          {
+            "version": "1.0.0",
+            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/wwf-smackdown-2-v1.0.0",
+            "date": "2026-12-11",
+            "size": 571368838
+          }
+        ],
+        "version": "1.0.0",
+        "versionDate": "2026-12-11",
+        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/wwf-smackdown-2-v1.0.0",
+        "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/wwf-smackdown-2-v1.0.0",
+        "size": 571368838,
+        "addedAt": "2026-12-12",
+        "updatedAt": "2026-12-12",
+        "_sourceURL": "https://ikiraplus.pages.dev/IPA-AR.json",
+        "developerName": "IPA Strong"
+      },
+      "keys": [
+        "f52bbf0b74d8bb26"
+      ]
+    },
+    {
+      "urls": [
+        "https://dl.ikiraplus.workers.dev/dl/assassins-creed-bloodlines-1.0.0"
+      ],
+      "patch": {
+        "localizedDescription": "🗡️ أساسنز كريد: بلودلاينز — مغامرة ألطاير بعد الجزء الأول.\nلاحق فرسان الهيكل بجزيرة قبرص، تسلّق المباني، اغتيل بصمت وقاتل بالسيف. قصة تكمّل أحداث أساسنز كريد 1 مباشرة.\n\nلعبة جهاز الـPSP مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n- ينصح بألعب بجهاز iPhone 11 فما فوق.",
+        "subtitle": "لعبة PSP كلاسيكية مدمجة مع المحاكي",
+        "screenshotURLs": [
+          "https://ipastrong.pages.dev/assets/screens/ac-bloodlines/1.jpg",
+          "https://ipastrong.pages.dev/assets/screens/ac-bloodlines/2.jpg",
+          "https://ipastrong.pages.dev/assets/screens/ac-bloodlines/3.jpg",
+          "https://ipastrong.pages.dev/assets/screens/ac-bloodlines/4.jpg"
+        ],
+        "category": "games"
+      },
+      "seed": {
+        "id": "app-1797058744909",
+        "name": "Assassin's Creed: Bloodlines",
+        "bundleIdentifier": "com.ikiraplus-psp.assassinscreedbloodlines",
+        "bundleId": "com.ikiraplus-psp.assassinscreedbloodlines",
+        "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797058744909.png",
+        "localizedDescription": "لعبة جهاز الـPSP مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n- ينصح بألعب بجهاز iPhone 11 فما فوق.",
+        "category": "ألعاب",
+        "_kiraSecondaryCategory": "ألعاب محاكيات",
+        "recommended": false,
+        "versions": [
+          {
+            "version": "1.0.0",
+            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/assassins-creed-bloodlines-1.0.0",
+            "date": "2026-12-12",
+            "size": 572671938
+          }
+        ],
+        "version": "1.0.0",
+        "versionDate": "2026-12-12",
+        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/assassins-creed-bloodlines-1.0.0",
+        "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/assassins-creed-bloodlines-1.0.0",
+        "size": 572671938,
+        "addedAt": "2026-12-12",
+        "updatedAt": "2026-12-12",
+        "_sourceURL": "https://ikiraplus.pages.dev/IPA-AR.json",
+        "developerName": "IPA Strong"
+      },
+      "keys": [
+        "7edf9f2d2e344a0d"
+      ]
+    },
+    {
+      "urls": [
+        "https://dl.ikiraplus.workers.dev/dl/crash-of-thetitans_1.0.0"
+      ],
+      "patch": {
+        "localizedDescription": "💥 كراش أوف ذا تايتنز — كراش يركب الوحوش!\nكورتكس حوّل مخلوقات الجزيرة لوحوش (Titans)، وكراش يقدر يسيطر عليها ويستخدم قوّتها. قتال ومنصّات وأجواء كرتونية حلوة لإنقاذ أخته كوكو.\n\nلعبة جهاز الـPSP مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n- ينصح بألعب بجهاز iPhone 11 فما فوق.",
+        "subtitle": "لعبة PSP كلاسيكية مدمجة مع المحاكي",
+        "screenshotURLs": [
+          "https://ipastrong.pages.dev/assets/screens/crash-titans/1.jpg",
+          "https://ipastrong.pages.dev/assets/screens/crash-titans/2.jpg",
+          "https://ipastrong.pages.dev/assets/screens/crash-titans/3.jpg",
+          "https://ipastrong.pages.dev/assets/screens/crash-titans/4.jpg"
+        ],
+        "category": "games"
+      },
+      "seed": {
+        "id": "app-1797055333391",
+        "name": "Crash of The Titans",
+        "bundleIdentifier": "com.ikiraplus-psp.crashofthetitans",
+        "bundleId": "com.ikiraplus-psp.crashofthetitans",
+        "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797055333391.png",
+        "localizedDescription": "لعبة جهاز الـPSP مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n- ينصح بألعب بجهاز iPhone 11 فما فوق.",
+        "category": "ألعاب",
+        "_kiraSecondaryCategory": "ألعاب محاكيات",
+        "recommended": false,
+        "versions": [
+          {
+            "version": "1.0.0",
+            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/crash-of-thetitans_1.0.0",
+            "date": "2026-12-12",
+            "size": 601523933
+          }
+        ],
+        "version": "1.0.0",
+        "versionDate": "2026-12-12",
+        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/crash-of-thetitans_1.0.0",
+        "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/crash-of-thetitans_1.0.0",
+        "size": 601523933,
+        "addedAt": "2026-12-12",
+        "updatedAt": "2026-12-12",
+        "_sourceURL": "https://ikiraplus.pages.dev/IPA-AR.json",
+        "developerName": "IPA Strong"
+      },
+      "keys": [
+        "9881f29e2cc25193"
+      ]
+    },
+    {
+      "urls": [
+        "https://dl.ikiraplus.workers.dev/dl/crash-tag-team-racing_1.0.0"
+      ],
+      "patch": {
+        "localizedDescription": "🏎️ كراش تاغ تيم ريسنغ — سباقات كراش بأسلوب جديد.\nادمج سيارتك ويا سيارة خصمك (Clash) وحوّلها لمدفع! حلبات مليانة اختصارات، أسلحة ومفاجآت، ووضع مغامرة تتجوّل بيه بالحديقة.\n\nلعبة جهاز الـPSP مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n- ينصح بألعب بجهاز iPhone 11 فما فوق.",
+        "subtitle": "لعبة PSP كلاسيكية مدمجة مع المحاكي",
+        "screenshotURLs": [
+          "https://ipastrong.pages.dev/assets/screens/crash-ttr/1.jpg",
+          "https://ipastrong.pages.dev/assets/screens/crash-ttr/2.jpg",
+          "https://ipastrong.pages.dev/assets/screens/crash-ttr/3.jpg"
+        ],
+        "category": "games"
+      },
+      "seed": {
+        "id": "app-1797061314264",
+        "name": "Crash Tag Team Racing",
+        "bundleIdentifier": "com.ikiraplus-psp.crashtagteamracing",
+        "bundleId": "com.ikiraplus-psp.crashtagteamracing",
+        "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797061314264.png",
+        "localizedDescription": "لعبة جهاز الـPSP مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n- ينصح بألعب بجهاز iPhone 11 فما فوق.",
+        "category": "ألعاب",
+        "_kiraSecondaryCategory": "ألعاب محاكيات",
+        "recommended": false,
+        "versions": [
+          {
+            "version": "1.0.0",
+            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/crash-tag-team-racing_1.0.0",
+            "date": "2026-12-12",
+            "size": 979592787
+          }
+        ],
+        "version": "1.0.0",
+        "versionDate": "2026-12-12",
+        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/crash-tag-team-racing_1.0.0",
+        "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/crash-tag-team-racing_1.0.0",
+        "size": 979592787,
+        "addedAt": "2026-12-12",
+        "updatedAt": "2026-12-12",
+        "_sourceURL": "https://ikiraplus.pages.dev/IPA-AR.json",
+        "developerName": "IPA Strong"
+      },
+      "keys": [
+        "791f23782d6a3032"
+      ]
+    },
+    {
+      "urls": [
+        "https://dl.ikiraplus.workers.dev/dl/fifa-14-v1.0.0"
+      ],
+      "patch": {
+        "localizedDescription": "⚽ فيفا 14 — كرة القدم الرسمية على الـPSP.\nأندية ودوريات مرخّصة ونجوم مثل ميسي ونيمار وريبيري. مباريات سريعة، بطولات، ووضع Be A Pro. أفضل تجربة فيفا محمولة.\n\nلعبة جهاز الـPSP مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n- ينصح بألعب بجهاز iPhone 11 فما فوق.",
+        "subtitle": "لعبة PSP كلاسيكية مدمجة مع المحاكي",
+        "screenshotURLs": [
+          "https://ipastrong.pages.dev/assets/screens/fifa-14/1.jpg",
+          "https://ipastrong.pages.dev/assets/screens/fifa-14/2.jpg",
+          "https://ipastrong.pages.dev/assets/screens/fifa-14/3.jpg",
+          "https://ipastrong.pages.dev/assets/screens/fifa-14/4.jpg"
+        ],
+        "category": "games"
+      },
+      "seed": {
+        "id": "app-1797055573007",
+        "name": "Fifa 14",
+        "bundleIdentifier": "com.ikiraplus-psp.fifa14",
+        "bundleId": "com.ikiraplus-psp.fifa14",
+        "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797055573007.png",
+        "localizedDescription": "لعبة جهاز الـPSP مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n- ينصح بألعب بجهاز iPhone 11 فما فوق.",
+        "category": "ألعاب",
+        "_kiraSecondaryCategory": "ألعاب محاكيات",
+        "recommended": false,
+        "versions": [
+          {
+            "version": "1.0.0",
+            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/fifa-14-v1.0.0",
+            "date": "2026-12-12",
+            "size": 802194794
+          }
+        ],
+        "version": "1.0.0",
+        "versionDate": "2026-12-12",
+        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/fifa-14-v1.0.0",
+        "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/fifa-14-v1.0.0",
+        "size": 802194794,
+        "addedAt": "2026-12-12",
+        "updatedAt": "2026-12-12",
+        "_sourceURL": "https://ikiraplus.pages.dev/IPA-AR.json",
+        "developerName": "IPA Strong"
+      },
+      "keys": [
+        "08a29b127ecefd4b"
+      ]
+    },
+    {
+      "urls": [
+        "https://dl.ikiraplus.workers.dev/dl/god-of-war-chains-of-olympus_1.0.0"
+      ],
+      "patch": {
+        "localizedDescription": "⚔️ غاد أوف وور: سلاسل الأوليمب — قبل أحداث الجزء الأول.\nكريتوس خادم الآلهة يواجه وحوش الأساطير الإغريقية، ويوقف الإله مورفيوس الي نوّم العالم. قتال عنيف بسلاسل الشفرات وزعماء عملاقة.\n\nلعبة جهاز الـPSP مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n- ينصح بألعب بجهاز iPhone 13 فما فوق.",
+        "subtitle": "لعبة PSP كلاسيكية مدمجة مع المحاكي",
+        "screenshotURLs": [
+          "https://ipastrong.pages.dev/assets/screens/god-of-war-chains/1.jpg",
+          "https://ipastrong.pages.dev/assets/screens/god-of-war-chains/2.jpg",
+          "https://ipastrong.pages.dev/assets/screens/god-of-war-chains/3.jpg",
+          "https://ipastrong.pages.dev/assets/screens/god-of-war-chains/4.jpg"
+        ],
+        "category": "games"
+      },
+      "seed": {
+        "id": "app-1797054867066",
+        "name": "God Of War: Chains of Olympus",
+        "bundleIdentifier": "com.ikiraplus-psp.godofwarchainsofolympus",
+        "bundleId": "com.ikiraplus-psp.godofwarchainsofolympus",
+        "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797054867066.png",
+        "localizedDescription": "لعبة جهاز الـPSP مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n- ينصح بألعب بجهاز iPhone 13 فما فوق.",
+        "category": "ألعاب",
+        "_kiraSecondaryCategory": "ألعاب محاكيات",
+        "recommended": false,
+        "versions": [
+          {
+            "version": "1.0.0",
+            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/god-of-war-chains-of-olympus_1.0.0",
+            "date": "2026-12-12",
+            "size": 1253428478
+          }
+        ],
+        "version": "1.0.0",
+        "versionDate": "2026-12-12",
+        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/god-of-war-chains-of-olympus_1.0.0",
+        "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/god-of-war-chains-of-olympus_1.0.0",
+        "size": 1253428478,
+        "addedAt": "2026-12-12",
+        "updatedAt": "2026-12-12",
+        "_sourceURL": "https://ikiraplus.pages.dev/IPA-AR.json",
+        "developerName": "IPA Strong"
+      },
+      "keys": [
+        "2b4667f48e9026bb"
+      ]
+    },
+    {
+      "urls": [
+        "https://dl.ikiraplus.workers.dev/dl/god-of-war-ghost-of-sparta_1.0.0"
+      ],
+      "patch": {
+        "localizedDescription": "⚔️ غاد أوف وور: شبح سبارتا — رحلة كريتوس للبحث عن أخوه.\nمن أتلانتس الغارقة لأعماق الموت، كريتوس يكشف سر ماضيه. من أقوى ألعاب الـPSP بالرسوم والقتال والقصة.\n\nلعبة جهاز الـPSP مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n- ينصح بألعب بجهاز iPhone 13 فما فوق.",
+        "subtitle": "لعبة PSP كلاسيكية مدمجة مع المحاكي",
+        "screenshotURLs": [
+          "https://ipastrong.pages.dev/assets/screens/god-of-war-sparta/1.jpg",
+          "https://ipastrong.pages.dev/assets/screens/god-of-war-sparta/2.jpg",
+          "https://ipastrong.pages.dev/assets/screens/god-of-war-sparta/3.jpg",
+          "https://ipastrong.pages.dev/assets/screens/god-of-war-sparta/4.jpg"
+        ],
+        "category": "games"
+      },
+      "seed": {
+        "id": "app-1797054924219",
+        "name": "God Of War: Ghost of Sparta",
+        "bundleIdentifier": "com.ikiraplus-psp.godofwarghostofsparta",
+        "bundleId": "com.ikiraplus-psp.godofwarghostofsparta",
+        "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797054924219.png",
+        "localizedDescription": "لعبة جهاز الـPSP مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n- ينصح بألعب بجهاز iPhone 13 فما فوق.",
+        "category": "ألعاب",
+        "_kiraSecondaryCategory": "ألعاب محاكيات",
+        "recommended": false,
+        "versions": [
+          {
+            "version": "1.0.0",
+            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/god-of-war-ghost-of-sparta_1.0.0",
+            "date": "2026-12-12",
+            "size": 1240699588
+          }
+        ],
+        "version": "1.0.0",
+        "versionDate": "2026-12-12",
+        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/god-of-war-ghost-of-sparta_1.0.0",
+        "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/god-of-war-ghost-of-sparta_1.0.0",
+        "size": 1240699588,
+        "addedAt": "2026-12-12",
+        "updatedAt": "2026-12-12",
+        "_sourceURL": "https://ikiraplus.pages.dev/IPA-AR.json",
+        "developerName": "IPA Strong"
+      },
+      "keys": [
+        "25950ed0ff8d9c22"
+      ]
+    },
+    {
+      "urls": [
+        "https://dl.ikiraplus.workers.dev/dl/gta-vice-city-stories_1.0.0"
+      ],
+      "patch": {
+        "localizedDescription": "🌴 جي تي أي فايس ستي ستوريز — رجعة لفايس ستي بالثمانينات.\nأنت فيك فانس، جندي ينجر لعالم الجريمة. ابنِ إمبراطوريتك، سوق السيارات والطيارات والقوارب بمدينة مفتوحة مليانة مهمات وموسيقى الثمانينات.\n\nلعبة جهاز الـPSP مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n- ينصح بألعب بجهاز iPhone 11 فما فوق.",
+        "subtitle": "لعبة PSP كلاسيكية مدمجة مع المحاكي",
+        "screenshotURLs": [
+          "https://ipastrong.pages.dev/assets/screens/gta-vcs/1.jpg",
+          "https://ipastrong.pages.dev/assets/screens/gta-vcs/2.jpg",
+          "https://ipastrong.pages.dev/assets/screens/gta-vcs/3.jpg"
+        ],
+        "category": "games"
+      },
+      "seed": {
+        "id": "app-1797061522921",
+        "name": "Gta Vice City Stories",
+        "bundleIdentifier": "com.ikiraplus-psp.grandtheftautovicecitystories",
+        "bundleId": "com.ikiraplus-psp.grandtheftautovicecitystories",
+        "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797061522921.png",
+        "localizedDescription": "لعبة جهاز الـPSP مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n- ينصح بألعب بجهاز iPhone 11 فما فوق.",
+        "category": "ألعاب",
+        "_kiraSecondaryCategory": "ألعاب محاكيات",
+        "recommended": false,
+        "versions": [
+          {
+            "version": "1.0.0",
+            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/gta-vice-city-stories_1.0.0",
+            "date": "2026-12-12",
+            "size": 947343819
+          }
+        ],
+        "version": "1.0.0",
+        "versionDate": "2026-12-12",
+        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/gta-vice-city-stories_1.0.0",
+        "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/gta-vice-city-stories_1.0.0",
+        "size": 947343819,
+        "addedAt": "2026-12-12",
+        "updatedAt": "2026-12-12",
+        "_sourceURL": "https://ikiraplus.pages.dev/IPA-AR.json",
+        "developerName": "IPA Strong"
+      },
+      "keys": [
+        "ff9e7264e4235d19"
+      ]
+    },
+    {
+      "urls": [
+        "https://dl.ikiraplus.workers.dev/dl/mortal-kombat-unchained_1.0.0"
+      ],
+      "patch": {
+        "localizedDescription": "🩸 مورتال كومبات أنتشيند — قتال دموي وفاتاليتي!\nأكثر من 30 مقاتل، كل واحد بثلاث أساليب قتال. وضع Konquest، ألعاب مصغّرة مثل Puzzle Kombat، وحركات الإعدام الشهيرة.\n\nلعبة جهاز الـPSP مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n- ينصح بألعب بجهاز iPhone 11 فما فوق.",
+        "subtitle": "لعبة PSP كلاسيكية مدمجة مع المحاكي",
+        "screenshotURLs": [
+          "https://ipastrong.pages.dev/assets/screens/mk-unchained/1.jpg",
+          "https://ipastrong.pages.dev/assets/screens/mk-unchained/2.jpg",
+          "https://ipastrong.pages.dev/assets/screens/mk-unchained/3.jpg",
+          "https://ipastrong.pages.dev/assets/screens/mk-unchained/4.jpg"
+        ],
+        "category": "games"
+      },
+      "seed": {
+        "id": "app-1797055210804",
+        "name": "Mortal Kombat Unchained",
+        "bundleIdentifier": "com.ikiraplus-psp.mortalkombatunchained",
+        "bundleId": "com.ikiraplus-psp.mortalkombatunchained",
+        "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797055210804.png",
+        "localizedDescription": "لعبة جهاز الـPSP مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n- ينصح بألعب بجهاز iPhone 11 فما فوق.",
+        "category": "ألعاب",
+        "_kiraSecondaryCategory": "ألعاب محاكيات",
+        "recommended": false,
+        "versions": [
+          {
+            "version": "1.0.0",
+            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/mortal-kombat-unchained_1.0.0",
+            "date": "2026-12-12",
+            "size": 992355855
+          }
+        ],
+        "version": "1.0.0",
+        "versionDate": "2026-12-12",
+        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/mortal-kombat-unchained_1.0.0",
+        "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/mortal-kombat-unchained_1.0.0",
+        "size": 992355855,
+        "addedAt": "2026-12-12",
+        "updatedAt": "2026-12-12",
+        "_sourceURL": "https://ikiraplus.pages.dev/IPA-AR.json",
+        "developerName": "IPA Strong"
+      },
+      "keys": [
+        "b533c7702c021ebf"
+      ]
+    },
+    {
+      "urls": [
+        "https://dl.ikiraplus.workers.dev/dl/pes-2014-v1.0.0"
+      ],
+      "patch": {
+        "localizedDescription": "⚽ بيس 2014 — كونامي على الـPSP.\nأندية أوروبية وماستر ليغ ودوري أبطال، ولاعبين مثل ميسي وإبراهيموفيتش. تحكّم سلس ولعب جماعي ممتع.\n\nلعبة جهاز الـPSP مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n- ينصح بألعب بجهاز iPhone 11 فما فوق.",
+        "subtitle": "لعبة PSP كلاسيكية مدمجة مع المحاكي",
+        "screenshotURLs": [
+          "https://ipastrong.pages.dev/assets/screens/pes-2014/1.jpg",
+          "https://ipastrong.pages.dev/assets/screens/pes-2014/2.jpg",
+          "https://ipastrong.pages.dev/assets/screens/pes-2014/3.jpg"
+        ],
+        "category": "games"
+      },
+      "seed": {
+        "id": "app-1797054760900",
+        "name": "Pes 2014",
+        "bundleIdentifier": "com.ikiraplus-psp.pes2014",
+        "bundleId": "com.ikiraplus-psp.pes2014",
+        "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797054760900.png",
+        "localizedDescription": "لعبة جهاز الـPSP مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n- ينصح بألعب بجهاز iPhone 11 فما فوق.",
+        "category": "ألعاب",
+        "_kiraSecondaryCategory": "ألعاب محاكيات",
+        "recommended": false,
+        "versions": [
+          {
+            "version": "1.0.0",
+            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pes-2014-v1.0.0",
+            "date": "2026-12-12",
+            "size": 1054221602
+          }
+        ],
+        "version": "1.0.0",
+        "versionDate": "2026-12-12",
+        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pes-2014-v1.0.0",
+        "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/pes-2014-v1.0.0",
+        "size": 1054221602,
+        "addedAt": "2026-12-12",
+        "updatedAt": "2026-12-12",
+        "_sourceURL": "https://ikiraplus.pages.dev/IPA-AR.json",
+        "developerName": "IPA Strong"
+      },
+      "keys": [
+        "d5adaea3bc4b468a"
+      ]
+    },
+    {
+      "urls": [
+        "https://dl.ikiraplus.workers.dev/dl/pro-evolution-soccer-6-v1.0.0"
+      ],
+      "patch": {
+        "localizedDescription": "⚽ برو إيفولوشن سوكر 6 — الجيل الذهبي للبيس.\nروني، رونالدينيو، إيتو وميسي الشاب! ماستر ليغ، بطولات، ومباريات بأسلوب PES 6 الي يحبّه الكل.\n\nلعبة جهاز الـPSP مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n- ينصح بألعب بجهاز iPhone 11 فما فوق.",
+        "subtitle": "لعبة PSP كلاسيكية مدمجة مع المحاكي",
+        "screenshotURLs": [
+          "https://ipastrong.pages.dev/assets/screens/pes-6/1.jpg",
+          "https://ipastrong.pages.dev/assets/screens/pes-6/2.jpg",
+          "https://ipastrong.pages.dev/assets/screens/pes-6/3.jpg",
+          "https://ipastrong.pages.dev/assets/screens/pes-6/4.jpg"
+        ],
+        "category": "games"
+      },
+      "seed": {
+        "id": "app-1797055407448",
+        "name": "Pro Evolution Soccer 6",
+        "bundleIdentifier": "com.ikiraplus-psp.proevolutionsoccer6",
+        "bundleId": "com.ikiraplus-psp.proevolutionsoccer6",
+        "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797055407448.png",
+        "localizedDescription": "لعبة جهاز الـPSP مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n- ينصح بألعب بجهاز iPhone 11 فما فوق.",
+        "category": "ألعاب",
+        "_kiraSecondaryCategory": "ألعاب محاكيات",
+        "recommended": false,
+        "versions": [
+          {
+            "version": "1.0.0",
+            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pro-evolution-soccer-6-v1.0.0",
+            "date": "2026-12-12",
+            "size": 871217004
+          }
+        ],
+        "version": "1.0.0",
+        "versionDate": "2026-12-12",
+        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pro-evolution-soccer-6-v1.0.0",
+        "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/pro-evolution-soccer-6-v1.0.0",
+        "size": 871217004,
+        "addedAt": "2026-12-12",
+        "updatedAt": "2026-12-12",
+        "_sourceURL": "https://ikiraplus.pages.dev/IPA-AR.json",
+        "developerName": "IPA Strong"
+      },
+      "keys": [
+        "db0bc29693190ef7"
+      ]
+    },
+    {
+      "urls": [
+        "https://dl.ikiraplus.workers.dev/dl/resident-evil-2-v1.0.0"
+      ],
+      "patch": {
+        "localizedDescription": "🧟 ريزدنت إيفل 2 — سيناريو ليون.\nأول يوم شغل للشرطي ليون كينيدي برَكون ستي الي صارت مدينة زومبي. ألغاز، رعب، ذخيرة قليلة، ومركز شرطة مليان أسرار. كلاسيكية الرعب الأشهر.\n\nلعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.",
+        "subtitle": "لعبة PS1 كلاسيكية مدمجة مع المحاكي",
+        "screenshotURLs": [
+          "https://ipastrong.pages.dev/assets/screens/re2-leon/1.jpg",
+          "https://ipastrong.pages.dev/assets/screens/re2-leon/2.jpg",
+          "https://ipastrong.pages.dev/assets/screens/re2-leon/3.jpg"
+        ],
+        "category": "games"
+      },
+      "seed": {
+        "id": "app-1797058614284",
+        "name": "Resident Evil 2 Lion",
+        "bundleIdentifier": "com.ikiraplus-ps1.residentevil2",
+        "bundleId": "com.ikiraplus-ps1.residentevil2",
+        "iconURL": "https://raw.githubusercontent.com/jamescook/psx-artwork/main/covers/SLES/009/SLES-00972.jpg",
+        "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.",
+        "category": "ألعاب",
+        "_kiraSecondaryCategory": "ألعاب محاكيات",
+        "recommended": false,
+        "versions": [
+          {
+            "version": "1.0.0",
+            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/resident-evil-2-v1.0.0",
+            "date": "2026-12-12",
+            "size": 403050417
+          }
+        ],
+        "version": "1.0.0",
+        "versionDate": "2026-12-12",
+        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/resident-evil-2-v1.0.0",
+        "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/resident-evil-2-v1.0.0",
+        "size": 403050417,
+        "addedAt": "2026-12-12",
+        "updatedAt": "2026-12-12",
+        "_sourceURL": "https://ikiraplus.pages.dev/IPA-AR.json",
+        "developerName": "IPA Strong"
+      },
+      "keys": [
+        "e2314e82e04a27e2"
+      ]
+    },
+    {
+      "urls": [
+        "https://dl.ikiraplus.workers.dev/dl/tomb-raider-1.0.0"
+      ],
+      "patch": {
+        "localizedDescription": "🏺 تومب رايدر (1996) — بداية لارا كروفت!\nاستكشف مقابر بيرو واليونان ومصر وأتلانتس، حلّ الألغاز، اقفز وتسلّق، وواجه الذئاب والدببة وحتى الديناصور للبحث عن قطع السيون.\n\nلعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.",
+        "subtitle": "لعبة PS1 كلاسيكية مدمجة مع المحاكي",
+        "screenshotURLs": [
+          "https://ipastrong.pages.dev/assets/screens/tomb-raider-ps1/1.jpg",
+          "https://ipastrong.pages.dev/assets/screens/tomb-raider-ps1/2.jpg",
+          "https://ipastrong.pages.dev/assets/screens/tomb-raider-ps1/3.jpg",
+          "https://ipastrong.pages.dev/assets/screens/tomb-raider-ps1/4.jpg"
+        ],
+        "category": "games"
+      },
+      "seed": {
+        "id": "app-1797058647470",
+        "name": "Tomb Raider",
+        "bundleIdentifier": "com.ikiraplus-ps1.tombraider",
+        "bundleId": "com.ikiraplus-ps1.tombraider",
+        "iconURL": "https://raw.githubusercontent.com/jamescook/psx-artwork/main/covers/SLUS/001/SLUS-00152.jpg",
+        "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.",
+        "category": "ألعاب",
+        "_kiraSecondaryCategory": "ألعاب محاكيات",
+        "recommended": false,
+        "versions": [
+          {
+            "version": "1.0.0",
+            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tomb-raider-1.0.0",
+            "date": "2026-12-12",
+            "size": 429059368
+          }
+        ],
+        "version": "1.0.0",
+        "versionDate": "2026-12-12",
+        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tomb-raider-1.0.0",
+        "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/tomb-raider-1.0.0",
+        "size": 429059368,
+        "addedAt": "2026-12-12",
+        "updatedAt": "2026-12-12",
+        "_sourceURL": "https://ikiraplus.pages.dev/IPA-AR.json",
+        "developerName": "IPA Strong"
+      },
+      "keys": [
+        "555fac10436b588b"
+      ]
+    },
+    {
+      "urls": [
+        "https://dl.ikiraplus.workers.dev/dl/wwe-smack-down-vs-raw-2011-v1.0.0"
+      ],
+      "patch": {
+        "localizedDescription": "🤼 سماك داون ضد رو 2011 — مصارعة WWE على الـPSP.\nجون سينا، أندرتيكر، راندي أورتن وغيرهم. وضع Road to WrestleMania، نزالات Hell in a Cell وTLC، وصنع مصارعك الخاص.\n\nلعبة جهاز الـPSP مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n- ينصح بألعب بجهاز iPhone 11 فما فوق.",
+        "subtitle": "لعبة PSP كلاسيكية مدمجة مع المحاكي",
+        "screenshotURLs": [
+          "https://ipastrong.pages.dev/assets/screens/svr-2011/1.jpg",
+          "https://ipastrong.pages.dev/assets/screens/svr-2011/2.jpg",
+          "https://ipastrong.pages.dev/assets/screens/svr-2011/3.jpg",
+          "https://ipastrong.pages.dev/assets/screens/svr-2011/4.jpg"
+        ],
+        "category": "games"
+      },
+      "seed": {
+        "id": "app-1797056559484",
+        "name": "WWE SmackDown vs. Raw 2011",
+        "bundleIdentifier": "com.ikiraplus-psp.wwesmackdownvsraw2011",
+        "bundleId": "com.ikiraplus-psp.wwesmackdownvsraw2011",
+        "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797056559484.png",
+        "localizedDescription": "لعبة جهاز الـPSP مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n- ينصح بألعب بجهاز iPhone 11 فما فوق.",
+        "category": "ألعاب",
+        "_kiraSecondaryCategory": "ألعاب محاكيات",
+        "recommended": false,
+        "versions": [
+          {
+            "version": "1.0.0",
+            "downloadURL": "https://dl.ikiraplus.workers.dev/dl/wwe-smack-down-vs-raw-2011-v1.0.0",
+            "date": "2026-12-12",
+            "size": 1345049911
+          }
+        ],
+        "version": "1.0.0",
+        "versionDate": "2026-12-12",
+        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/wwe-smack-down-vs-raw-2011-v1.0.0",
+        "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/wwe-smack-down-vs-raw-2011-v1.0.0",
+        "size": 1345049911,
+        "addedAt": "2026-12-12",
+        "updatedAt": "2026-12-12",
+        "_sourceURL": "https://ikiraplus.pages.dev/IPA-AR.json",
+        "developerName": "IPA Strong"
+      },
+      "keys": [
+        "b653c10f5eb18fe8"
+      ]
     }
   ]
 }
