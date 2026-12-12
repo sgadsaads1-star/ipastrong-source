@@ -1,0 +1,69 @@
+name: حقن IPA ورفعه لريليس (بدون السورس)
+
+# ينزّل الـ IPA من أي رابط، يحقن مكتبة IPA Strong، ويرفعه لريليس فقط.
+# ما يعدّل ipastrong.json ولا ينشر للسورس.
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "رابط الـ IPA"
+        required: true
+      file_name:
+        description: "اسم الملف الناتج (مثل FIFA-27-IPAStrong.ipa)"
+        required: true
+      release_tag:
+        description: "تاق الريليس"
+        required: true
+        default: "injected-manual"
+      dylib:
+        description: "مسار المكتبة"
+        required: true
+        default: "inject/IPAStrongWelcome.dylib"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: inject-release-${{ github.event.inputs.release_tag }}
+  cancel-in-progress: false
+
+jobs:
+  inject:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: تنزيل الـ IPA
+        env:
+          IPA_URL: ${{ github.event.inputs.url }}
+        run: |
+          sudo mkdir -p /mnt/ipa && sudo chown "$USER" /mnt/ipa
+          python3 -c "import os,add_app_from_url as m; m.download(os.environ['IPA_URL'],'/mnt/ipa/original.ipa')"
+          ls -lh /mnt/ipa/original.ipa
+      - name: الحقن
+        env:
+          OUT: ${{ github.event.inputs.file_name }}
+          DYLIB: ${{ github.event.inputs.dylib }}
+        run: |
+          test -f "$DYLIB"
+          python3 tools/inject/ipa_inject.py /mnt/ipa/original.ipa "$DYLIB" "/mnt/ipa/$OUT"
+          python3 - <<'PY'
+          import os, zipfile
+          n = zipfile.ZipFile("/mnt/ipa/" + os.environ["OUT"]).namelist()
+          d = os.path.basename(os.environ["DYLIB"])
+          assert any(x.endswith("/Frameworks/" + d) for x in n), "الـ dylib ما انحقن"
+          print("OK: انحقن", d)
+          PY
+          ls -lh "/mnt/ipa/$OUT"
+      - name: رفع للريليس
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.inputs.release_tag }}
+          OUT: ${{ github.event.inputs.file_name }}
+        run: |
+          gh release view "$TAG" >/dev/null 2>&1 || \
+            gh release create "$TAG" --title "$TAG" \
+              --notes "ملفات محقونة بمكتبة IPA Strong (غير موقّعة — وقّعها بـ ESign/Feather/zsign)."
+          gh release upload "$TAG" "/mnt/ipa/$OUT" --clobber
+          echo "https://github.com/${GITHUB_REPOSITORY}/releases/download/$TAG/$OUT"
