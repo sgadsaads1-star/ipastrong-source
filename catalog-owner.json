@@ -4428,6 +4428,66 @@
       "keys": [
         "ad4a8c71e9d186bb"
       ]
+    },
+    {
+      "urls": [
+        "https://github.com/sgadsaads1-star/ipa-link/releases/download/%D8%B3%D9%8A%D9%86%D9%85%D8%A7%D9%86%D8%A7-%D8%A8%D9%84%D8%B3/Cinemana.Plus.ipa"
+      ],
+      "patch": {
+        "bundleIdentifier": "night.ntv1.cinemaplus.2",
+        "developerName": "IPA Strong",
+        "version": "5",
+        "versionDate": "2026-12-12T17:46:30.558808+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/%D8%B3%D9%8A%D9%86%D9%85%D8%A7%D9%86%D8%A7-%D8%A8%D9%84%D8%B3/Cinemana.Plus.ipa",
+        "size": 24398836,
+        "versions": [
+          {
+            "version": "5",
+            "date": "2026-12-12T17:46:30.558808+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/%D8%B3%D9%8A%D9%86%D9%85%D8%A7%D9%86%D8%A7-%D8%A8%D9%84%D8%B3/Cinemana.Plus.ipa",
+            "size": 24398836,
+            "sha256": "9f9925eec3588e480879f6ea49506ca7b62d6bdbb6d1ffb5aff81a4672a505cc",
+            "buildVersion": "5",
+            "minOSVersion": "16.0"
+          }
+        ],
+        "sha256": "9f9925eec3588e480879f6ea49506ca7b62d6bdbb6d1ffb5aff81a4672a505cc",
+        "minOSVersion": "16.0",
+        "name": "سينمانا بلس",
+        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/9f9925eec3588e480879f6ea.png",
+        "localizedDescription": "تدعم كل الشبكات",
+        "_sourceURL": "local",
+        "_addedFromLink": true
+      },
+      "seed": {
+        "bundleIdentifier": "night.ntv1.cinemaplus.2",
+        "developerName": "IPA Strong",
+        "version": "5",
+        "versionDate": "2026-12-12T17:46:30.558808+00:00",
+        "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/%D8%B3%D9%8A%D9%86%D9%85%D8%A7%D9%86%D8%A7-%D8%A8%D9%84%D8%B3/Cinemana.Plus.ipa",
+        "size": 24398836,
+        "versions": [
+          {
+            "version": "5",
+            "date": "2026-12-12T17:46:30.558808+00:00",
+            "downloadURL": "https://github.com/sgadsaads1-star/ipa-link/releases/download/%D8%B3%D9%8A%D9%86%D9%85%D8%A7%D9%86%D8%A7-%D8%A8%D9%84%D8%B3/Cinemana.Plus.ipa",
+            "size": 24398836,
+            "sha256": "9f9925eec3588e480879f6ea49506ca7b62d6bdbb6d1ffb5aff81a4672a505cc",
+            "buildVersion": "5",
+            "minOSVersion": "16.0"
+          }
+        ],
+        "sha256": "9f9925eec3588e480879f6ea49506ca7b62d6bdbb6d1ffb5aff81a4672a505cc",
+        "minOSVersion": "16.0",
+        "name": "سينمانا بلس",
+        "iconURL": "https://ipastrong.pages.dev/assets/app-icons/9f9925eec3588e480879f6ea.png",
+        "localizedDescription": "تدعم كل الشبكات",
+        "_sourceURL": "local",
+        "_addedFromLink": true
+      },
+      "keys": [
+        "c88bbf8f5fa608f1"
+      ]
     }
   ]
 }
