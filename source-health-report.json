@@ -1,10 +1,11 @@
 {
   "checked": 400,
   "outcomes": {
-    "ok": 397,
-    "missing": 1,
-    "restricted": 1,
-    "temporary": 1
+    "ok": 394,
+    "missing": 2,
+    "temporary": 2,
+    "not_ipa": 1,
+    "restricted": 1
   },
   "repaired": [],
   "unresolved": [
@@ -201,6 +202,10 @@
       "url": "https://file.ipaomtk.com/guardian-hunter/Guardian-Hunter-IPAOMTK.COM.ipa"
     },
     {
+      "name": "Lifestack: Plan with Energy",
+      "url": "https://file.ipaomtk.com/lifestack-plan-with-energy/Lifestack-IPAOMTK.COM.ipa"
+    },
+    {
       "name": "Wiggle Defender",
       "url": "https://file.ipaomtk.com/wiggle-defender-strategy-td/Wiggle-Defender-Strategy-TD-IPAOMTK.COM.ipa"
     },
@@ -233,9 +238,9 @@
       "url": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0+21.32.4.ipa"
     }
   ],
-  "date": "2026-12-12T07:49:39.244018+00:00",
+  "date": "2026-12-12T11:17:07.980129+00:00",
   "inputApps": 6803,
-  "outputApps": 6803,
+  "outputApps": 6816,
   "preservedApps": 53,
   "recoveredPublishedSource": false,
   "removedApps": 114,
@@ -307,7 +312,7 @@
       },
       {
         "source": "https://ikiraplus.pages.dev/IPA-AR.json",
-        "apps": 2267,
+        "apps": 2280,
         "error": null
       },
       {
@@ -436,8 +441,8 @@
         "error": null
       }
     ],
-    "inputRecords": 27764,
-    "outputApps": 7635,
+    "inputRecords": 27777,
+    "outputApps": 7648,
     "rejectedRecords": 211
   },
   "deduplication": {
